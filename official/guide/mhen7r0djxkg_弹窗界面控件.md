@@ -6,14 +6,18 @@ sourceURL: https://act.mihoyo.com/ys/ugc/tutorial/detail/mhen7r0djxkg
 description: undefined
 language: zh
 scope: guide
-crawledAt: 2025-10-30T19:36:17.402Z
+crawledAt: 2026-12-16T07:11:19.689Z
 ---
 
 # 一、弹窗的功能
 
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhen7r0djxkg/a3493e70-ba14-4967-8acd-a3087244e1ce.png)
+
 关卡运行中，一种逻辑触发导致出现的界面，用于向玩家提供重要信息、提示、选项或交互功能。
 
 # **二、弹窗的编辑**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhen7r0djxkg/0fdd9e09-aa40-4f08-90a5-6a853a16fa03.png)
 
 _标题_
 
@@ -24,3 +28,5 @@ _文本内容_
 显示在如图所示内容位置的文本，和文本框内容一样，支持插入玩家和关卡的_自定义变量_
 
 关卡运行中，若自定义变量变化，文本显示会同步变化
+
+弹窗字数限制：开启描边后，当弹窗中字数超过2166的时候，将无法正常显示文本

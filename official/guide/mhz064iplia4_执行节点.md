@@ -6,14 +6,14 @@ sourceURL: https://act.mihoyo.com/ys/ugc/tutorial/detail/mhz064iplia4
 description: undefined
 language: zh
 scope: guide
-crawledAt: 2026-11-04T15:44:16.485Z
+crawledAt: 2026-12-16T07:11:20.100Z
 ---
 
 # **一、技能**
 
 ## **1\. 造物的技能冷却清零**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/db94da9a-3c9a-4b8b-b74f-2eeadd5f16ab.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/5bfcf2dd-c350-49fb-bde6-8fabf1dd40f9.undefined)
 
 **节点功能**
 
@@ -21,14 +21,14 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 技能序号 | 整数 |  |
 
 ## **2\. 设置造物技能的当前冷却时间**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/35c09922-cc7e-4c4e-8360-510b130b0ff8.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/5ba79550-8377-474e-9120-b5fdb0dce563.undefined)
 
 **节点功能**
 
@@ -38,7 +38,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 技能序号 | 整数 |  |
@@ -46,7 +46,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 ## **3\. 设置造物技能的冷却时间**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/a4f65e8b-15fa-401f-8099-3f01cd3a46ad.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/81655e1c-8c61-4857-bcfe-e11ef3b4cc11.undefined)
 
 **节点功能**
 
@@ -70,7 +70,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 技能序号 | 整数 |  |
@@ -79,7 +79,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 ## **4\. 设置造物冷却组的当前时间**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/44f2701c-e952-488e-80e5-132df05c0ed1.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/5d1483f8-852b-4266-9b20-ef875a52b424.undefined)
 
 **节点功能**
 
@@ -87,7 +87,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 冷却时间组序号 | 整数 |  |
@@ -95,7 +95,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 ## **5\. 设置造物冷却组的时间**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/e788b020-3ea8-4074-807e-6172710329f5.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/796ddcd8-effc-4ac2-8326-f820ae6b5ce2.undefined)
 
 **节点功能**
 
@@ -103,7 +103,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 冷却时间组序号 | 整数 |  |
@@ -112,7 +112,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 ## **6\. 设置造物的公共冷却时间**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/4d8b742c-2f7d-4a3b-b958-32bdb33bd2cf.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/15576687-96f2-4dc9-bbcf-279380964dfc.undefined)
 
 **节点功能**
 
@@ -120,14 +120,14 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 冷却时间 | 浮点数 |  |
 
 ## **7\. 遍历实体列表**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/0ecad600-0202-4e93-90fc-f52504442457.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/f678d0ea-5570-4f3c-aa05-9119e53c10d0.undefined)
 
 **节点功能**
 
@@ -135,7 +135,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 实体列表 | 实体列表 |  |
@@ -143,7 +143,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 ## **8\. 播放限时特效**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/0c3c2011-f002-48e0-96d2-ab8a31014623.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/ec353ee3-6869-4e4f-a90a-e8f1fdc6ba2a.undefined)
 
 **节点功能**
 
@@ -151,7 +151,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 特效资产配置ID | 配置ID |  |
@@ -162,7 +162,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 ## **9\. 定点发射投射物**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/26c7408d-ed7b-4a51-92d2-973600619f5d.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/c710fddb-5901-4ac2-a6ac-356482c3fb92.undefined)
 
 **节点功能**
 
@@ -170,7 +170,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 投射物的元件ID | 元件ID |  |
@@ -181,7 +181,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 ## **10\. 添加单位状态**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/bce9fa1e-c092-4456-aac1-4aeafb3d029d.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/cf109b9f-87cb-4c90-95e9-c931803ecf05.undefined)
 
 **节点功能**
 
@@ -189,7 +189,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 施加目标 | 实体 |  |
@@ -198,7 +198,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 ## **11\. 特定位置打攻击盒**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/eee65feb-37c5-4f07-977e-7aaf091f6e11.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/32e61de2-07b0-461c-aef3-4d7e4666f842.undefined)
 
 **节点功能**
 
@@ -206,7 +206,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标阵营筛选 | 枚举 |  |
@@ -250,7 +250,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 ## **12\. 移除单位状态**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/2d0648c4-50bb-4245-8179-3bbc55751b2e.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/55b58468-f152-4b77-9f1d-e3b634a53a2a.undefined)
 
 **节点功能**
 
@@ -258,7 +258,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 移除目标 | 实体 |  |
@@ -266,7 +266,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 ## **13\. 移除指定角色扰动装置**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/ba46f996-25bb-49b4-a175-2de7aa9f30b5.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/3f6b09d6-6c93-40e7-acef-531de4ad5612.undefined)
 
 **节点功能**
 
@@ -274,14 +274,14 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 扰动装置类型 | 枚举 | 分为力场器、弹射器、牵引器 |
 
 ## **14\. 指定挂接点打攻击盒**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/855bfbdb-c10c-4395-ab1e-b1ce2fa06bd8.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/d110cb30-2e50-4065-87f0-61c79ca40e19.undefined)
 
 **节点功能**
 
@@ -289,7 +289,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标阵营筛选 | 枚举 |  |
@@ -334,7 +334,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 ## **15\. 特定位置打球形攻击盒**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/443f34c1-faf3-4a88-9d1e-5c832e18e170.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/ad29fe73-0a95-4dd6-8719-6609223179da.undefined)
 
 **节点功能**
 
@@ -342,7 +342,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标阵营筛选 | 枚举 |  |
@@ -379,7 +379,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 ## **16\. 特定位置打矩形攻击盒**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/5535e10f-a1d2-4693-a7fc-be2e75907cd7.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/906b7c16-5f1d-4e19-b12a-e68ffa66ce94.undefined)
 
 **节点功能**
 
@@ -387,7 +387,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标阵营筛选 | 枚举 |  |
@@ -424,7 +424,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 ## **17\. 特定位置打扇形攻击盒**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/094fb20c-1630-4ef8-bfbc-7f22ff65927b.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/133c56b9-ffea-41f9-b733-12f907469dbd.undefined)
 
 **节点功能**
 
@@ -432,7 +432,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标阵营筛选 | 枚举 |  |
@@ -473,7 +473,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 ## **18\. 指定挂接点打球形攻击盒**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/bc0b57ca-50ca-48e5-930b-f39cc8ff54a5.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/cdb90e9b-8f8a-4fc0-a1f9-aa747d83b676.undefined)
 
 **节点功能**
 
@@ -481,7 +481,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标阵营筛选 | 枚举 |  |
@@ -519,7 +519,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 ## **19\. 指定挂接点打矩形攻击盒**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/c4a6eb48-1af8-4d4d-90ba-37b05285f596.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/5bf4b92e-f630-481c-80de-920ffad3ea51.undefined)
 
 **节点功能**
 
@@ -527,7 +527,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标阵营筛选 | 枚举 |  |
@@ -565,7 +565,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 ## **20\. 指定挂接点打扇形攻击盒**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/a9694551-582c-4df7-8093-a539325fb781.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/84e09784-7a7e-4143-98da-a3a577da60f4.undefined)
 
 **节点功能**
 
@@ -573,7 +573,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标阵营筛选 | 枚举 |  |
@@ -615,7 +615,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 ## **21\. 造物转向指定朝向**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/c42059c8-f83c-4401-9d9e-9cd044e321fd.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/0b125c24-ef5e-4275-9fad-22db5e7af4ef.undefined)
 
 **节点功能**
 
@@ -623,14 +623,14 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 朝向 | 三维向量 |  |
 
 ## **22\. 复杂造物瞬移**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/ea381c5e-98e1-48b4-80f9-03f681124fb2.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/18e34558-6456-4ba0-af48-715e962c8f9f.undefined)
 
 **节点功能**
 
@@ -638,7 +638,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标位置 | 三维向量 |  |
@@ -646,7 +646,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 ## **23\. 复杂造物定点位移**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/f73c4f22-0b14-4e9e-9f7c-6927ba7aca6c.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/d2cb9591-7a5c-401d-9a82-a6fae05cef2d.undefined)
 
 **节点功能**
 
@@ -656,7 +656,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标位置 | 三维向量 |  |
@@ -666,7 +666,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 ## **24\. 设置技能变量**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/f056c657-041a-4371-aa2a-808752e1369e.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/12f244b5-321d-4bb2-bc89-03d2189e25f6.undefined)
 
 **节点功能**
 
@@ -674,7 +674,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 技能变量配置ID | 配置ID |  |
@@ -682,7 +682,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 ## **25\. 增加技能变量值**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/ec16c9c2-f82d-4218-81a5-8fec93477865.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/b6a65725-3942-4760-b2d2-5e9fc8f0b8b4.undefined)
 
 **节点功能**
 
@@ -690,7 +690,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 技能变量配置ID | 配置ID |  |
@@ -698,7 +698,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 ## **26\. 造物恢复生命值**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/f176273c-63c4-4f05-8fc3-a708f18c9d1b.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/a9dda06c-819d-4c25-9208-932bbc66b62c.undefined)
 
 **节点功能**
 
@@ -706,7 +706,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体 | 实体 |  |
@@ -717,7 +717,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 ## **1\. 有限循环**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/20b7c5bf-6989-4846-8c24-a6c5ecdbe7a9.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/cbbc2d5d-dc78-40eb-9439-1c41b47b6f90.undefined)
 
 **节点功能**
 
@@ -727,7 +727,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 循环起始值 | 整数 |  |
@@ -736,7 +736,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 ## **2\. 跳出循环**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/e8487472-c102-494a-9d5d-04b97efd1658.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/049598c8-8fe3-4fbd-a95a-1765e817c43f.undefined)
 
 **节点功能**
 
@@ -744,14 +744,14 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 |  |  |  |  |
 
 ## **3\. 设置局部变量**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/1ed9ba0f-6647-439e-be0b-7504fb92569e.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/67314e7c-434b-49cb-8980-c819d16e1af3.undefined)
 
 **节点功能**
 
@@ -759,7 +759,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 变量名 | 字符串 |  |
@@ -767,7 +767,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 ## **4\. 通知服务器节点图**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/bb9e22ec-c143-4904-b677-95481f2feb98.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/3fc6f8b5-bde3-4d8b-85e0-911630da53e2.undefined)
 
 **节点功能**
 
@@ -777,7 +777,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 字符串1 | 字符串 |  |
@@ -788,7 +788,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 ## **1\. 向服务器节点图发送信号**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/72a942a0-8878-4d32-aba1-fd58449d979e.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/6d8ba6f0-0985-4a28-b166-6ab71a25db88.undefined)
 
 **节点功能**
 
@@ -796,7 +796,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 信号名 | 字符串 |  |
@@ -805,7 +805,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 ## **1\. 设置指定实体的仇恨值**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/9d1bd08d-873e-4c0c-8a90-20ec94b697ad.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/7d731edf-afc7-4fd0-858d-c83d9f47b889.undefined)
 
 **节点功能**
 
@@ -815,7 +815,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体 | 实体 |  |
@@ -824,7 +824,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 ## **2\. 增加指定实体的仇恨值**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/45440d45-84ba-4ea9-8ae6-2de84fb860bc.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/5ec6c91d-19d3-4caa-acaf-8e4cb2e646dd.undefined)
 
 **节点功能**
 
@@ -834,7 +834,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体 | 实体 |  |
@@ -843,7 +843,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 ## **3\. 按比例设置指定实体的仇恨值**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/ed1ec4f0-446e-4984-99a8-c1a377de451b.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/0ad6706d-7bf2-4509-ba29-8b32eb8ee401.undefined)
 
 **节点功能**
 
@@ -853,7 +853,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体 | 实体 |  |
@@ -862,7 +862,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 ## **4\. 按比例转移指定实体的仇恨值**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/1363de0f-bea4-49ab-a30e-790c1b85eb71.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/2f0cb792-9184-4ed8-8e42-709f991fbe34.undefined)
 
 **节点功能**
 
@@ -872,7 +872,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 转移目标实体 | 实体 |  |
@@ -882,7 +882,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 ## **5\. 清空指定实体的仇恨列表**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/efda2a7f-1f56-4299-9df8-a50fcc8814a7.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/4dd4695a-2d26-4646-afd2-eb97876cff0a.undefined)
 
 **节点功能**
 
@@ -892,14 +892,14 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体 | 实体 |  |
 
 ## **6\. 将目标实体移除出仇恨列表**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/b086fd02-c56a-4a8c-ae19-8d275d7552ba.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/30d4505e-0f70-4e03-a1bd-931f780309b3.undefined)
 
 **节点功能**
 
@@ -909,7 +909,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体 | 实体 |  |
@@ -917,7 +917,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 ## **7\. 嘲讽目标**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/5ffb78d4-7b80-4be5-81c7-d40920278cc8.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhz064iplia4/0011390a-a8f7-4692-b010-cb5f76ef4f80.undefined)
 
 **节点功能**
 
@@ -927,7 +927,7 @@ crawledAt: 2026-11-04T15:44:16.485Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 嘲讽者实体 | 实体 |  |

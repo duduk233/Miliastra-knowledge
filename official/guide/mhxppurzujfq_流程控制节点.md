@@ -6,14 +6,14 @@ sourceURL: https://act.mihoyo.com/ys/ugc/tutorial/detail/mhxppurzujfq
 description: undefined
 language: zh
 scope: guide
-crawledAt: 2026-11-04T15:50:15.267Z
+crawledAt: 2026-12-16T07:11:20.792Z
 ---
 
 # **一、通用**
 
 ## **1\. 双分支**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhxppurzujfq/017a27df-d6da-4c0b-ad52-b4f9c1ea8443.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhxppurzujfq/367d2857-264b-4378-a445-18cf25fb92a7.undefined)
 
 **节点功能**
 
@@ -23,14 +23,14 @@ crawledAt: 2026-11-04T15:50:15.267Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 条件 | 布尔值 |  |
 
 ## **2\. 多分支**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhxppurzujfq/0460bcd7-41b9-4897-a09d-ae8d8c3b3df1.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhxppurzujfq/bca473a5-372b-4d6c-9c1e-68d977cd20f7.undefined)
 
 **节点功能**
 
@@ -40,7 +40,7 @@ crawledAt: 2026-11-04T15:50:15.267Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 控制表达式 | 泛型 | 仅支持整数或字符串 |

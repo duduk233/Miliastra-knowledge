@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 926">
+<defs><linearGradient id="topGrad"><stop offset="0%" stop-color="#2D6BE4"/><stop offset="100%" stop-color="#4A3F6B"/></linearGradient><filter id="card"><feDropShadow dx="0" dy="1" stdDeviation="4" flood-color="#2D6BE4" flood-opacity="0.06"/></filter></defs>
+<style>text {font-family:'Noto Sans CJK SC','HYWenHei 85W','Noto Sans SC','PingFang SC','Roboto',sans-serif}</style>
+<rect width="1200" height="926" fill="#F9F7F2"/><rect width="1200" height="6" fill="url(#topGrad)"/>
+<rect x="48" y="32" width="1104" height="90" rx="14" fill="#fff" filter="url(#card)"/><rect x="48" y="32" width="4" height="90" rx="2" fill="#2D6BE4"/>
+<text x="78" y="90" font-size="32" fill="#1B4FC0">镜像存档 · 7.3</text>
+<rect x="48" y="158" width="1104" height="172" rx="14" fill="white" filter="url(#card)"/>
+<text x="82" y="205" font-size="22" fill="#1B4FC0">1　配置模板</text>
+<text x="82" y="247" font-size="18" fill="#4A4B65">系统菜单 → 局内存档管理 → 镜像存档。多个模板中同时只能启用一个。</text>
+<text x="82" y="289" font-size="18" fill="#4A4B65">整数主键用于按范围随机查找，不同玩家可使用相同的主键。</text>
+<rect x="48" y="356" width="1104" height="172" rx="14" fill="white" filter="url(#card)"/>
+<text x="82" y="403" font-size="22" fill="#1B4FC0">2　写入与上传</text>
+<text x="82" y="445" font-size="18" fill="#4A4B65">进入关卡后，用「设置自定义变量」初始化 2_mirror_1。列表超长时存档只保留前面的元素。</text>
+<text x="82" y="487" font-size="18" fill="#4A4B65">玩家允许异步互动时，离开关卡后系统自动上传镜像数据。</text>
+<rect x="48" y="554" width="1104" height="172" rx="14" fill="white" filter="url(#card)"/>
+<text x="82" y="601" font-size="22" fill="#1B4FC0">3　读取与试玩</text>
+<text x="82" y="643" font-size="18" fill="#4A4B65">通过服务器节点图请求其他玩家的存档，在同一实体监听「镜像存档获取时」。</text>
+<text x="82" y="685" font-size="18" fill="#4A4B65">在「试玩临时数据管理」配置测试数据，验证主键范围与结构体内容。</text>
+<a xlink:href="https://act.mihoyo.com/ys/ugc/tutorial/detail/mhsqkq95pkk2"><text x="80" y="802" font-size="17" fill="#1B4FC0">奇匠学院 · 镜像存档 ↗</text></a>
+</svg>

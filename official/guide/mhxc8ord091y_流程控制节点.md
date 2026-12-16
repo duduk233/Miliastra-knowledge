@@ -6,14 +6,14 @@ sourceURL: https://act.mihoyo.com/ys/ugc/tutorial/detail/mhxc8ord091y
 description: undefined
 language: zh
 scope: guide
-crawledAt: 2026-11-04T15:51:23.638Z
+crawledAt: 2026-12-16T07:11:20.807Z
 ---
 
 # **一、通用**
 
 ## **1\. 双分支**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhxc8ord091y/88cf3f36-dea2-4487-a356-40ff3bb70489.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhxc8ord091y/53628e3a-bb43-45d4-b352-4fdaf92f089f.undefined)
 
 **节点功能**
 
@@ -23,14 +23,14 @@ crawledAt: 2026-11-04T15:51:23.638Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 条件 | 布尔值 |  |
 
 ## **2\. 多分支**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhxc8ord091y/1656fdb5-7e84-4b4a-a349-bc76060e7acc.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhxc8ord091y/e1366e62-dc45-402d-8d34-d685fb305a76.undefined)
 
 **节点功能**
 
@@ -40,7 +40,7 @@ crawledAt: 2026-11-04T15:51:23.638Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 控制表达式 | 泛型 | 仅支持整数或字符串 |

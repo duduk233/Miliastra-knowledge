@@ -6,10 +6,10 @@ sourceURL: https://act.mihoyo.com/ys/ugc/tutorial/detail/mh4imrrhzdzi
 description: undefined
 language: zh
 scope: guide
-crawledAt: 2026-11-04T15:51:56.866Z
+crawledAt: 2026-12-16T07:11:20.830Z
 ---
 
-|     |     |
+|  |  |
 | --- | --- |
 | 对应编号 | 角色名 |
 | 10000002 | 神里绫华 |
@@ -136,5 +136,7 @@ crawledAt: 2026-11-04T15:51:56.866Z
 | 10000137 | 瓦列里 |
 | 10000140 | 沃雅妮莎 |
 | 10000143 | 薇斯纳 |
+| 10000147 | 达妮卡 |
 | 10000148 | 阿罗夏 |
+| 10000149 | 安娜丝塔夏 |
 | 10000150 | 奥黛塔 |

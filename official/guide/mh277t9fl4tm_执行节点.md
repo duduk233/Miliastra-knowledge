@@ -6,14 +6,14 @@ sourceURL: https://act.mihoyo.com/ys/ugc/tutorial/detail/mh277t9fl4tm
 description: undefined
 language: zh
 scope: guide
-crawledAt: 2026-11-04T15:44:46.259Z
+crawledAt: 2026-12-16T07:11:20.143Z
 ---
 
 # **一、通用**
 
 ## **1\. 切换自身执行状态**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mh277t9fl4tm/398070ec-73b1-49ce-a22f-aafa0f5a538e.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mh277t9fl4tm/ad3da05e-1b12-4df3-82a6-c318ba64676b.undefined)
 
 **节点功能**
 
@@ -21,7 +21,7 @@ crawledAt: 2026-11-04T15:44:46.259Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 是否执行 | 布尔值 |  |

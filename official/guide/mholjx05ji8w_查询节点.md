@@ -6,14 +6,14 @@ sourceURL: https://act.mihoyo.com/ys/ugc/tutorial/detail/mholjx05ji8w
 description: undefined
 language: zh
 scope: guide
-crawledAt: 2026-11-04T15:47:33.527Z
+crawledAt: 2026-12-16T07:11:20.441Z
 ---
 
 # **一、列表相关**
 
 ## **1\. 获取列表对应值**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/3dc2459b-6877-44b0-be8c-3baf18a4cb21.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/7dc35111-a579-4526-ad23-72a1478146dd.undefined)
 
 **节点功能**
 
@@ -21,7 +21,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 序号 | 整数 |  |
@@ -30,7 +30,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **2\. 获取列表长度**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/e71882e5-db14-4c9c-bb9d-78b9ec18eb38.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/5ca4910e-efaa-4552-8e65-651503c4a894.undefined)
 
 **节点功能**
 
@@ -38,7 +38,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 输入列表 | 泛型 |  |
@@ -46,7 +46,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **3\. 获取列表最大值**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/86a76198-348c-42c0-b4ed-758628ed50b9.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/d2a7846c-bfdd-4e89-b4e6-5b6ef86e75e8.undefined)
 
 **节点功能**
 
@@ -54,7 +54,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 列表 | 泛型 |  |
@@ -62,7 +62,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **4\. 获取列表最小值**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/432c9445-9ec1-4534-a6bd-75b490d7b024.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/15136e1e-c619-45ef-8a1d-f6780bc86efd.undefined)
 
 **节点功能**
 
@@ -70,7 +70,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 列表 | 泛型 |  |
@@ -78,7 +78,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **5\. 获取实体类型列表**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/8d7deb28-4a3a-4062-a964-740e8269efb3.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/a320930a-aa46-4e58-8172-7d9f60e21eed.undefined)
 
 **节点功能**
 
@@ -86,14 +86,14 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 列表 | 枚举列表 |  |
 
 ## **6\. 列表是否包含该值**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/7679c36e-5fe5-41e9-b159-e09f22b75ec3.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/8e01b09e-196d-41e1-8b73-21cfecc77791.undefined)
 
 **节点功能**
 
@@ -101,7 +101,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 值 | 泛型 |  |
@@ -110,7 +110,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **7\. 获取射线筛选类型列表**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/ed70002c-03c6-44e0-9782-2975bfe970ee.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/ac6b75c9-adb4-40e8-87e0-801a592de433.undefined)
 
 **节点功能**
 
@@ -118,7 +118,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 列表 | 枚举列表 |  |
@@ -127,7 +127,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **1\. 获取自定义变量**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/45a4a336-5942-429a-8da9-11fd7aca4b98.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/fb08cd1b-d979-46f2-8125-2f6262369df0.undefined)
 
 **节点功能**
 
@@ -137,7 +137,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体 | 实体 |  |
@@ -148,7 +148,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **1\. 获取预设状态**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/c0a783d1-d68e-456d-9860-66876eda9dcd.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/dac57434-977d-4aaa-b2da-b7865c4a5e61.undefined)
 
 **节点功能**
 
@@ -156,7 +156,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 实体 | 实体 |  |
@@ -167,7 +167,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **1\. 以GUID查询实体**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/f295ab99-3f11-433f-b653-838b7349e61a.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/6748d1ff-8a82-475f-8189-088f0d2b64d4.undefined)
 
 **节点功能**
 
@@ -175,7 +175,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | GUID | GUID |  |
@@ -183,7 +183,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **2\. 获取实体位置**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/e15b4380-cedb-4a55-96f8-1995a8dace1c.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/39327d25-4769-4b1c-b4e0-ecf27d1ff905.undefined)
 
 **节点功能**
 
@@ -191,7 +191,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 实体 | 实体 |  |
@@ -199,7 +199,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **3\. 获取实体旋转**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/2cf128d5-2160-4864-9e65-5610259c3a0e.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/fe9913a1-91d4-4b24-a6fe-6a5765024103.undefined)
 
 **节点功能**
 
@@ -207,7 +207,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 实体 | 实体 |  |
@@ -215,7 +215,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **4\. 获取自身实体**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/175d6ef0-12ea-4f25-80b6-d2080d645842.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/5f1113ae-838f-4329-8234-8b14fafa4a40.undefined)
 
 **节点功能**
 
@@ -223,14 +223,14 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 自身实体 | 实体 |  |
 
 ## **5\. 获取目标实体**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/50ea2731-bc0a-4df6-a604-4fc1cffd3bd8.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/ab79e51b-cc1c-448c-8abf-497bfb1b6f45.undefined)
 
 **节点功能**
 
@@ -238,14 +238,14 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 目标实体 | 实体 |  |
 
 ## **6\. 获取单位攻击目标**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/64bdb21b-4de4-48a8-ad4a-48a5537f3de0.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/6207a990-e2d2-4667-b450-60a055e2fbaf.undefined)
 
 **节点功能**
 
@@ -253,7 +253,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 单位实体 | 实体 |  |
@@ -261,7 +261,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **7\. 获取目标挂接点位置**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/eb055808-b815-4612-b794-35f23b33738d.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/3d2e589a-1686-4b6d-9096-90f03d3e1c09.undefined)
 
 **节点功能**
 
@@ -269,7 +269,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体 | 实体 |  |
@@ -278,7 +278,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **8\. 获取目标挂接点旋转**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/9a85c6b9-81ad-4001-b755-6a24e0c41960.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/92075d7a-cc86-4c25-99c0-06fdec70967c.undefined)
 
 **节点功能**
 
@@ -286,7 +286,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体 | 实体 |  |
@@ -295,7 +295,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **9\. 获取实体的类型**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/419bb787-1747-4930-a23d-3b5c8fb1ae58.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/19509b5b-4da4-465b-a6e4-fa5fd7bdf413.undefined)
 
 **节点功能**
 
@@ -303,7 +303,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体 | 实体 |  |
@@ -311,7 +311,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **10\. 筛选球体范围内的实体列表**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/30800c67-8c2e-4668-8508-4aa42e7b607a.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/1793c18d-45bd-4edc-83f0-197aac122b47.undefined)
 
 **节点功能**
 
@@ -319,7 +319,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 半径 | 浮点数 |  |
@@ -330,7 +330,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **11\. 筛选方形范围内的实体列表**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/b5516cd8-2350-4b4d-8a6a-a92572a14897.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/f451cd8f-0a07-4339-a217-3564cfbe5c6f.undefined)
 
 **节点功能**
 
@@ -338,7 +338,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 宽度 | 浮点数 |  |
@@ -351,7 +351,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **12\. 查询实体是否在场**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/ce8b5e9c-6e9a-4b13-b5f5-afb53bf990ac.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/f12577a6-67e9-4d23-b41b-eba27f76925a.undefined)
 
 **节点功能**
 
@@ -361,7 +361,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体 | 实体 |  |
@@ -369,7 +369,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **13\. 查询复杂造物的预设状态值**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/c7a3d418-8a17-4611-a652-243bccc8841e.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/c22d8d73-e090-431d-93b3-0df9c21c7370.undefined)
 
 **节点功能**
 
@@ -377,7 +377,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标造物 | 实体 |  |
@@ -388,7 +388,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **1\. 查询实体阵营**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/25f0b589-7ea6-4d7e-bfa8-e1e973d68474.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/67aed157-2dea-47cb-8267-eb4b5e81c24c.undefined)
 
 **节点功能**
 
@@ -396,7 +396,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体 | 实体 |  |
@@ -404,7 +404,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **2\. 查询阵营是否敌对**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/46b33130-8ca3-4e66-a5d7-e48facf811bd.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/49c1c0f5-3de4-4511-bba8-7f71c28a189a.undefined)
 
 **节点功能**
 
@@ -412,7 +412,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 阵营1 | 阵营 |  |
@@ -423,7 +423,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **1\. 获取指定玩家的角色实体**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/731c8ae7-c2e6-4e80-bca2-82ef6c5ce170.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/c632b2c1-2e7d-4a27-beea-1f99e31d37d4.undefined)
 
 **节点功能**
 
@@ -431,7 +431,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 玩家实体 | 实体 |  |
@@ -439,7 +439,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **2\. 获取角色归属的玩家实体**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/ca963f40-2334-46ce-be79-5d387ca94d9b.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/07e40302-02f6-47f8-bf09-d1e0aa27bf8f.undefined)
 
 **节点功能**
 
@@ -447,7 +447,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 角色实体 | 实体 |  |
@@ -455,7 +455,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **3\. 获取在场玩家实体列表**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/7f8990bc-3ee0-430c-bd65-ff0da430f078.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/2f53cd96-8b76-43b4-961d-2ef8db2acc8f.undefined)
 
 **节点功能**
 
@@ -463,14 +463,14 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 玩家实体列表 | 实体列表 |  |
 
 ## **4\. 以实体查询GUID**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/16100b8b-f235-41ea-8202-80fb145749af.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/43c64acd-2f16-4db0-8189-f7d75052530e.undefined)
 
 **节点功能**
 
@@ -478,7 +478,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 实体 | 实体 |  |
@@ -486,7 +486,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **5\. 查询自身是否已入战**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/1f8c7423-3e65-4dd8-b33a-98567bf2129e.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/f1eaf0d2-b3ea-4e07-b2d8-3846f673ccf7.undefined)
 
 **节点功能**
 
@@ -494,14 +494,14 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 是否入战 | 布尔值 |  |
 
 ## **6\. 获取当前角色**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/0366c5cd-9796-4efe-91af-2ac7298d5876.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/172a1d06-2c10-4278-a545-89adb73878c2.undefined)
 
 **节点功能**
 
@@ -509,14 +509,14 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 角色实体 | 实体 |  |
 
 ## **7\. 获得玩家客户端输入设备类型**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/d781c338-fdc0-4c4e-9571-efea4fd07b66.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/a1adbe6f-78e2-4d06-9344-57815b807e51.undefined)
 
 **节点功能**
 
@@ -524,14 +524,14 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 输入设备类型 | 枚举 | 分为键盘鼠标、手柄、触屏 |
 
 ## **8\. 获取玩家移动输入**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/fbfefec1-94b6-44f1-93d3-c9f017a2ef15.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/01927f24-99db-47f7-ba24-9ce0931d10bd.undefined)
 
 **节点功能**
 
@@ -539,7 +539,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 输入方向 | 浮点数 |  |
@@ -547,7 +547,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **9\. 查询技能变量对应值**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/9b5979a3-3e9c-40ec-9e53-bdec090f22cf.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/04b0ab1a-e489-44b9-8db4-f7bf352851d8.undefined)
 
 **节点功能**
 
@@ -555,7 +555,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 技能变量配置ID | 配置ID |  |
@@ -563,7 +563,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **10\. 获取当前关键行为**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/6277fa72-61f5-4bd5-aff2-e7aec932320d.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/2ccec1ba-f5c2-48cf-870c-be5a75c146d9.undefined)
 
 **节点功能**
 
@@ -571,7 +571,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 行为ID列表 | 整数列表 |  |
@@ -579,7 +579,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **11\. 获取当前关键行为（高精度）**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/5f2020bd-9578-4178-a438-0e378667d43b.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/cdf89e34-7ac3-42fe-ad0e-8fd4f7ba021f.undefined)
 
 **节点功能**
 
@@ -587,7 +587,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 行为ID列表 | 整数列表 |  |
@@ -596,7 +596,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **12\. 获取当前客户端时间**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/3d4a07cc-f600-4d03-a778-9a4de315f73e.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/9eb75498-a891-4efb-8efc-a56c43e1046d.undefined)
 
 **节点功能**
 
@@ -606,14 +606,14 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 客户端时间 | 浮点数 |  |
 
 ## **13\. 获取当前客户端时间（高精度）**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/1395569d-f78b-455c-89e1-deeb988eee78.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/e067c300-1c80-4826-b142-8b45a680456a.undefined)
 
 **节点功能**
 
@@ -623,7 +623,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 客户端时间（s） | 整数 |  |
@@ -631,7 +631,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **14\. 查询玩家是否正在语音聊天**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/eed29316-79ce-413a-97c9-d8a2a0ef0fb2.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/94a8c40a-4a56-4e7c-8c42-c5ff639d790e.undefined)
 
 **节点功能**
 
@@ -641,7 +641,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 玩家实体 | 实体 |  |
@@ -649,7 +649,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **15\. 根据技能实例ID获取技能配置ID**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/bdc479b0-b124-4269-a3fa-ddbf0fce3da5.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/8ed9c25c-8fd0-4e01-978a-4eff6d743d64.undefined)
 
 **节点功能**
 
@@ -657,7 +657,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 技能实例ID | 整数 |  |
@@ -665,7 +665,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **16\. 查询指定槽位的技能实例列表**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/dbf06ad9-4bdb-40c1-a718-88d5dc33b817.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/e8432e20-b21e-4c19-84d1-966499cc1a14.undefined)
 
 **节点功能**
 
@@ -673,7 +673,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 技能槽位 | 枚举 |  |
@@ -681,7 +681,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **17\. 查询指定槽位当前生效的技能实例**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/f80b4663-a9bd-4dac-ba89-16d6171a3253.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/cfd82d3f-3cd6-41aa-b09b-2bb1ff288d48.undefined)
 
 **节点功能**
 
@@ -689,7 +689,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 技能槽位 | 枚举 |  |
@@ -697,7 +697,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **18\. 以技能槽位和技能配置ID查询技能实例ID**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/5c7e019a-ce45-492d-a4e7-b17f4cd6b16b.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/657fc62b-d38f-4001-8b3d-6abc7c1172fb.undefined)
 
 **节点功能**
 
@@ -705,7 +705,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 技能槽位 | 枚举 |  |
@@ -716,7 +716,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **1\. 获取指定预瞄准的基准对象**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/f61df91f-04cf-4058-b7fd-5d077b37cfca.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/4a1f414b-9179-47eb-af98-b25a83bc4cd8.undefined)
 
 **节点功能**
 
@@ -724,7 +724,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 预瞄准序号 | 整数 |  |
@@ -733,7 +733,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **2\. 获取预瞄结果**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/55be3914-1774-41d7-9b25-76b5686c2993.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/9bb8d11f-348e-47e4-8fdb-4800b86ae30a.undefined)
 
 **节点功能**
 
@@ -741,7 +741,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 预瞄准序号 | 整数 |  |
@@ -753,7 +753,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **3\. 获取预瞄持续时长**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/99dbfe17-9587-4992-889c-00b23ab70cd6.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/9723ad25-b997-4783-969d-6c229730b5c7.undefined)
 
 **节点功能**
 
@@ -761,7 +761,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 预瞄准序号 | 整数 |  |
@@ -770,7 +770,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **4\. 获取当前生效的预瞄准序号**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/6e30db79-5e21-4dbc-94f5-d4990dc8c7ef.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/a2f9e934-5542-47eb-b98b-5f69a6fb408a.undefined)
 
 **节点功能**
 
@@ -778,14 +778,14 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 预瞄准序号 | 整数 |  |
 
 ## **5\. 获取预瞄碰撞检测结果数量**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/992653fe-85dc-45e3-a283-6e320d3840c2.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/5f52504f-a073-4cce-ba5f-fa8c948fee82.undefined)
 
 **节点功能**
 
@@ -793,7 +793,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 预瞄准序号 | 整数 |  |
@@ -802,7 +802,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **6\. 获取预瞄射线命中信息**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/c3b225e7-9d9f-456d-a4a3-d36265f978cd.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/1bb332d9-b1a8-4489-a950-5e3e3c988192.undefined)
 
 **节点功能**
 
@@ -810,7 +810,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 预瞄准序号 | 整数 |  |
@@ -820,7 +820,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **7\. 获取预瞄准摇杆是否处于死区**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/29ce98aa-0943-400d-af3e-7a7668fc9636.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/23786366-dcd7-4115-9faf-3d4316f6f792.undefined)
 
 **节点功能**
 
@@ -828,7 +828,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 预瞄准序号 | 整数 |  |
@@ -837,7 +837,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **8\. 查询预瞄准结束原因**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/7b1654fc-ce4f-4e92-9eb6-d228b9542b25.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/a0a46377-669d-4a83-947e-b00f2cb08d79.undefined)
 
 **节点功能**
 
@@ -845,7 +845,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 预瞄准序号 | 整数 |  |
@@ -855,7 +855,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **1\. 获取光标是否激活**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/3ea401b1-12dd-42c7-94d6-b1ea181f9987.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/8a113cf2-d02e-4b06-bbf2-af2415aa4234.undefined)
 
 **节点功能**
 
@@ -863,14 +863,14 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 是否激活 | 布尔值 |  |
 
 ## **2\. 获取光标命中结果**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/732b7843-611f-49ac-a539-b903480928e8.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/21f8243b-4911-481b-91af-3e9f5ef1cbf5.undefined)
 
 **节点功能**
 
@@ -878,7 +878,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 命中实体列表 | 实体列表 |  |
@@ -887,7 +887,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **3\. 获取光标屏幕坐标**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/55f318d5-22a7-490a-9a8b-5f06f0c09804.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/472e405d-c4e5-4831-b474-6f8c2593f1e0.undefined)
 
 **节点功能**
 
@@ -895,7 +895,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 屏幕X | 浮点数 |  |
@@ -903,7 +903,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **4\. 获取光标视口坐标**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/3a2b2825-3e44-40ba-93ec-7ebdfdd0d146.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/4ddb4d47-c003-4211-842b-197d4ffe7f03.undefined)
 
 **节点功能**
 
@@ -911,7 +911,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 视口X | 浮点数 |  |
@@ -921,7 +921,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **1\. 获取实体的单位标签列表**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/e57a8596-5dd6-4535-83b5-3b5408354175.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/16e4eaeb-6c82-40d9-92d2-adb26850f70d.undefined)
 
 **节点功能**
 
@@ -929,7 +929,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体 | 实体 |  |
@@ -937,7 +937,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **2\. 获取单位标签的实体列表**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/eaad97c6-83b3-4bc2-84d9-c44db94543f6.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/8b2fd184-0008-4cc0-88c1-27e0f059b4cc.undefined)
 
 **节点功能**
 
@@ -945,7 +945,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 单位标签索引 | 整数 |  |
@@ -955,7 +955,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **1\. 获取局部变量**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/802e4e50-2278-4625-9a75-1ea11cede370.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/08bc1413-f2c2-4af0-a512-e1d5136cb868.undefined)
 
 **节点功能**
 
@@ -963,7 +963,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 变量名 | 字符串 |  |
@@ -973,7 +973,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **1\. 获取指定实体的仇恨目标**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/482ccf88-a0fd-4595-b0b8-0c9ce0503711.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/306f4ebd-7ca6-4b4a-bda7-910e2b81d1a8.undefined)
 
 **节点功能**
 
@@ -983,7 +983,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 指定实体 | 实体 |  |
@@ -991,7 +991,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **2\. 获取指定实体的仇恨列表**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/6d9942cf-4b2d-46d8-a178-7bc54b8a3236.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/ce5b1eb9-d046-404e-86d1-6113c10cfe63.undefined)
 
 **节点功能**
 
@@ -1001,7 +1001,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 指定实体 | 实体 |  |
@@ -1009,7 +1009,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **3\. 查询指定实体是否入战**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/cc4e4bc8-d2b3-483b-97a8-8519ac903633.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/f017859d-d756-48b5-8ba7-0ed75596d1ba.undefined)
 
 **节点功能**
 
@@ -1019,7 +1019,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体 | 实体 |  |
@@ -1029,7 +1029,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **1\. 获取碰撞触发器内所有实体**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/9854dca0-4a0b-4153-8c99-1e2f89cb307a.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/9babc568-574b-4bb5-925e-18ce16446f41.undefined)
 
 **节点功能**
 
@@ -1037,7 +1037,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体 | 实体 |  |
@@ -1048,7 +1048,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **1\. 获取射线检测结果**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/217e52bb-1fbb-4e4f-873b-960e96ef3907.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/139b68ff-cdf9-4152-9d8c-8df233d7f6f7.undefined)
 
 **节点功能**
 
@@ -1056,7 +1056,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 检测发起者实体 | 实体 |  |
@@ -1073,7 +1073,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **1\. 获取扫描组件当前扫描到的实体**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/1e6e41b2-90f4-4378-b32a-4b23725a2a38.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/49a4a487-d768-41a6-97cf-04ff9ae78e51.undefined)
 
 **节点功能**
 
@@ -1081,7 +1081,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 对应实体 | 实体 |  |
@@ -1089,7 +1089,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **2\. 获取扫描组件可扫描的所有合法对象**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/cf264c1d-7fa1-4d46-a8c9-a112168dc6d5.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/49b76d86-3f35-4230-a48a-8b478b46e431.undefined)
 
 **节点功能**
 
@@ -1097,14 +1097,14 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 对象列表 | 实体列表 |  |
 
 ## **3\. 获取实体扫描状态**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/02fe10da-46aa-47c4-a9b8-f28667a15a2a.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/0b4276e0-58af-4cf2-94fd-ac59e3dba1cc.undefined)
 
 **节点功能**
 
@@ -1112,7 +1112,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体 | 实体 |  |
@@ -1120,7 +1120,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **4\. 获取实体当前生效的扫描标签**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/579d71da-8f02-4a46-be8b-9a7e4232129a.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/e43a0d41-056f-4fdd-be5e-eeae71e61e52.undefined)
 
 **节点功能**
 
@@ -1128,7 +1128,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体 | 实体 |  |
@@ -1138,7 +1138,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **1\. 以键查询字典值**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/9ef995c6-7d1f-473a-b259-c4062cc444d4.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/9efc5026-b92f-4930-9aa5-87b14ff9c39b.undefined)
 
 **节点功能**
 
@@ -1146,7 +1146,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 字典 | 泛型 |  |
@@ -1155,7 +1155,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **2\. 查询字典是否包含特定键**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/197987e5-9369-416d-8fbf-d4aec8cfe0ee.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/d6c02384-632e-4aa7-b105-1d12de5d3a18.undefined)
 
 **节点功能**
 
@@ -1163,7 +1163,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 字典 | 泛型 |  |
@@ -1172,7 +1172,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **3\. 查询字典是否包含特定值**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/82d004f3-b0f9-4468-9059-bbb816444cb0.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/7f93fe80-bf64-4154-b6f3-3face25d5880.undefined)
 
 **节点功能**
 
@@ -1180,7 +1180,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 字典 | 泛型 |  |
@@ -1189,7 +1189,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **4\. 查询字典长度**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/eaf65df6-1882-4678-9813-d2237d4ff31d.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/53916148-c768-4a24-a958-642312ba70f8.undefined)
 
 **节点功能**
 
@@ -1197,7 +1197,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 字典 | 泛型 |  |
@@ -1205,7 +1205,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **5\. 获取字典中值组成的列表**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/bd32e0d2-365b-4355-ad47-efa578f5a419.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/a314bb58-6fe6-413d-b890-11369fd8a7d2.undefined)
 
 **节点功能**
 
@@ -1213,7 +1213,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 字典 | 泛型 |  |
@@ -1221,7 +1221,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **6\. 获取字典中键组成的列表**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/90bba19a-e76b-4fbe-b6ce-2bedf5811b77.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/525d01c8-609b-4be1-94da-986b041b2830.undefined)
 
 **节点功能**
 
@@ -1229,7 +1229,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 字典 | 泛型 |  |
@@ -1239,7 +1239,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 ## **1\. 实体是否携带指定单位状态**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/c566a4d3-0a3c-41c2-ba8a-d0467af96fc0.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mholjx05ji8w/2726e06a-e096-4468-8cc4-b91699592f06.undefined)
 
 **节点功能**
 
@@ -1247,7 +1247,7 @@ crawledAt: 2026-11-04T15:47:33.527Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体 | 实体 |  |

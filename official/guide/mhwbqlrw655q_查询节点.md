@@ -6,14 +6,14 @@ sourceURL: https://act.mihoyo.com/ys/ugc/tutorial/detail/mhwbqlrw655q
 description: undefined
 language: zh
 scope: guide
-crawledAt: 2026-11-04T15:47:18.961Z
+crawledAt: 2026-12-16T07:11:20.397Z
 ---
 
 # **一、通用**
 
 ## **1\. 获取局部变量**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/ed7616e4-d6ec-4ff6-a5fb-7ff92ec0c82c.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/84112ae0-305e-4781-be1e-ba75eec1bc70.undefined)
 
 **节点功能**
 
@@ -25,7 +25,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 初始值 | 泛型 | 可以设置局部变量的初始默认值 |
@@ -34,7 +34,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 ## **2\. 查询对局游玩方式及人数**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/b2865781-916c-4853-bf8b-b36fc0dd792e.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/bed8aa8d-5e37-49d9-a3aa-7786a5cc4518.undefined)
 
 **节点功能**
 
@@ -42,7 +42,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 游玩人数 | 整数 |  |
@@ -52,7 +52,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 ## **1\. 获取随机浮点数**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/3fed8788-ed8f-4892-aaf5-eb56ed34c9e3.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/357ff3e6-25ca-4352-a476-91caa994ff5e.undefined)
 
 **节点功能**
 
@@ -60,7 +60,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 下限 | 浮点数 |  |
@@ -69,7 +69,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 ## **2\. 权重随机**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/b8d70305-83cb-4279-980c-3cc5e98b456a.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/c9580489-8bd5-4413-9413-82e899bfdeae.undefined)
 
 **节点功能**
 
@@ -79,7 +79,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 权重列表 | 整数列表 |  |
@@ -87,7 +87,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 ## **3\. 圆周率**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/c5664ba6-e577-4884-996a-5d5c38d6dae5.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/3ae0ec58-65a1-47ca-9252-82fe2b89e1eb.undefined)
 
 **节点功能**
 
@@ -95,14 +95,14 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 圆周率（π） | 浮点数 |  |
 
 ## **4\. 三维向量：零向量**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/7413face-3168-44a6-9ab9-dd1b50a93a97.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/0ab7af17-4104-4fc5-afa1-dbaabf457cc4.undefined)
 
 **节点功能**
 
@@ -110,14 +110,14 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | (0,0,0) | 三维向量 |  |
 
 ## **5\. 三维向量：上方**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/c0d976b8-424b-4e29-95dc-7adfbfa4135c.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/a09fb045-32e9-446d-b66e-38818acd7d10.undefined)
 
 **节点功能**
 
@@ -125,14 +125,14 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | (0,1,0) | 三维向量 |  |
 
 ## **6\. 三维向量：下方**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/071f8a6f-536f-4975-8732-c55562f8259a.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/67aa9749-ba79-4de2-8c44-8147be1464e4.undefined)
 
 **节点功能**
 
@@ -140,14 +140,14 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | (0,-1,0) | 三维向量 |  |
 
 ## **7\. 三维向量：左侧**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/ede119d0-3e38-4c28-bb06-36b64926dbb5.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/c08287dc-f7c0-4a63-aa67-2be3f337f7c0.undefined)
 
 **节点功能**
 
@@ -155,14 +155,14 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | (-1,0,0) | 三维向量 |  |
 
 ## **8\. 三维向量：右侧**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/1e977e3c-67b1-4ae5-90aa-ea50e9985a2f.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/1f33ca79-7cba-4735-89ac-fffed24adb12.undefined)
 
 **节点功能**
 
@@ -170,14 +170,14 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | (1,0,0) | 三维向量 |  |
 
 ## **9\. 三维向量：前方**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/84901c79-489d-451c-9576-132e413bb863.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/8c49a75f-530f-4c1e-80ee-9e4721d70018.undefined)
 
 **节点功能**
 
@@ -185,14 +185,14 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | (0,0,1) | 三维向量 |  |
 
 ## **10\. 三维向量：后方**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/c63e4815-f421-4a78-90da-a0123e602637.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/02ae6b18-31df-410e-a786-2c297583e3eb.undefined)
 
 **节点功能**
 
@@ -200,14 +200,14 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | (0,0,-1) | 三维向量 |  |
 
 ## **11\. 获取随机整数**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/224b5799-36d1-45d0-87bc-47a707bc34b2.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/635bdcc8-97ce-44b9-92fd-91b868100ab8.undefined)
 
 **节点功能**
 
@@ -215,7 +215,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 下限 | 整数 |  |
@@ -224,7 +224,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 ## **12\. 查询时间戳（UTC+0时区）**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/650c1528-f950-4fa1-99ed-40a6b0d058cf.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/9f947d35-e7e4-4b02-bb1f-70d7f8caa5ca.undefined)
 
 **节点功能**
 
@@ -232,14 +232,14 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 时间戳 | 整数 |  |
 
 ## **13\. 查询服务器时区**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/525554fd-e2dc-4748-b7ea-46a8e768639e.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/2e399819-7c58-4ec4-9376-367d1a28c82f.undefined)
 
 **节点功能**
 
@@ -247,7 +247,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 时区 | 整数 |  |
@@ -256,7 +256,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 ## **1\. 列表是否包含该值**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/691cbdeb-4a10-4d39-8860-af1af1a7e5fe.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/eb949aad-98c7-47f1-bb00-ccd388cff8bc.undefined)
 
 **节点功能**
 
@@ -264,7 +264,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 列表 | 泛型 |  |
@@ -273,7 +273,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 ## **2\. 查找列表并返回值的序号**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/871627fa-6929-4313-9185-9f00eef343dc.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/fa5d3ed1-a1f6-4a52-9787-a81dc8f0e62d.undefined)
 
 **节点功能**
 
@@ -283,7 +283,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标列表 | 泛型 |  |
@@ -292,7 +292,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 ## **3\. 获取列表对应值**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/7d7ade86-a20b-41a9-953c-77bb83da1a21.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/d5e2c161-0b0b-49ef-9d2d-83f297c7742c.undefined)
 
 **节点功能**
 
@@ -300,7 +300,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 列表 | 泛型 |  |
@@ -309,7 +309,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 ## **4\. 获取列表长度**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/bbcb21c2-ced7-450a-9213-e63ee429f06d.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/7e03c27f-9e74-4306-a860-b8638c0ca07f.undefined)
 
 **节点功能**
 
@@ -317,7 +317,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 列表 | 泛型 |  |
@@ -325,7 +325,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 ## **5\. 获取列表最大值**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/f1cbd2f9-0dbb-4bd8-82ae-c7638815555b.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/32b66a83-77e6-49b0-9b2d-083b56428666.undefined)
 
 **节点功能**
 
@@ -333,7 +333,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 列表 | 泛型 |  |
@@ -341,7 +341,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 ## **6\. 获取列表最小值**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/997ad181-8207-4751-b7e5-86011e7daaf3.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/ba6335b9-087d-4aec-a8f3-4ed090eb5a97.undefined)
 
 **节点功能**
 
@@ -349,7 +349,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 列表 | 泛型 |  |
@@ -359,7 +359,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 ## **1\. 获取自定义变量**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/1c9b59d1-b31a-4442-81ec-7db986458988.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/30ff52b4-f5aa-427c-be4e-b732c3d1265e.undefined)
 
 **节点功能**
 
@@ -369,7 +369,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体 | 实体 |  |
@@ -378,7 +378,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 ## **2\. 获取节点图变量**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/d7b415b7-2167-4deb-a575-06611253fc1e.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/f85c102e-6ce3-4848-a258-c5123d4972ca.undefined)
 
 **节点功能**
 
@@ -388,7 +388,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 变量名 | 字符串 |  |
@@ -396,7 +396,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 ## **3\. 查询自定义变量快照**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/38e8667b-2e2c-40e8-ac57-13bd59cd6c14.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/a144aca2-bef6-4571-90f0-25dff9c922bf.undefined)
 
 **节点功能**
 
@@ -406,7 +406,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 自定义变量组件快照 | 自定义变量快照 |  |
@@ -417,7 +417,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 ## **1\. 获取预设状态**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/ee20de39-ec04-47a9-b87b-bd85a661ffc6.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/76e2323a-9138-4e86-8ca6-b61a0a2d8f02.undefined)
 
 **节点功能**
 
@@ -425,7 +425,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体 | 实体 |  |
@@ -436,7 +436,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 ## **1\. 获取自身实体**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/599ce56c-01e7-4d43-a617-388a27a275f7.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/2f0e7f37-7db9-4ea9-a303-9b2793a066f4.undefined)
 
 **节点功能**
 
@@ -444,14 +444,14 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 自身实体 | 实体 |  |
 
 ## **2\. 以GUID查询实体**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/5adc71ac-fdf6-4be9-a2aa-6df38c9d11a3.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/08d3604f-1c64-4aa9-9176-af823c23dc71.undefined)
 
 **节点功能**
 
@@ -459,7 +459,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | GUID | GUID |  |
@@ -467,7 +467,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 ## **3\. 以实体查询GUID**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/e77edc26-2d0f-4df4-8833-76d6d68d216b.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/93d5a930-e506-4b65-a13b-a7ba6541823d.undefined)
 
 **节点功能**
 
@@ -475,7 +475,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 实体 | 实体 |  |
@@ -483,7 +483,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 ## **4\. 获取实体位置与旋转**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/0f28cf8d-3eab-439f-8a50-ae4b40f352eb.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/794b2c6e-51ca-4a84-b3a7-91367d27130a.undefined)
 
 **节点功能**
 
@@ -493,7 +493,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体 | 实体 |  |
@@ -502,7 +502,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 ## **5\. 获取实体类型**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/eb9f032a-9158-42a5-a858-9d2bb836709e.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/d5768807-0f51-422d-9c6b-0d216681faed.undefined)
 
 **节点功能**
 
@@ -510,7 +510,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体 | 实体 |  |
@@ -518,7 +518,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 ## **6\. 获取场上所有实体**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/40a84adf-e508-46d6-9e68-3163a7313878.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/76acd52a-4949-41c3-b6fc-c94863f6cb16.undefined)
 
 **节点功能**
 
@@ -526,14 +526,14 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 实体列表 | 实体列表 |  |
 
 ## **7\. 获取场上指定类型实体**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/41155117-6119-44b6-8f9f-03283514099c.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/0cefe261-2ab0-4358-bc0b-3220482689e1.undefined)
 
 **节点功能**
 
@@ -541,7 +541,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 实体类型 | 枚举 | 分为关卡、物件、玩家、角色、造物 |
@@ -549,7 +549,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 ## **8\. 获取场上指定元件ID的实体**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/5a921178-9861-4818-b98f-4ed540d0e439.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/7f5ad586-0fcf-475e-9edb-6573f366be2b.undefined)
 
 **节点功能**
 
@@ -557,7 +557,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 元件ID | 元件ID |  |
@@ -565,7 +565,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 ## **9\. 获取指定类型的实体列表**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/577efc9c-3151-43ba-bc54-477f66960d2e.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/7ffe160e-b92d-4ca6-99cd-cb4ee585e42f.undefined)
 
 **节点功能**
 
@@ -573,7 +573,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体列表 | 实体列表 |  |
@@ -582,7 +582,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 ## **10\. 获取指定元件ID的实体列表**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/d74730bb-d14f-49c5-b550-6841a4aaa8fc.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/48b5932a-11bb-4d1e-8474-21c1c93b1d01.undefined)
 
 **节点功能**
 
@@ -590,7 +590,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体列表 | 实体列表 |  |
@@ -599,7 +599,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 ## **11\. 获取指定阵营的实体列表**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/77e392e8-70bd-4bb8-ba0f-42849e784a87.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/3bc3aa16-38e3-40ea-aa33-28848159203c.undefined)
 
 **节点功能**
 
@@ -607,7 +607,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体列表 | 实体列表 |  |
@@ -616,7 +616,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 ## **12\. 获取指定范围的实体列表**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/153b3356-d38d-40c0-956c-216c510e4bb1.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/fa4c374e-82c3-4d14-be37-ebdd2e37b99b.undefined)
 
 **节点功能**
 
@@ -624,7 +624,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体列表 | 实体列表 |  |
@@ -634,7 +634,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 ## **13\. 查询实体是否在场**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/4d71de4e-f9fb-4e91-a357-dc1583667af0.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/38ca39e2-646d-42bd-bf46-7d650fa2d9f6.undefined)
 
 **节点功能**
 
@@ -644,7 +644,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体 | 实体 |  |
@@ -652,7 +652,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 ## **14\. 获取物件属性**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/90debd12-dc16-47c8-a4f2-8a9d4bac439b.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/b2a3f832-dca2-4b90-ae77-072075b6c957.undefined)
 
 **节点功能**
 
@@ -660,7 +660,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 物件实体 | 实体 |  |
@@ -674,7 +674,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 ## **15\. 获取实体向前向量**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/e726f83b-7249-4045-9621-28fc4607c6b4.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/94dc9c3e-1417-463a-bb26-9402a3d605e5.undefined)
 
 **节点功能**
 
@@ -682,7 +682,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体 | 实体 |  |
@@ -690,7 +690,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 ## **16\. 获取实体向右向量**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/5a5f8bc9-f0f3-4ae6-a08b-9ba6997073e4.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/bce9d424-9531-44f4-9856-f1b160b7928b.undefined)
 
 **节点功能**
 
@@ -698,7 +698,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体 | 实体 |  |
@@ -706,7 +706,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 ## **17\. 获取实体向上向量**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/c7705f3c-e6e4-4f6b-ba0f-d44f7954484a.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/03c87790-c1e7-490d-a0f3-052ccc7b895a.undefined)
 
 **节点功能**
 
@@ -714,7 +714,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体 | 实体 |  |
@@ -722,7 +722,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 ## **18\. 查询角色当前移动速度**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/36306dbf-9388-447d-b63d-d642851f1f92.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/74bb941f-5784-4562-918d-f901a9f359c5.undefined)
 
 **节点功能**
 
@@ -730,7 +730,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 角色实体 | 实体 |  |
@@ -739,7 +739,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 ## **19\. 获取角色属性**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/1a91d37d-8860-44be-bcb0-ecc87a1ef2cb.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/124de906-7b54-4e68-a886-8823f025a612.undefined)
 
 **节点功能**
 
@@ -747,7 +747,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体 | 实体 |  |
@@ -764,7 +764,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 ## **20\. 获取拥有者实体**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/ef5d0e51-e005-4086-a3d8-1c91d5c4a412.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/3898ef46-5e6b-43c8-b0b1-f8679e9a4e21.undefined)
 
 **节点功能**
 
@@ -772,7 +772,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体 | 实体 |  |
@@ -780,7 +780,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 ## **21\. 获取实体拥有的实体列表**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/189534f6-16d9-4e5f-be3c-ec237ca47e40.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/f81a1ed0-807a-4ee5-a16b-e2ef088e62b9.undefined)
 
 **节点功能**
 
@@ -788,7 +788,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体 | 实体 |  |
@@ -796,7 +796,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 ## **22\. 获取实体进阶属性**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/d0366021-7c72-4503-9400-f998bca6b097.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/660a2b7d-d0de-4e21-bf77-ee9a282b46a8.undefined)
 
 **节点功能**
 
@@ -804,7 +804,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体 | 实体 |  |
@@ -819,7 +819,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 ## **23\. 获取实体元素属性**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/e35f7098-217e-4b26-960d-2b4af4d8ec88.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/68d96e16-6162-42a6-9f36-9f6dd2cb1707.undefined)
 
 **节点功能**
 
@@ -827,7 +827,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体 | 实体 |  |
@@ -850,7 +850,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 ## **24\. 查询实体的元素附着状态**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/ae5c1441-4fb9-4f92-a70c-cd4d83b43f35.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/f3c68c2a-23ac-4e0c-bcb4-100d50effa0c.undefined)
 
 **节点功能**
 
@@ -858,7 +858,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体 | 实体 |  |
@@ -877,7 +877,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 ## **25\. 获取模型颜色和材质**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/d20621ac-3ebf-4701-8d41-aef573e8d836.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/9a954050-f672-4cd3-896e-718013cd63b8.undefined)
 
 **节点功能**
 
@@ -885,7 +885,7 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体 | 实体 |  |
@@ -896,11 +896,30 @@ crawledAt: 2026-11-04T15:47:18.961Z
 | 出参 | 是否开启自定义材质 | 布尔值 |  |
 | 出参 | 材质 | 枚举 |  |
 
+## **26\. 获取物件模型参数**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/e5c4558d-b742-461f-b67a-3d6111a16765.undefined)
+
+**节点功能**
+
+可以获取对应物件实体当前生效的模型参数
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 目标实体 | 实体 |  |
+| 出参 | 是否启用自定义模型参数 | 布尔值 |  |
+| 出参 | 参数生效类型 | 枚举 |  |
+| 出参 | 金属度(%) | 浮点数 |  |
+| 出参 | 平滑度(%) | 浮点数 |  |
+
 # **七、关卡相关**
 
 ## **1\. 查询游戏已进行时间**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/da7b97c0-c812-4421-8a1f-7e92b640807f.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/275ca50d-f16a-4c42-b632-76efc17c7f74.undefined)
 
 **节点功能**
 
@@ -908,1762 +927,1796 @@ crawledAt: 2026-11-04T15:47:18.961Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 游戏已进行时间 | 整数 |  |
 
 ## **2\. 查询当前环境时间**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/27c1c7ea-009c-479e-aa80-fdc89eeb3da2.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/70a23e0b-50cf-4373-992c-39417fc6f430.undefined)
 
 **节点功能**
 
-查询当前的环境时间，范围为\[0,24)\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 出参 | 当前环境时间 | 浮点数 | 获取到的值范围为\[0,24) |\
-| 出参 | 当前循环天数 | 整数 | 当前已经循环了多少天 |\
-\
-# **八、阵营相关**\
-\
-## **1\. 查询实体阵营**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/c2b0734f-8c12-443b-89b5-4b1f09c66ac8.undefined)\
-\
-**节点功能**\
-\
-查询指定实体的阵营\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 目标实体 | 实体 |  |\
-| 出参 | 阵营 | 阵营 |  |\
-\
-## **2\. 查询阵营是否敌对**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/6367e61b-b165-450d-a8c1-a845b7f54681.undefined)\
-\
-**节点功能**\
-\
-查询两个阵营是否敌对\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 阵营1 | 阵营 |  |\
-| 入参 | 阵营2 | 阵营 |  |\
-| 出参 | 是否敌对 | 布尔值 |  |\
-\
-# **九、玩家与角色相关**\
-\
-## **1\. 获取在场玩家实体列表**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/d140853e-9965-4e9f-b409-e7ad60b812b5.undefined)\
-\
-**节点功能**\
-\
-获取在场所有玩家实体组成的列表\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 出参 | 玩家实体列表 | 实体列表 |  |\
-\
-## **2\. 获取指定玩家所有角色实体**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/e1f4eab6-c17f-4f79-b925-36c51f292010.undefined)\
-\
-**节点功能**\
-\
-获取指定玩家实体的所有角色实体列表\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 玩家实体 | 实体 |  |\
-| 出参 | 角色实体列表 | 实体列表 |  |\
-\
-## **3\. 获取角色归属的玩家实体**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/71793380-5efa-49fe-aa88-55280ee55a7c.undefined)\
-\
-**节点功能**\
-\
-获取角色实体所归属的玩家实体\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 角色实体 | 实体 |  |\
-| 出参 | 所属玩家实体 | 实体 |  |\
-\
-## **4\. 获取玩家剩余复苏次数**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/6749b8db-c5ec-44b3-bcf5-e71e4d96b5c6.undefined)\
-\
-**节点功能**\
-\
-获取指定玩家实体的剩余复苏次数\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 玩家实体 | 实体 |  |\
-| 出参 | 剩余次数 | 整数 |  |\
-\
-## **5\. 获取玩家复苏耗时**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/e173e327-ed97-4a25-b148-ab1e81d15506.undefined)\
-\
-**节点功能**\
-\
-获取指定玩家实体的复苏耗时，单位秒\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 玩家实体 | 实体 |  |\
-| 出参 | 时长 | 整数 |  |\
-\
-## **6\. 查询玩家角色是否全部倒下**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/abde6d11-1c96-4eed-b998-41ffb256a632.undefined)\
-\
-**节点功能**\
-\
-查询玩家的所有角色是否已全部倒下\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 玩家实体 | 实体 |  |\
-| 出参 | 结果 | 布尔值 |  |\
-\
-## **7\. 根据玩家序号获取玩家GUID**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/086de54c-65a3-4fb2-a5a8-c50cd5be32f4.undefined)\
-\
-**节点功能**\
-\
-根据玩家序号获取玩家GUID，玩家序号即该玩家为玩家几\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 玩家序号 | 整数 |  |\
-| 出参 | 玩家GUID | GUID |  |\
-\
-## **8\. 根据玩家GUID获取玩家序号**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/6913fed3-b82d-467b-a012-0f5a7c44b7e3.undefined)\
-\
-**节点功能**\
-\
-根据玩家GUID获取玩家序号，玩家序号即该玩家为玩家几\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 玩家GUID | GUID |  |\
-| 出参 | 玩家序号 | 整数 |  |\
-\
-## **9\. 获取玩家昵称**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/da704c75-1d0d-4bc3-8f64-566802977e36.undefined)\
-\
-**节点功能**\
-\
-获取玩家的昵称\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 玩家实体 | 实体 |  |\
-| 出参 | 玩家昵称 | 字符串 |  |\
-\
-## **10\. 获得玩家客户端输入设备类型**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/3b3b0a46-5416-4190-99ff-c441cdb2253f.undefined)\
-\
-**节点功能**\
-\
-获得玩家的客户端输入设备类型，根据用户界面的映射方式决定\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 玩家实体 | 实体 |  |\
-| 出参 | 输入设备类型 | 枚举 | 分为键盘鼠标、手柄、触屏 |\
-\
-## **11\. 查询经典模式角色编号**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/c505551c-5e78-4476-b2b6-820ce581f624.undefined)\
-\
-**节点功能**\
-\
-仅经典模式可用，查询目标角色的角色编号，可以查看附录对应具体是哪位角色 [经典模式角色编号一览](https://act.mihoyo.com/ys/ugc/tutorial//detail/mh4imrrhzdzi)\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 目标角色 | 实体 |  |\
-| 出参 | 角色编号 | 整数 |  |\
-\
-## **12\. 获取指定玩家的前台角色**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/68fb849c-d973-4e77-8db7-a353e971042d.undefined)\
-\
-**节点功能**\
-\
-仅经典模式可用，获取玩家队伍内的前台角色\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 玩家实体 | 实体 |  |\
-| 出参 | 前台角色实体 | 实体 |  |\
-\
-# **十、跟随运动器**\
-\
-## **1\. 获取跟随运动器的目标**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/f62588bb-f032-4be4-9382-10277c70d916.undefined)\
-\
-**节点功能**\
-\
-获取跟随运动器的目标，可以获取目标实体和实体的GUID\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 目标实体 | 实体 |  |\
-| 出参 | 跟随目标实体 | 实体 |  |\
-| 出参 | 跟随目标GUID | GUID |  |\
-\
-# **十一、全局计时器**\
-\
-## **1\. 获取全局计时器当前时间**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/88e4c9c0-ea7c-4544-8ef8-29b84490368f.undefined)\
-\
-**节点功能**\
-\
-获取目标实体上指定全局计时器的当前时间\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 目标实体 | 实体 |  |\
-| 入参 | 计时器名称 | 字符串 |  |\
-| 出参 | 当前时间 | 浮点数 |  |\
-\
-# **十二、界面控件组**\
-\
-## **1\. 获取玩家当前界面布局**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/730f631a-dd1d-4e01-be39-1984dbf17704.undefined)\
-\
-**节点功能**\
-\
-获取指定玩家实体上当前生效的界面布局的索引\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 玩家实体 | 实体 |  |\
-| 出参 | 布局索引 | 整数 |  |\
-\
-# **十三、造物**\
-\
-## **1\. 获取造物当前目标**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/06e0bca6-bc54-41be-9175-437feed3292e.undefined)\
-\
-**节点功能**\
-\
-根据造物当前行为的不同，目标实体也不尽相同。\
-\
-例如当造物在攻击敌方时，造物的目标为敌方指定实体。\
-\
-例如当造物在对友方进行治疗时，造物的目标为友方指定实体。\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 造物实体 | 实体 | 运行时的造物实体 |\
-| 出参 | 目标实体 | 实体 | 造物当前的智能选取目标实体 |\
-\
-## **2\. 获取造物属性**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/241a01a9-0e05-4347-b06d-eb0f70416dcd.undefined)\
-\
-**节点功能**\
-\
-获取指定造物的属性\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 造物实体 | 实体 |  |\
-| 出参 | 等级 | 整数 |  |\
-| 出参 | 当前生命值 | 浮点数 |  |\
-| 出参 | 上限生命值 | 浮点数 |  |\
-| 出参 | 当前攻击力 | 浮点数 |  |\
-| 出参 | 基础攻击力 | 浮点数 |  |\
-| 出参 | 受打断值上限 | 浮点数 |  |\
-| 出参 | 当前受打断值 | 浮点数 |  |\
-| 出参 | 当前受打断状态 | 枚举 |  |\
-| 出参 | 造物重量 | 浮点数 |  |\
-\
-## **3\. 获取默认模式的造物仇恨列表**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/11fe1e39-bfc1-493b-b139-68398662d852.undefined)\
-\
-**节点功能**\
-\
-获取造物的默认仇恨模式的仇恨列表，即仅仇恨配置为【默认类型】时，该节点才会有正确的输出列表\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 造物实体 | 实体 | 运行时的造物实体 |\
-| 出参 | 仇恨列表 | 实体列表 | 造物当前对哪些实体有仇恨，该列表是无序的 |\
-\
-# **十四、职业**\
-\
-## **1\. 查询玩家职业**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/f47e3160-1ee1-4a3d-9096-93c6a1ad07e6.undefined)\
-\
-**节点功能**\
-\
-查询玩家当前的职业，会输出该职业的配置ID\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 玩家实体 | 实体 |  |\
-| 出参 | 职业配置ID | 配置ID |  |\
-\
-## **2\. 查询玩家职业的等级**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/9e65d74a-6593-4d35-9e4c-7d6c00bbd87a.undefined)\
-\
-**节点功能**\
-\
-查询玩家指定职业的等级\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 玩家实体 | 实体 |  |\
-| 入参 | 职业配置ID | 配置ID |  |\
-| 出参 | 等级 | 整数 |  |\
-\
-# **十五、技能**\
-\
-## **1\. 查询角色技能**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/306cadf0-4769-4a23-b11b-11bc6d74d134.undefined)\
-\
-**节点功能**\
-\
-查询角色指定槽位的技能，会输出该技能的配置ID\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 角色实体 | 实体 |  |\
-| 入参 | 角色技能槽位 | 枚举 |  |\
-| 出参 | 技能配置ID | 配置ID |  |\
-\
-## **2\. 以技能实例ID查询技能配置ID**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/a9414099-15eb-4dbf-8985-271fb7e091e5.undefined)\
-\
-**节点功能**\
-\
-根据角色实体与指定技能实例ID查询对应的技能配置ID\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 角色实体 | 实体 |  |\
-| 入参 | 技能实例ID | 整数 |  |\
-| 出参 | 技能配置ID | 配置ID |  |\
-\
-## **3\. 以技能配置ID查询所有技能实例ID**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/85667cc8-f17b-49cc-87dc-1d3f2c1c02d6.undefined)\
-\
-**节点功能**\
-\
-根据角色实体与指定技能配置ID查询对应的技能实例ID列表\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 角色实体 | 实体 |  |\
-| 入参 | 技能配置ID | 配置ID |  |\
-| 出参 | 技能实例ID列表 | 整数列表 |  |\
-\
-## **4\. 以技能槽位查询所有技能实例ID**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/6536dc5d-5cda-4635-b9ef-32d08f4ccef5.undefined)\
-\
-**节点功能**\
-\
-查询角色实体对应技能槽位上的所有技能实例ID\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 角色实体 | 实体 |  |\
-| 入参 | 技能槽位 | 枚举 |  |\
-| 出参 | 技能实例ID列表 | 整数列表 |  |\
-\
-## **5\. 以技能槽位和技能配置ID查询技能实例ID**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/a45f0d70-b978-4e66-a2a3-1577bd167ee3.undefined)\
-\
-**节点功能**\
-\
-根据技能配置ID查询角色实体对应技能槽位上的技能实例ID\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 角色实体 | 实体 |  |\
-| 入参 | 技能槽位 | 枚举 |  |\
-| 入参 | 技能配置ID | 配置ID |  |\
-| 出参 | 技能实例ID | 整数 |  |\
-\
-## **6\. 查询技能属性组值**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/cc2c0b74-2772-4f75-9cf8-5b3eecf78e31.undefined)\
-\
-**节点功能**\
-\
-查询角色实体上指定技能组配置ID对应技能组的值\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 角色实体 | 实体 |  |\
-| 入参 | 技能组配置ID | 配置ID |  |\
-| 出参 | 技能组值 | 浮点数 |  |\
-\
-# **十六、单位状态**\
-\
-## **1\. 查询实体是否具有单位状态**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/33e420e6-3a4b-459f-b400-e2233d49306a.undefined)\
-\
-**节点功能**\
-\
-查询指定实体是否具有特定配置ID的单位状态\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 目标实体 | 实体 |  |\
-| 入参 | 单位状态配置ID | 配置ID |  |\
-| 出参 | 是否具有 | 布尔值 |  |\
-\
-## **2\. 根据槽位序号查询单位状态层数**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/ff828403-1483-4c1a-8092-0e281d5cdfd8.undefined)\
-\
-**节点功能**\
-\
-查询目标实体指定槽位上的特定单位状态的层数\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 查询目标实体 | 实体 |  |\
-| 入参 | 单位状态配置ID | 配置ID |  |\
-| 入参 | 槽位序号 | 整数 |  |\
-| 出参 | 层数 | 整数 |  |\
-\
-## **3\. 根据槽位序号查询单位状态施加者**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/12db3615-661a-4f5f-a0ea-30769ab80a24.undefined)\
-\
-**节点功能**\
-\
-查询目标实体指定槽位上的特定单位状态的施加者\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 查询目标实体 | 实体 |  |\
-| 入参 | 单位状态配置ID | 配置ID |  |\
-| 入参 | 槽位序号 | 整数 |  |\
-| 出参 | 施加者实体 | 实体 |  |\
-\
-## **4\. 查询单位状态的槽位序号列表**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/632b8ae0-3f3b-4d99-a116-232315a6f731.undefined)\
-\
-**节点功能**\
-\
-查询指定目标实体上特定配置ID的单位状态的所有槽位序号列表\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 查询目标实体 | 实体 |  |\
-| 入参 | 单位状态配置ID | 配置ID |  |\
-| 出参 | 槽位序号列表 | 整数列表 |  |\
-\
-# **十七、标签**\
-\
-## **1\. 获取实体单位标签列表**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/5ee43b78-f726-4757-850d-db53709b5455.undefined)\
-\
-**节点功能**\
-\
-获取目标实体上携带的所有单位标签组成的列表\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 目标实体 | 实体 |  |\
-| 出参 | 单位标签列表 | 整数列表 |  |\
-\
-## **2\. 获取单位标签的实体列表**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/2893e253-2a06-4708-9efb-d68ce3b49935.undefined)\
-\
-**节点功能**\
-\
-获取在场所有携带该单位标签的实体列表\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 单位标签索引 | 整数 |  |\
-| 出参 | 实体列表 | 实体列表 |  |\
-\
-# **十八、自定义仇恨**\
-\
-## **1\. 查询指定实体的仇恨值**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/170d778b-1e1b-4a48-934b-249cb23c9e65.undefined)\
-\
-**节点功能**\
-\
-查询目标实体在仇恨拥有者上的仇恨值\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 查询目标 | 实体 |  |\
-| 入参 | 仇恨拥有者 | 实体 |  |\
-| 出参 | 仇恨值 | 整数 |  |\
-\
-## **2\. 查询指定实体的仇恨倍率**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/cc85d6c4-d916-4d0d-bb51-6d798b0964d1.undefined)\
-\
-**节点功能**\
-\
-查询指定实体的仇恨倍率\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 查询目标 | 实体 |  |\
-| 出参 | 仇恨倍率 | 浮点数 |  |\
-\
-## **3\. 查询全局仇恨转移倍率**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/f69c510b-e97f-4b00-be9c-1320340b6d59.undefined)\
-\
-**节点功能**\
-\
-查询全局仇恨转移倍率，在【关卡设置】中可以配置\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 出参 | 全局仇恨转移倍率 | 浮点数 |  |\
-\
-## **4\. 获取指定实体的仇恨目标**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/96b5b2a4-381b-48cf-9911-f5cdc8d8ef3e.undefined)\
-\
-**节点功能**\
-\
-获取指定实体的仇恨目标\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 仇恨拥有者 | 实体 |  |\
-| 出参 | 仇恨目标 | 实体 |  |\
-\
-## **5\. 获取目标所在仇恨列表的拥有者列表**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/dbbd35f5-4d5b-4e3f-b289-e44f94fbfd63.undefined)\
-\
-**节点功能**\
-\
-查询指定目标实体在哪些实体的仇恨列表中\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 查询目标 | 实体 |  |\
-| 出参 | 仇恨拥有者列表 | 实体列表 |  |\
-\
-## **6\. 获取以目标为仇恨目标的拥有者列表**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/e561691a-beac-4205-a8cd-18f3fe06d9ab.undefined)\
-\
-**节点功能**\
-\
-查询哪些实体以目标实体为仇恨目标\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 目标实体 | 实体 |  |\
-| 出参 | 仇恨拥有者列表 | 实体列表 |  |\
-\
-## **7\. 获取指定实体的仇恨列表**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/9bbd8522-1b5e-43c6-869f-91ac368d33c7.undefined)\
-\
-**节点功能**\
-\
-获取指定实体的仇恨列表\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 目标实体 | 实体 |  |\
-| 出参 | 仇恨列表 | 实体列表 |  |\
-\
-## **8\. 查询指定实体是否已入战**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/26d19135-e0ff-4808-b308-02e3c2d8934b.undefined)\
-\
-**节点功能**\
-\
-查询指定实体是否已经入战\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 查询目标 | 实体 |  |\
-| 出参 | 是否入战 | 布尔值 |  |\
-\
-# **十九、路径**\
-\
-## **1\. 获取指定路径点信息**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/812e49d3-19d3-4d80-abc1-e37c1dc3593f.undefined)\
-\
-**节点功能**\
-\
-查询指定路径的特定路点信息\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 路径索引 | 整数 |  |\
-| 入参 | 路径路点序号 | 整数 |  |\
-| 出参 | 路点位置 | 三维向量 |  |\
-| 出参 | 路点朝向 | 三维向量 |  |\
-\
-## **2\. 获得全局路径的路点个数**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/699281e1-4ea7-4677-aa23-9c894ec54f8a.undefined)\
-\
-**节点功能**\
-\
-获得指定全局路径的路点个数\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 路径索引 | 整数 |  |\
-| 出参 | 路点个数 | 整数 |  |\
-\
-# **二十、预设点**\
-\
-## **1\. 查询预设点位置旋转**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/cb06b00b-a7a8-4012-8dc4-aedaca734af1.undefined)\
-\
-**节点功能**\
-\
-查询指定预设点的位置和旋转\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 点位索引 | 整数 |  |\
-| 出参 | 位置 | 三维向量 |  |\
-| 出参 | 旋转 | 三维向量 |  |\
-\
-## **2\. 以单位标签获取预设点位列表**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/afdfa85d-58a9-404e-963b-1a56f01cedcd.undefined)\
-\
-**节点功能**\
-\
-根据单位标签索引查询所有携带该单位标签的预设点位列表，输出值为该预设点位的索引\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 单位标签索引 | 整数 |  |\
-| 出参 | 点位索引列表 | 整数列表 |  |\
-\
-# **二十一、关卡结算**\
-\
-## **1\. 获取玩家结算排名数值**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/85924716-5e2a-4bf5-8894-66c48c61e8ef.undefined)\
-\
-**节点功能**\
-\
-获取指定玩家实体结算的排名数值\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 玩家实体 | 实体 |  |\
-| 出参 | 排名数值 | 整数 |  |\
-\
-## **2\. 获取玩家结算成功状态**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/e730dfa3-9f70-4d7b-bf62-9288a8f8e98a.undefined)\
-\
-**节点功能**\
-\
-获取玩家结算成功状态\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 玩家实体 | 实体 |  |\
-| 出参 | 结算状态 | 枚举 | 分为未定、胜利、失败 |\
-\
-## **3\. 获取阵营结算排名数值**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/2138c506-2ec7-447f-968c-4bab41f63319.undefined)\
-\
-**节点功能**\
-\
-获取指定阵营结算的排名数值\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 阵营 | 阵营 |  |\
-| 出参 | 排名数值 | 整数 |  |\
-\
-## **4\. 获取阵营结算成功状态**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/09b79307-3cd2-4bbb-8b81-aee9a9988715.undefined)\
-\
-**节点功能**\
-\
-获取阵营结算成功状态\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 阵营 | 阵营 |  |\
-| 出参 | 结算状态 | 枚举 | 分为未定、胜利、失败 |\
-\
-# **二十二、字典**\
-\
-## **1\. 以键查询字典值**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/f1fe54b5-6d2b-43ca-8220-1b39b7db7649.undefined)\
-\
-**节点功能**\
-\
-根据键查询字典中对应的值，如果键不存在，则返回类型默认值\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 字典 | 泛型 |  |\
-| 入参 | 键 | 泛型 |  |\
-| 出参 | 值 | 泛型 |  |\
-\
-## **2\. 查询字典是否包含特定键**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/d2a4f2c9-17e0-439d-8a2f-dca6ecbfe34b.undefined)\
-\
-**节点功能**\
-\
-查询指定字典是否包含特定的键\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 字典 | 泛型 |  |\
-| 入参 | 键 | 泛型 |  |\
-| 出参 | 是否包含 | 布尔值 |  |\
-\
-## **3\. 查询字典是否包含特定值**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/4200530f-ad9c-48a2-a27f-7031d1e2fd60.undefined)\
-\
-**节点功能**\
-\
-查询指定字典是否包含特定的值\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 字典 | 泛型 |  |\
-| 入参 | 值 | 泛型 |  |\
-| 出参 | 是否包含 | 布尔值 |  |\
-\
-## **4\. 获取字典中键组成的列表**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/063b1319-2efb-4950-9779-b704d852a320.undefined)\
-\
-**节点功能**\
-\
-获取字典中所有键组成的列表。由于字典中键值对是无序排列的，所以取出的键列表也不一定按照其插入顺序排列\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 字典 | 泛型 |  |\
-| 出参 | 键列表 | 泛型 |  |\
-\
-## **5\. 获取字典中值组成的列表**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/234f1de9-1356-4226-8e7a-2ca993d97bd7.undefined)\
-\
-**节点功能**\
-\
-获取字典中所有值组成的列表。由于字典中键值对是无序排列的，所以取出的值列表也不一定按照其插入顺序排列\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 字典 | 泛型 |  |\
-| 出参 | 值列表 | 泛型 |  |\
-\
-## **6\. 查询字典长度**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/05ed2665-a0b3-402d-9ab2-6b23152628e9.undefined)\
-\
-**节点功能**\
-\
-查询字典中键值对的数量\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 字典 | 泛型 |  |\
-| 出参 | 长度 | 整数 |  |\
-\
-# **二十三、商店**\
-\
-## **1\. 查询自定义商店商品出售列表**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/4766f476-56da-44f0-bc9c-9aa631f13fec.undefined)\
-\
-**节点功能**\
-\
-查询自定义商店商品出售列表，出参为商品序号组成的列表\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 商店归属者实体 | 实体 |  |\
-| 入参 | 商店序号 | 整数 |  |\
-| 出参 | 商品序号列表 | 整数列表 |  |\
-\
-## **2\. 查询背包商店物品出售列表**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/6fd2e9ea-6c24-4a94-ba68-330065495035.undefined)\
-\
-**节点功能**\
-\
-查询背包商店物品出售列表\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 商店归属者实体 | 实体 |  |\
-| 入参 | 商店序号 | 整数 |  |\
-| 出参 | 道具配置ID列表 | 配置ID列表 |  |\
-\
-## **3\. 查询商店收购物品列表**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/dc5f52a7-17ca-4f17-9875-7b367b41986d.undefined)\
-\
-**节点功能**\
-\
-查询商店收购物品列表\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 商店归属者实体 | 实体 |  |\
-| 入参 | 商店序号 | 整数 |  |\
-| 出参 | 道具配置ID列表 | 配置ID列表 |  |\
-\
-## **4\. 查询自定义商店商品出售信息**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/6e9c6bb7-1f49-4104-bd73-348f2b0a4c25.undefined)\
-\
-**节点功能**\
-\
-查询自定义商店特定商品的出售信息\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 商店归属者实体 | 实体 |  |\
-| 入参 | 商店序号 | 整数 |  |\
-| 入参 | 商品序号 | 整数 |  |\
-| 出参 | 道具配置ID | 配置ID |  |\
-| 出参 | 出售货币字典 | 字典 |  |\
-| 出参 | 所属页签序号 | 整数 |  |\
-| 出参 | 是否限购 | 布尔值 |  |\
-| 出参 | 限购数量 | 整数 |  |\
-| 出参 | 排序优先级 | 整数 |  |\
-| 出参 | 是否可出售 | 布尔值 |  |\
-\
-## **5\. 查询背包商店商品出售信息**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/505be10e-0af2-4174-82ec-841caf342610.undefined)\
-\
-**节点功能**\
-\
-查询背包商店中特定商品的出售信息\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 商店归属者实体 | 实体 |  |\
-| 入参 | 商店序号 | 整数 |  |\
-| 入参 | 道具配置ID | 配置ID |  |\
-| 出参 | 出售货币字典 | 字典 |  |\
-| 出参 | 排序优先级 | 整数 |  |\
-| 出参 | 是否可出售 | 布尔值 |  |\
-\
-## **6\. 查询商店物品收购信息**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/c2e1cfdf-3163-4289-8d3c-e77d0086dec3.undefined)\
-\
-**节点功能**\
-\
-查询商店特定物品的收购信息\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 商店归属者实体 | 实体 |  |\
-| 入参 | 商店序号 | 整数 |  |\
-| 入参 | 道具配置ID | 配置ID |  |\
-| 出参 | 收购货币字典 | 字典 |  |\
-| 出参 | 是否可收购 | 布尔值 |  |\
-\
-# **二十四、装备**\
-\
-## **1\. 获取装备词条列表**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/3af37433-226f-4c9d-b28e-537ac981a8f7.undefined)\
-\
-**节点功能**\
-\
-获取该装备实例的所有词条组成的列表\
-\
-装备初始化时，词条的数值会发生随机，所以装备实例上的装备词条也会生成对应的实例，故数据类型为整数而不是配置ID\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 装备索引 | 整数 |  |\
-| 出参 | 装备词条列表 | 整数列表 |  |\
-\
-## **2\. 获取装备词条配置ID**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/701e60bf-12f8-4d63-a0eb-3c92c1ec27da.undefined)\
-\
-**节点功能**\
-\
-根据装备实例上装备词条的序号获取该词条的配置ID\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 装备索引 | 整数 |  |\
-| 入参 | 词条序号 | 整数 |  |\
-| 出参 | 词条配置ID | 配置ID |  |\
-\
-## **3\. 获取装备词条数值**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/967aaf3c-e2ce-4170-9a3d-2992f111070f.undefined)\
-\
-**节点功能**\
-\
-获取装备实例上对应序号词条的数值\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 装备索引 | 整数 |  |\
-| 入参 | 词条序号 | 整数 |  |\
-| 出参 | 词条数值 | 浮点数 |  |\
-\
-## **4\. 查询装备标签列表**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/32b78a0a-9cb7-4052-9892-7217d17590d0.undefined)\
-\
-**节点功能**\
-\
-查询该装备实例的所有标签组成的列表\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 装备索引 | 整数 |  |\
-| 出参 | 标签列表 | 配置ID列表 |  |\
-\
-## **5\. 根据装备索引查询装备配置ID**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/86fe7de5-76d3-45e8-ad55-a6e73a7209fb.undefined)\
-\
-**节点功能**\
-\
-根据装备索引查询装备配置ID，装备实例的索引可以在【装备初始化】事件中获取到\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 装备索引 | 整数 |  |\
-| 出参 | 装备配置ID | 配置ID |  |\
-\
-## **6\. 获取指定装备栏位的装备索引**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/df6e14cf-147c-4ba3-8ed5-cd8496b27ddf.undefined)\
-\
-**节点功能**\
-\
-获取目标实体装备栏上指定行列对应装备的索引\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 目标实体 | 实体 |  |\
-| 入参 | 行 | 整数 |  |\
-| 入参 | 列 | 整数 |  |\
-| 出参 | 装备索引 | 整数 |  |\
-\
-# **二十五、道具**\
-\
-## **1\. 获取背包容量**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/ec149ebf-e5e1-4fb7-9c8d-876e23e39b40.undefined)\
-\
-**节点功能**\
-\
-获取背包容量\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 背包持有者实体 | 实体 |  |\
-| 出参 | 背包容量 | 整数 |  |\
-\
-## **2\. 获取背包道具数量**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/4b3b1a03-c263-4bf5-8ee1-d7281aadf1eb.undefined)\
-\
-**节点功能**\
-\
-获取背包内特定配置ID的道具数量\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 背包持有者实体 | 实体 |  |\
-| 入参 | 道具配置ID | 配置ID |  |\
-| 出参 | 道具数量 | 整数 |  |\
-\
-## **3\. 获取背包货币数量**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/336717a0-7521-4a27-98e2-5829c712866c.undefined)\
-\
-**节点功能**\
-\
-获取背包内特定配置ID的货币数量\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 背包持有者实体 | 实体 |  |\
-| 入参 | 货币配置ID | 配置ID |  |\
-| 出参 | 资源数量 | 整数 |  |\
-\
-## **4\. 获取背包所有基础道具**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/21d41ffd-4c30-4907-b577-94795f0bc973.undefined)\
-\
-**节点功能**\
-\
-获取背包所有基础道具，包括道具类型和对应的数量\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 背包持有者实体 | 实体 |  |\
-| 出参 | 基础道具字典 | 字典 |  |\
-\
-## **5\. 获取背包所有货币**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/6640fb52-5d30-41c0-8896-17c170834561.undefined)\
-\
-**节点功能**\
-\
-获取背包所有货币，包括货币类型和对应的数量\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 背包持有者实体 | 实体 |  |\
-| 出参 | 货币字典 | 字典 |  |\
-\
-## **6\. 获取背包所有装备**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/e1144c2a-8dda-466c-a313-2461500a991e.undefined)\
-\
-**节点功能**\
-\
-获取背包所有装备，出参为所有装备索引组成的列表\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 背包持有者实体 | 实体 |  |\
-| 出参 | 装备索引列表 | 整数列表 |  |\
-\
-## **7\. 获取掉落物组件道具数量**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/8096f2a4-cddc-4b59-85d8-cc880e674a28.undefined)\
-\
-**节点功能**\
-\
-获取掉落物元件上掉落物组件中特定配置ID的道具数量\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 掉落物实体 | 实体 |  |\
-| 入参 | 道具配置ID | 配置ID |  |\
-| 出参 | 道具数量 | 整数 |  |\
-\
-## **8\. 获取掉落物组件货币数量**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/de557193-f8c1-4711-a1ab-8c7463ee274d.undefined)\
-\
-**节点功能**\
-\
-获取掉落物元件上掉落物组件中特定配置ID的货币数量\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 掉落物实体 | 实体 |  |\
-| 入参 | 货币配置ID | 配置ID |  |\
-| 出参 | 货币数量 | 整数 |  |\
-\
-## **9\. 获取掉落物组件所有道具**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/a37e27b6-5328-434e-800e-00887af56a46.undefined)\
-\
-**节点功能**\
-\
-获取掉落物元件上掉落物组件中的所有道具\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 掉落者实体 | 实体 |  |\
-| 出参 | 道具字典 | 字典 |  |\
-\
-## **10\. 获取掉落物组件所有货币**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/1f70215f-761d-47e0-acf2-9c85f9679274.undefined)\
-\
-**节点功能**\
-\
-获取掉落物元件上掉落物组件中的所有货币\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 掉落者实体 | 实体 |  |\
-| 出参 | 货币字典 | 字典 |  |\
-\
-## **11\. 获取掉落物组件所有装备**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/3945e5d2-c563-477e-bd79-47e2072615b5.undefined)\
-\
-**节点功能**\
-\
-获取掉落物元件上掉落物组件中的所有装备\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 掉落物实体 | 实体 |  |\
-| 出参 | 装备索引列表 | 整数列表 |  |\
-\
-# **二十六、碰撞触发器**\
-\
-## **1\. 获取碰撞触发器内所有实体**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/e917ce46-c7fe-4d90-a38c-066670c6644b.undefined)\
-\
-**节点功能**\
-\
-获取目标实体上碰撞触发器组件中特定序号对应的碰撞触发器内的所有实体\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 目标实体 | 实体 |  |\
-| 入参 | 触发器序号 | 整数 |  |\
-| 出参 | 实体列表 | 实体列表 |  |\
-\
-# **二十七、小地图标识组件**\
-\
-## **1\. 查询指定小地图标识信息**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/28ac191d-3a7e-484a-9fdc-2b544515fc64.undefined)\
-\
-**节点功能**\
-\
-查询目标实体上小地图标识组件中特定序号对应的小地图标识的信息\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 目标实体 | 实体 | 运行时的实体 |\
-| 入参 | 小地图标识序号 | 整数 | 要查询的指定小地图标识的序号 |\
-| 出参 | 生效状态 | 布尔值 | 查询的小地图标识的生效状态 |\
-| 出参 | 可见标识的玩家列表 | 实体列表 | 返回可见该标识的玩家列表 |\
-| 出参 | 追踪标识的玩家列表 | 实体列表 | 返回追踪该标识的玩家列表 |\
-\
-## **2\. 获取实体的小地图标识状态**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/a8950a70-ec3b-40e9-9499-8b9c4c2b574b.undefined)\
-\
-**节点功能**\
-\
-查询实体当前小地图标识的配置及生效情况\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 目标实体 | 实体 | 运行时的实体 |\
-| 出参 | 全量小地图标识序号列表 | 整数列表 | 该实体的所有小地图标识枚举列表 |\
-| 出参 | 生效的小地图标识序号列表 | 整数列表 | 该实体的所有生效小地图标识枚举列表 |\
-| 出参 | 未生效的小地图标识序号列表 | 整数列表 | 该实体的所有未生效小地图标识枚举列表 |\
-\
-# **二十八、造物巡逻**\
-\
-## **1\. 获取当前造物的巡逻模板**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/50bb3dad-4da2-4ee3-a132-5bca1d18851b.undefined)\
-\
-**节点功能**\
-\
-获取指定造物实体的巡逻模板信息\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 造物实体 | 实体 | 运行时的造物实体 |\
-| 出参 | 巡逻模板序号 | 整数 | 造物当前生效的巡逻模板序号 |\
-| 出参 | 路径索引 | 整数 | 造物当前生效的巡逻模板引用的路径索引 |\
-| 出参 | 目标路点序号 | 整数 | 造物即将前往的路点序号 |\
-\
-# **二十九、成就**\
-\
-## **1\. 查询成就是否完成**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/e67f859b-4938-4301-bde1-1f54be1478d7.undefined)\
-\
-**节点功能**\
-\
-查询目标实体上特定序号对应的成就是否完成\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 目标实体 | 实体 |  |\
-| 入参 | 成就序号 | 整数 |  |\
-| 出参 | 是否完成 | 布尔值 |  |\
-\
-# **三十、扫描标签**\
-\
-## **1\. 获取当前生效的扫描标签配置ID**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/b203d385-8422-47e7-be9d-4ad4c204e7df.undefined)\
-\
-**节点功能**\
-\
-获取目标实体上当前生效的扫描标签的配置ID\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 目标实体 | 实体 |  |\
-| 出参 | 扫描标签配置ID | 配置ID |  |\
-\
-# **三十一、段位**\
-\
-## **1\. 获取玩家段位变化分数**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/d80b7c99-da91-41f1-802b-ac32a060a366.undefined)\
-\
-**节点功能**\
-\
-获取玩家实体在不同结算状态下段位的变化分数\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 玩家实体 | 实体 |  |\
-| 入参 | 结算状态 | 枚举 |  |\
-| 出参 | 分数 | 整数 |  |\
-\
-## **2\. 获取玩家段位信息**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/94636e15-969c-475b-8211-2feebd6606e2.undefined)\
-\
-**节点功能**\
-\
-获取玩家段位相关信息\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 玩家实体 | 实体 |  |\
-| 出参 | 玩家段位总分 | 整数 |  |\
-| 出参 | 玩家连胜次数 | 整数 |  |\
-| 出参 | 玩家连败次数 | 整数 |  |\
-| 出参 | 玩家连续逃跑次数 | 整数 |  |\
-\
-## **3\. 获取玩家逃跑合法性**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/f8d2b35c-f1a2-43b3-a8b0-9943f87f0424.undefined)\
-\
-**节点功能**\
-\
-获取玩家逃跑合法性\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 玩家实体 | 实体 |  |\
-| 出参 | 是否合法 | 布尔值 |  |\
-\
-# **三十二、实体布设组**\
-\
-## **1\. 查询当前激活的实体布设组列表**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/2c9a7145-115b-4238-808c-6c907d5be25d.undefined)\
-\
-**节点功能**\
-\
-查询当前关卡激活的实体布设组组成的列表\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 出参 | 实体布设组索引列表 | 整数列表 |  |\
-\
-# **三十三、奇域礼盒相关**\
-\
-## **1\. 查询对应礼盒数量**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/1201840e-6fca-43b1-aad1-08988fa8cc5c.undefined)\
-\
-**节点功能**\
-\
-查询玩家实体上指定礼盒的数量\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 玩家实体 | 实体 |  |\
-| 入参 | 礼盒索引 | 整数 |  |\
-| 出参 | 数量 | 整数 |  |\
-\
-## **2\. 查询对应华丽演绎礼盒消耗数量**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/bbd36ef7-02a3-437f-a372-4c444bafa424.undefined)\
-\
-**节点功能**\
-\
-查询玩家实体上华丽演绎礼盒的消耗数量(无法对其他类型的礼盒使用)\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 玩家实体 | 实体 |  |\
-| 入参 | 礼盒索引 | 整数 |  |\
-| 出参 | 数量 | 整数 |  |\
-\
-# **三十四、造物预设状态**\
-\
-## **1\. 获取复杂造物的预设状态值**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/1c1d1790-d2fb-480a-b459-e1231c1c4919.undefined)\
-\
-**节点功能**\
-\
-**节点功能**\
-\
-获取复杂造物指定预设状态索引的预设状态值\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 目标实体 | 实体 | 复杂造物实体 |\
-| 入参 | 预设状态索引 | 整数 |  |\
-| 出参 | 预设状态值 | 整数 |  |\
-\
-# **三十五、关卡任务**\
-\
-## **1\. 查询指定任务计数**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/15ad8337-4732-4d2b-a065-674260930780.undefined)\
-\
-**节点功能**\
-\
-仅超限模式可用\
-\
-可以查询对应玩家的指定任务的当前计数\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 玩家实体 | 实体 |  |\
-| 入参 | 任务索引 | 整数 |  |\
-| 出参 | 任务计数 | 整数 |  |\
-\
-## **2\. 查询指定任务是否完成**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/9347bb7e-13c9-422a-a09c-ed24918b9f0c.undefined)\
-\
-**节点功能**\
-\
-仅超限模式可用\
-\
-可以查询对应玩家的指定任务是否完成\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 玩家实体 | 实体 | 所查询的玩家实体 |\
-| 入参 | 任务索引 | 整数 | 所要查询的任务对应的索引 |\
-| 出参 | 是否完成 | 布尔值 |  |\
-\
-# **三十六、操控运动器**\
-\
-## **1\. 查询玩家当前激活操控运动器列表**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/ed194206-eacf-4d95-8664-9391b9ca8b7d.undefined)\
-\
-**节点功能**\
-\
-查询玩家当前激活操控运动器列表\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 玩家实体 | 实体 |  |\
-| 出参 | 操控运动器实体列表 | 实体列表 |  |\
-\
-## **2\. 查询玩家当前跟随操控运动器**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/d3b4275f-9605-4d4c-998c-0d83872ea4ff.undefined)\
-\
-**节点功能**\
-\
-查询玩家当前跟随操控运动器\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 玩家实体 | 实体 |  |\
-| 出参 | 操控运动器实体 | 实体 |  |\
-\
-## **3\. 查询操控运动器当前运动参数**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/cb0f7862-f6c7-4a8b-980f-cec4ef9f018b.undefined)\
-\
-**节点功能**\
-\
-查询操控运动器当前运动参数。不包含操控技能节点添加的临时运动参数。\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 操控运动器 | 实体 |  |\
-| 出参 | 前进加速度 | 浮点数 |  |\
-| 出参 | 后退加速度 | 浮点数 |  |\
-| 出参 | 转向速率 | 浮点数 |  |\
-| 出参 | 基础阻力 | 浮点数 |  |\
-| 出参 | 阻力系数 | 浮点数 |  |\
-| 出参 | 最大前进速度 | 浮点数 |  |\
-| 出参 | 最大后退速度 | 浮点数 |  |\
-\
-# **三十七、作者订阅**\
-\
-## **1\. 查询玩家是否订阅**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/f922e1ef-2d68-4daf-897b-4026d513cb5b.undefined)\
-\
-**节点功能**\
-\
-可以查询对应玩家是否订阅该奇匠\
-\
-奇匠无法订阅自己，但该节点由奇匠自身触发时，出参结果为true\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 玩家实体 | 实体 | 所查询的玩家实体 |\
-| 出参 | 是否订阅 | 布尔值 |  |\
-\
-# **三十八、光标**\
-\
-## **1\. 查询玩家光标是否激活**\
-\
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/02ee1f43-9a3c-43fe-812a-b7fe5d730758.undefined)\
-\
-**节点功能**\
-\
-查询指定玩家当前的光标是否处于激活（常驻显示）状态\
-\
-**节点参数**\
-\
-|     |     |     |     |\
-| --- | --- | --- | --- |\
-| **参数类型** | **参数名** | **类型** | **说明** |\
-| 入参 | 玩家实体 | 实体 | 要查询的玩家 |\
+查询当前的环境时间，范围为\[0,24)
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 出参 | 当前环境时间 | 浮点数 | 获取到的值范围为\[0,24) |
+| 出参 | 当前循环天数 | 整数 | 当前已经循环了多少天 |
+
+# **八、阵营相关**
+
+## **1\. 查询实体阵营**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/06f3bb92-5414-4137-b6cd-033beb3f361b.undefined)
+
+**节点功能**
+
+查询指定实体的阵营
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 目标实体 | 实体 |  |
+| 出参 | 阵营 | 阵营 |  |
+
+## **2\. 查询阵营是否敌对**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/4b72a902-5819-4975-907a-3d37ddce748a.undefined)
+
+**节点功能**
+
+查询两个阵营是否敌对
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 阵营1 | 阵营 |  |
+| 入参 | 阵营2 | 阵营 |  |
+| 出参 | 是否敌对 | 布尔值 |  |
+
+# **九、玩家与角色相关**
+
+## **1\. 获取在场玩家实体列表**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/e27260d7-ebe9-44c2-a514-29e27951bc67.undefined)
+
+**节点功能**
+
+获取在场所有玩家实体组成的列表
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 出参 | 玩家实体列表 | 实体列表 |  |
+
+## **2\. 获取指定玩家所有角色实体**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/0d9d5a0e-6429-46d2-8428-1ba02e5a6db6.undefined)
+
+**节点功能**
+
+获取指定玩家实体的所有角色实体列表
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 玩家实体 | 实体 |  |
+| 出参 | 角色实体列表 | 实体列表 |  |
+
+## **3\. 获取角色归属的玩家实体**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/90b868fe-c7f4-4e4c-aafc-95f87f17db98.undefined)
+
+**节点功能**
+
+获取角色实体所归属的玩家实体
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 角色实体 | 实体 |  |
+| 出参 | 所属玩家实体 | 实体 |  |
+
+## **4\. 获取玩家剩余复苏次数**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/5210b2c3-4249-4da5-b767-b5fb769add54.undefined)
+
+**节点功能**
+
+获取指定玩家实体的剩余复苏次数
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 玩家实体 | 实体 |  |
+| 出参 | 剩余次数 | 整数 |  |
+
+## **5\. 获取玩家复苏耗时**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/23ee8dd3-2da6-4592-8d04-fe8082695c56.undefined)
+
+**节点功能**
+
+获取指定玩家实体的复苏耗时，单位秒
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 玩家实体 | 实体 |  |
+| 出参 | 时长 | 整数 |  |
+
+## **6\. 查询玩家角色是否全部倒下**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/b11c05b8-ea69-4098-833b-f941e0ca62ae.undefined)
+
+**节点功能**
+
+查询玩家的所有角色是否已全部倒下
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 玩家实体 | 实体 |  |
+| 出参 | 结果 | 布尔值 |  |
+
+## **7\. 根据玩家序号获取玩家GUID**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/7afbadc9-8294-4453-865d-7b4ec84c98f2.undefined)
+
+**节点功能**
+
+根据玩家序号获取玩家GUID，玩家序号即该玩家为玩家几
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 玩家序号 | 整数 |  |
+| 出参 | 玩家GUID | GUID |  |
+
+## **8\. 根据玩家GUID获取玩家序号**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/741ec2e2-cd86-48e5-b2c2-dcf43dbe1009.undefined)
+
+**节点功能**
+
+根据玩家GUID获取玩家序号，玩家序号即该玩家为玩家几
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 玩家GUID | GUID |  |
+| 出参 | 玩家序号 | 整数 |  |
+
+## **9\. 获取玩家昵称**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/c271f9f8-4fc5-4628-92c6-35c62d2771c6.undefined)
+
+**节点功能**
+
+获取玩家的昵称
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 玩家实体 | 实体 |  |
+| 出参 | 玩家昵称 | 字符串 |  |
+
+## **10\. 获得玩家客户端输入设备类型**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/f2978a41-4eae-4e5b-991b-6a47fd1c9db1.undefined)
+
+**节点功能**
+
+获得玩家的客户端输入设备类型，根据用户界面的映射方式决定
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 玩家实体 | 实体 |  |
+| 出参 | 输入设备类型 | 枚举 | 分为键盘鼠标、手柄、触屏 |
+
+## **11\. 获取目标玩家凭证**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/7d999d30-3d2d-44f1-80ca-aab7d5be84fb.undefined)
+
+**节点功能**
+
+查询当前局内目标玩家的玩家凭证。
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 目标玩家 | 实体 |  |
+| 出参 | 玩家凭证 | 玩家凭证 |  |
+
+## **12\. 查询经典模式角色编号**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/3e1ea889-5a98-42c0-8c24-6ea806a992c5.undefined)
+
+**节点功能**
+
+仅经典模式可用，查询目标角色的角色编号，可以查看附录对应具体是哪位角色[经典模式角色编号一览](https://act.mihoyo.com/ys/ugc/tutorial//detail/mh4imrrhzdzi)
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 目标角色 | 实体 |  |
+| 出参 | 角色编号 | 整数 |  |
+
+## **13\. 获取指定玩家的前台角色**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/fcbf7a02-4362-448e-aaad-32e3149bc521.undefined)
+
+**节点功能**
+
+仅经典模式可用，获取玩家队伍内的前台角色
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 玩家实体 | 实体 |  |
+| 出参 | 前台角色实体 | 实体 |  |
+
+# **十、跟随运动器**
+
+## **1\. 获取跟随运动器的目标**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/04505235-4304-47e3-88a0-59d4373fc0b2.undefined)
+
+**节点功能**
+
+获取跟随运动器的目标，可以获取目标实体和实体的GUID
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 目标实体 | 实体 |  |
+| 出参 | 跟随目标实体 | 实体 |  |
+| 出参 | 跟随目标GUID | GUID |  |
+
+# **十一、全局计时器**
+
+## **1\. 获取全局计时器当前时间**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/055edc02-6320-46f9-a2d4-9a6970bbd0e8.undefined)
+
+**节点功能**
+
+获取目标实体上指定全局计时器的当前时间
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 目标实体 | 实体 |  |
+| 入参 | 计时器名称 | 字符串 |  |
+| 出参 | 当前时间 | 浮点数 |  |
+
+# **十二、界面控件组**
+
+## **1\. 获取玩家当前界面布局**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/d3d655dc-a7cb-4375-aefc-88fd0a955d73.undefined)
+
+**节点功能**
+
+获取指定玩家实体上当前生效的界面布局的索引
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 玩家实体 | 实体 |  |
+| 出参 | 布局索引 | 整数 |  |
+
+# **十三、造物**
+
+## **1\. 获取造物当前目标**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/51173a49-da17-4187-9bc7-8dc549919626.undefined)
+
+**节点功能**
+
+根据造物当前行为的不同，目标实体也不尽相同。
+
+例如当造物在攻击敌方时，造物的目标为敌方指定实体。
+
+例如当造物在对友方进行治疗时，造物的目标为友方指定实体。
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 造物实体 | 实体 | 运行时的造物实体 |
+| 出参 | 目标实体 | 实体 | 造物当前的智能选取目标实体 |
+
+## **2\. 获取造物属性**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/b89db962-c6f8-4694-bd7c-b060d0919c8e.undefined)
+
+**节点功能**
+
+获取指定造物的属性
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 造物实体 | 实体 |  |
+| 出参 | 等级 | 整数 |  |
+| 出参 | 当前生命值 | 浮点数 |  |
+| 出参 | 上限生命值 | 浮点数 |  |
+| 出参 | 当前攻击力 | 浮点数 |  |
+| 出参 | 基础攻击力 | 浮点数 |  |
+| 出参 | 受打断值上限 | 浮点数 |  |
+| 出参 | 当前受打断值 | 浮点数 |  |
+| 出参 | 当前受打断状态 | 枚举 |  |
+| 出参 | 造物重量 | 浮点数 |  |
+
+## **3\. 获取默认模式的造物仇恨列表**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/4b2a1df9-3320-4f0c-9774-0969d52c44db.undefined)
+
+**节点功能**
+
+获取造物的默认仇恨模式的仇恨列表，即仅仇恨配置为【默认类型】时，该节点才会有正确的输出列表
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 造物实体 | 实体 | 运行时的造物实体 |
+| 出参 | 仇恨列表 | 实体列表 | 造物当前对哪些实体有仇恨，该列表是无序的 |
+
+# **十四、职业**
+
+## **1\. 查询玩家职业**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/b1b95238-d9e6-41b4-ae12-52e7012095b1.undefined)
+
+**节点功能**
+
+查询玩家当前的职业，会输出该职业的配置ID
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 玩家实体 | 实体 |  |
+| 出参 | 职业配置ID | 配置ID |  |
+
+## **2\. 查询玩家职业的等级**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/8b0eab92-44eb-4180-a36a-96d16b8765e8.undefined)
+
+**节点功能**
+
+查询玩家指定职业的等级
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 玩家实体 | 实体 |  |
+| 入参 | 职业配置ID | 配置ID |  |
+| 出参 | 等级 | 整数 |  |
+
+# **十五、技能**
+
+## **1\. 查询角色技能**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/a0ab4f4c-cbc1-483b-944c-880bd14088a4.undefined)
+
+**节点功能**
+
+查询角色指定槽位的技能，会输出该技能的配置ID
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 角色实体 | 实体 |  |
+| 入参 | 角色技能槽位 | 枚举 |  |
+| 出参 | 技能配置ID | 配置ID |  |
+
+## **2\. 以技能实例ID查询技能配置ID**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/66f93a85-12c9-4049-9f15-c5b22cced4c9.undefined)
+
+**节点功能**
+
+根据角色实体与指定技能实例ID查询对应的技能配置ID
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 角色实体 | 实体 |  |
+| 入参 | 技能实例ID | 整数 |  |
+| 出参 | 技能配置ID | 配置ID |  |
+
+## **3\. 以技能配置ID查询所有技能实例ID**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/21472c24-c205-4465-8f4c-3e8470cd25fd.undefined)
+
+**节点功能**
+
+根据角色实体与指定技能配置ID查询对应的技能实例ID列表
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 角色实体 | 实体 |  |
+| 入参 | 技能配置ID | 配置ID |  |
+| 出参 | 技能实例ID列表 | 整数列表 |  |
+
+## **4\. 以技能槽位查询所有技能实例ID**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/df79db28-2028-4c81-b367-59b6dbddb8c1.undefined)
+
+**节点功能**
+
+查询角色实体对应技能槽位上的所有技能实例ID
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 角色实体 | 实体 |  |
+| 入参 | 技能槽位 | 枚举 |  |
+| 出参 | 技能实例ID列表 | 整数列表 |  |
+
+## **5\. 以技能槽位和技能配置ID查询技能实例ID**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/bfa60141-714a-4dd5-a298-4d1bbadadc81.undefined)
+
+**节点功能**
+
+根据技能配置ID查询角色实体对应技能槽位上的技能实例ID
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 角色实体 | 实体 |  |
+| 入参 | 技能槽位 | 枚举 |  |
+| 入参 | 技能配置ID | 配置ID |  |
+| 出参 | 技能实例ID | 整数 |  |
+
+## **6\. 查询技能属性组值**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/b0c98e97-f933-4227-90f3-67b474a57a4b.undefined)
+
+**节点功能**
+
+查询角色实体上指定技能组配置ID对应技能组的值
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 角色实体 | 实体 |  |
+| 入参 | 技能组配置ID | 配置ID |  |
+| 出参 | 技能组值 | 浮点数 |  |
+
+# **十六、单位状态**
+
+## **1\. 查询实体是否具有单位状态**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/1e5f5200-24ea-4171-80bc-e95adfe449e7.undefined)
+
+**节点功能**
+
+查询指定实体是否具有特定配置ID的单位状态
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 目标实体 | 实体 |  |
+| 入参 | 单位状态配置ID | 配置ID |  |
+| 出参 | 是否具有 | 布尔值 |  |
+
+## **2\. 根据槽位序号查询单位状态层数**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/8cc89cba-3eab-4019-844f-5533549df57f.undefined)
+
+**节点功能**
+
+查询目标实体指定槽位上的特定单位状态的层数
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 查询目标实体 | 实体 |  |
+| 入参 | 单位状态配置ID | 配置ID |  |
+| 入参 | 槽位序号 | 整数 |  |
+| 出参 | 层数 | 整数 |  |
+
+## **3\. 根据槽位序号查询单位状态施加者**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/af7053b4-9d26-4d46-ace0-b10e415145f1.undefined)
+
+**节点功能**
+
+查询目标实体指定槽位上的特定单位状态的施加者
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 查询目标实体 | 实体 |  |
+| 入参 | 单位状态配置ID | 配置ID |  |
+| 入参 | 槽位序号 | 整数 |  |
+| 出参 | 施加者实体 | 实体 |  |
+
+## **4\. 查询单位状态的槽位序号列表**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/0d35e51e-313c-44ad-a6cd-3a678fa06372.undefined)
+
+**节点功能**
+
+查询指定目标实体上特定配置ID的单位状态的所有槽位序号列表
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 查询目标实体 | 实体 |  |
+| 入参 | 单位状态配置ID | 配置ID |  |
+| 出参 | 槽位序号列表 | 整数列表 |  |
+
+# **十七、标签**
+
+## **1\. 获取实体单位标签列表**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/b3e50ed5-8e59-45ef-88ec-a21d4540facd.undefined)
+
+**节点功能**
+
+获取目标实体上携带的所有单位标签组成的列表
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 目标实体 | 实体 |  |
+| 出参 | 单位标签列表 | 整数列表 |  |
+
+## **2\. 获取单位标签的实体列表**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/446788c0-941f-4f96-82d1-435937ce0db5.undefined)
+
+**节点功能**
+
+获取在场所有携带该单位标签的实体列表
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 单位标签索引 | 整数 |  |
+| 出参 | 实体列表 | 实体列表 |  |
+
+# **十八、自定义仇恨**
+
+## **1\. 查询指定实体的仇恨值**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/2e6a859c-6077-4c47-bbb3-2259e80e34cc.undefined)
+
+**节点功能**
+
+查询目标实体在仇恨拥有者上的仇恨值
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 查询目标 | 实体 |  |
+| 入参 | 仇恨拥有者 | 实体 |  |
+| 出参 | 仇恨值 | 整数 |  |
+
+## **2\. 查询指定实体的仇恨倍率**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/f0a13496-7855-4e02-99d1-697bd1e25856.undefined)
+
+**节点功能**
+
+查询指定实体的仇恨倍率
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 查询目标 | 实体 |  |
+| 出参 | 仇恨倍率 | 浮点数 |  |
+
+## **3\. 查询全局仇恨转移倍率**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/6bd197c1-b001-45d2-a662-732b04f1a672.undefined)
+
+**节点功能**
+
+查询全局仇恨转移倍率，在【关卡设置】中可以配置
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 出参 | 全局仇恨转移倍率 | 浮点数 |  |
+
+## **4\. 获取指定实体的仇恨目标**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/6ae302f1-a00c-4358-b38e-d73e63b8c7ea.undefined)
+
+**节点功能**
+
+获取指定实体的仇恨目标
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 仇恨拥有者 | 实体 |  |
+| 出参 | 仇恨目标 | 实体 |  |
+
+## **5\. 获取目标所在仇恨列表的拥有者列表**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/aeb6555b-6587-4d44-9f90-1370a9c4a0d6.undefined)
+
+**节点功能**
+
+查询指定目标实体在哪些实体的仇恨列表中
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 查询目标 | 实体 |  |
+| 出参 | 仇恨拥有者列表 | 实体列表 |  |
+
+## **6\. 获取以目标为仇恨目标的拥有者列表**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/1c954251-020a-4c26-922b-fc62df7bddf1.undefined)
+
+**节点功能**
+
+查询哪些实体以目标实体为仇恨目标
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 目标实体 | 实体 |  |
+| 出参 | 仇恨拥有者列表 | 实体列表 |  |
+
+## **7\. 获取指定实体的仇恨列表**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/848a99d1-340a-4c15-a0a3-b31b3ad4c2a8.undefined)
+
+**节点功能**
+
+获取指定实体的仇恨列表
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 目标实体 | 实体 |  |
+| 出参 | 仇恨列表 | 实体列表 |  |
+
+## **8\. 查询指定实体是否已入战**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/c26d3d46-18cc-460c-9c15-1829218fcbac.undefined)
+
+**节点功能**
+
+查询指定实体是否已经入战
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 查询目标 | 实体 |  |
+| 出参 | 是否入战 | 布尔值 |  |
+
+# **十九、路径**
+
+## **1\. 获取指定路径点信息**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/f773bcfe-93a1-47c0-8b6c-f5bdc7f9cd69.undefined)
+
+**节点功能**
+
+查询指定路径的特定路点信息
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 路径索引 | 整数 |  |
+| 入参 | 路径路点序号 | 整数 |  |
+| 出参 | 路点位置 | 三维向量 |  |
+| 出参 | 路点朝向 | 三维向量 |  |
+
+## **2\. 获得全局路径的路点个数**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/14f2048c-1a03-44f9-a17c-8c06e07e2773.undefined)
+
+**节点功能**
+
+获得指定全局路径的路点个数
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 路径索引 | 整数 |  |
+| 出参 | 路点个数 | 整数 |  |
+
+# **二十、预设点**
+
+## **1\. 查询预设点位置旋转**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/660c019c-a62e-4930-aab7-66e8dbeb8c56.undefined)
+
+**节点功能**
+
+查询指定预设点的位置和旋转
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 点位索引 | 整数 |  |
+| 出参 | 位置 | 三维向量 |  |
+| 出参 | 旋转 | 三维向量 |  |
+
+## **2\. 以单位标签获取预设点位列表**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/279434f1-8e49-4a9f-ab81-e44415938a8c.undefined)
+
+**节点功能**
+
+根据单位标签索引查询所有携带该单位标签的预设点位列表，输出值为该预设点位的索引
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 单位标签索引 | 整数 |  |
+| 出参 | 点位索引列表 | 整数列表 |  |
+
+# **二十一、关卡结算**
+
+## **1\. 获取玩家结算排名数值**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/28b38cf3-80cf-4d8e-9b57-8821d2c54110.undefined)
+
+**节点功能**
+
+获取指定玩家实体结算的排名数值
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 玩家实体 | 实体 |  |
+| 出参 | 排名数值 | 整数 |  |
+
+## **2\. 获取玩家结算成功状态**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/6c19d795-d993-4aad-a875-4373c4979bde.undefined)
+
+**节点功能**
+
+获取玩家结算成功状态
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 玩家实体 | 实体 |  |
+| 出参 | 结算状态 | 枚举 | 分为未定、胜利、失败 |
+
+## **3\. 获取阵营结算排名数值**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/9af43524-61f0-421d-a894-fc2e3dd01ab8.undefined)
+
+**节点功能**
+
+获取指定阵营结算的排名数值
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 阵营 | 阵营 |  |
+| 出参 | 排名数值 | 整数 |  |
+
+## **4\. 获取阵营结算成功状态**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/c3b51fb3-618e-43fd-87b0-7efa5b6a79c3.undefined)
+
+**节点功能**
+
+获取阵营结算成功状态
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 阵营 | 阵营 |  |
+| 出参 | 结算状态 | 枚举 | 分为未定、胜利、失败 |
+
+# **二十二、字典**
+
+## **1\. 以键查询字典值**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/8e094e78-83f4-4959-a9f5-ca45dcf5eeed.undefined)
+
+**节点功能**
+
+根据键查询字典中对应的值，如果键不存在，则返回类型默认值
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 字典 | 泛型 |  |
+| 入参 | 键 | 泛型 |  |
+| 出参 | 值 | 泛型 |  |
+
+## **2\. 查询字典是否包含特定键**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/a4ae5f5a-46d1-4d6c-a815-9cbb276d9187.undefined)
+
+**节点功能**
+
+查询指定字典是否包含特定的键
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 字典 | 泛型 |  |
+| 入参 | 键 | 泛型 |  |
+| 出参 | 是否包含 | 布尔值 |  |
+
+## **3\. 查询字典是否包含特定值**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/6d3f41a4-ff23-4817-a2c9-f97c8bcbff08.undefined)
+
+**节点功能**
+
+查询指定字典是否包含特定的值
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 字典 | 泛型 |  |
+| 入参 | 值 | 泛型 |  |
+| 出参 | 是否包含 | 布尔值 |  |
+
+## **4\. 获取字典中键组成的列表**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/15921c8e-3c4c-44d1-be7a-86bae7ca8aff.undefined)
+
+**节点功能**
+
+获取字典中所有键组成的列表。由于字典中键值对是无序排列的，所以取出的键列表也不一定按照其插入顺序排列
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 字典 | 泛型 |  |
+| 出参 | 键列表 | 泛型 |  |
+
+## **5\. 获取字典中值组成的列表**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/05b8747d-aa62-4743-9878-828f4e1ef78f.undefined)
+
+**节点功能**
+
+获取字典中所有值组成的列表。由于字典中键值对是无序排列的，所以取出的值列表也不一定按照其插入顺序排列
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 字典 | 泛型 |  |
+| 出参 | 值列表 | 泛型 |  |
+
+## **6\. 查询字典长度**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/4a1f859a-56b8-47f8-b669-e35c34315088.undefined)
+
+**节点功能**
+
+查询字典中键值对的数量
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 字典 | 泛型 |  |
+| 出参 | 长度 | 整数 |  |
+
+# **二十三、商店**
+
+## **1\. 查询自定义商店商品出售列表**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/0806082b-1ecf-4d67-a994-c555f2f0997f.undefined)
+
+**节点功能**
+
+查询自定义商店商品出售列表，出参为商品序号组成的列表
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 商店归属者实体 | 实体 |  |
+| 入参 | 商店序号 | 整数 |  |
+| 出参 | 商品序号列表 | 整数列表 |  |
+
+## **2\. 查询背包商店物品出售列表**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/9b4b7982-f410-438f-ba36-1cbfa00a6d60.undefined)
+
+**节点功能**
+
+查询背包商店物品出售列表
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 商店归属者实体 | 实体 |  |
+| 入参 | 商店序号 | 整数 |  |
+| 出参 | 道具配置ID列表 | 配置ID列表 |  |
+
+## **3\. 查询商店收购物品列表**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/c8918446-0dfe-4641-8686-24f1509aa654.undefined)
+
+**节点功能**
+
+查询商店收购物品列表
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 商店归属者实体 | 实体 |  |
+| 入参 | 商店序号 | 整数 |  |
+| 出参 | 道具配置ID列表 | 配置ID列表 |  |
+
+## **4\. 查询自定义商店商品出售信息**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/f682c4f8-15f3-4425-afab-0bff53a0626f.undefined)
+
+**节点功能**
+
+查询自定义商店特定商品的出售信息
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 商店归属者实体 | 实体 |  |
+| 入参 | 商店序号 | 整数 |  |
+| 入参 | 商品序号 | 整数 |  |
+| 出参 | 道具配置ID | 配置ID |  |
+| 出参 | 出售货币字典 | 字典 |  |
+| 出参 | 所属页签序号 | 整数 |  |
+| 出参 | 是否限购 | 布尔值 |  |
+| 出参 | 限购数量 | 整数 |  |
+| 出参 | 排序优先级 | 整数 |  |
+| 出参 | 是否可出售 | 布尔值 |  |
+
+## **5\. 查询背包商店商品出售信息**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/5be52486-7080-4ee4-8cd4-9d4ced5f8bb4.undefined)
+
+**节点功能**
+
+查询背包商店中特定商品的出售信息
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 商店归属者实体 | 实体 |  |
+| 入参 | 商店序号 | 整数 |  |
+| 入参 | 道具配置ID | 配置ID |  |
+| 出参 | 出售货币字典 | 字典 |  |
+| 出参 | 排序优先级 | 整数 |  |
+| 出参 | 是否可出售 | 布尔值 |  |
+
+## **6\. 查询商店物品收购信息**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/335a8db6-d5a9-4e93-841c-f3a13251da51.undefined)
+
+**节点功能**
+
+查询商店特定物品的收购信息
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 商店归属者实体 | 实体 |  |
+| 入参 | 商店序号 | 整数 |  |
+| 入参 | 道具配置ID | 配置ID |  |
+| 出参 | 收购货币字典 | 字典 |  |
+| 出参 | 是否可收购 | 布尔值 |  |
+
+# **二十四、装备**
+
+## **1\. 获取装备词条列表**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/7a6ea2e4-e21b-4c03-ab37-7c6c27500198.undefined)
+
+**节点功能**
+
+获取该装备实例的所有词条组成的列表
+
+装备初始化时，词条的数值会发生随机，所以装备实例上的装备词条也会生成对应的实例，故数据类型为整数而不是配置ID
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 装备索引 | 整数 |  |
+| 出参 | 装备词条列表 | 整数列表 |  |
+
+## **2\. 获取装备词条配置ID**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/630a12b3-4b98-4e7a-bb68-2fe4db09e4bd.undefined)
+
+**节点功能**
+
+根据装备实例上装备词条的序号获取该词条的配置ID
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 装备索引 | 整数 |  |
+| 入参 | 词条序号 | 整数 |  |
+| 出参 | 词条配置ID | 配置ID |  |
+
+## **3\. 获取装备词条数值**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/e6f26bed-9e29-4114-b33c-585e14d91591.undefined)
+
+**节点功能**
+
+获取装备实例上对应序号词条的数值
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 装备索引 | 整数 |  |
+| 入参 | 词条序号 | 整数 |  |
+| 出参 | 词条数值 | 浮点数 |  |
+
+## **4\. 查询装备标签列表**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/36f56aef-296c-47ce-be50-7083cf8522c3.undefined)
+
+**节点功能**
+
+查询该装备实例的所有标签组成的列表
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 装备索引 | 整数 |  |
+| 出参 | 标签列表 | 配置ID列表 |  |
+
+## **5\. 根据装备索引查询装备配置ID**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/9d1a46aa-3b23-43c6-b053-90f9e7f9c51b.undefined)
+
+**节点功能**
+
+根据装备索引查询装备配置ID，装备实例的索引可以在【装备初始化】事件中获取到
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 装备索引 | 整数 |  |
+| 出参 | 装备配置ID | 配置ID |  |
+
+## **6\. 获取指定装备栏位的装备索引**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/3c1626b2-20fa-42aa-9f49-8f22f872e7fa.undefined)
+
+**节点功能**
+
+获取目标实体装备栏上指定行列对应装备的索引
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 目标实体 | 实体 |  |
+| 入参 | 行 | 整数 |  |
+| 入参 | 列 | 整数 |  |
+| 出参 | 装备索引 | 整数 |  |
+
+# **二十五、道具**
+
+## **1\. 获取背包容量**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/42a9455d-42a7-4712-9889-b69435d12529.undefined)
+
+**节点功能**
+
+获取背包容量
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 背包持有者实体 | 实体 |  |
+| 出参 | 背包容量 | 整数 |  |
+
+## **2\. 获取背包道具数量**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/0e97503a-23c9-4a59-8beb-a32850678f71.undefined)
+
+**节点功能**
+
+获取背包内特定配置ID的道具数量
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 背包持有者实体 | 实体 |  |
+| 入参 | 道具配置ID | 配置ID |  |
+| 出参 | 道具数量 | 整数 |  |
+
+## **3\. 获取背包货币数量**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/59d22f0d-da7a-4d2e-b4ea-2f22afd1df98.undefined)
+
+**节点功能**
+
+获取背包内特定配置ID的货币数量
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 背包持有者实体 | 实体 |  |
+| 入参 | 货币配置ID | 配置ID |  |
+| 出参 | 资源数量 | 整数 |  |
+
+## **4\. 获取背包所有基础道具**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/26d8b245-ea21-4fd7-933d-da99fcbf8939.undefined)
+
+**节点功能**
+
+获取背包所有基础道具，包括道具类型和对应的数量
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 背包持有者实体 | 实体 |  |
+| 出参 | 基础道具字典 | 字典 |  |
+
+## **5\. 获取背包所有货币**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/bdb96fff-bdcd-4770-9997-0413cc278eb7.undefined)
+
+**节点功能**
+
+获取背包所有货币，包括货币类型和对应的数量
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 背包持有者实体 | 实体 |  |
+| 出参 | 货币字典 | 字典 |  |
+
+## **6\. 获取背包所有装备**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/ea98aa72-f1de-4237-86ea-e706efcfb041.undefined)
+
+**节点功能**
+
+获取背包所有装备，出参为所有装备索引组成的列表
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 背包持有者实体 | 实体 |  |
+| 出参 | 装备索引列表 | 整数列表 |  |
+
+## **7\. 获取掉落物组件道具数量**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/cbcc1e61-d59c-49bf-ab93-7720b4bb10e3.undefined)
+
+**节点功能**
+
+获取掉落物元件上掉落物组件中特定配置ID的道具数量
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 掉落物实体 | 实体 |  |
+| 入参 | 道具配置ID | 配置ID |  |
+| 出参 | 道具数量 | 整数 |  |
+
+## **8\. 获取掉落物组件货币数量**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/1697feb4-344a-4e58-85c5-c10142e733a0.undefined)
+
+**节点功能**
+
+获取掉落物元件上掉落物组件中特定配置ID的货币数量
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 掉落物实体 | 实体 |  |
+| 入参 | 货币配置ID | 配置ID |  |
+| 出参 | 货币数量 | 整数 |  |
+
+## **9\. 获取掉落物组件所有道具**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/6cd19f92-76f8-4f9e-8798-8c6192515d58.undefined)
+
+**节点功能**
+
+获取掉落物元件上掉落物组件中的所有道具
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 掉落者实体 | 实体 |  |
+| 出参 | 道具字典 | 字典 |  |
+
+## **10\. 获取掉落物组件所有货币**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/442f43bc-eb2b-48e3-af59-bcf36fd17397.undefined)
+
+**节点功能**
+
+获取掉落物元件上掉落物组件中的所有货币
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 掉落者实体 | 实体 |  |
+| 出参 | 货币字典 | 字典 |  |
+
+## **11\. 获取掉落物组件所有装备**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/8d5abe7e-7765-4d0f-ba4f-4f7be3bec812.undefined)
+
+**节点功能**
+
+获取掉落物元件上掉落物组件中的所有装备
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 掉落物实体 | 实体 |  |
+| 出参 | 装备索引列表 | 整数列表 |  |
+
+# **二十六、碰撞触发器**
+
+## **1\. 获取碰撞触发器内所有实体**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/8ce14f0a-1dcc-47a2-90d4-f6d321a89fc6.undefined)
+
+**节点功能**
+
+获取目标实体上碰撞触发器组件中特定序号对应的碰撞触发器内的所有携带碰撞触发源的实体
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 目标实体 | 实体 |  |
+| 入参 | 触发器序号 | 整数 |  |
+| 出参 | 实体列表 | 实体列表 |  |
+
+# **二十七、小地图标识组件**
+
+## **1\. 查询指定小地图标识信息**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/881a1fa0-c4c2-4efd-a212-ee13606230d6.undefined)
+
+**节点功能**
+
+查询目标实体上小地图标识组件中特定序号对应的小地图标识的信息
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 目标实体 | 实体 | 运行时的实体 |
+| 入参 | 小地图标识序号 | 整数 | 要查询的指定小地图标识的序号 |
+| 出参 | 生效状态 | 布尔值 | 查询的小地图标识的生效状态 |
+| 出参 | 可见标识的玩家列表 | 实体列表 | 返回可见该标识的玩家列表 |
+| 出参 | 追踪标识的玩家列表 | 实体列表 | 返回追踪该标识的玩家列表 |
+
+## **2\. 获取实体的小地图标识状态**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/c981cce3-113c-4cc5-8c96-4411e33b34d3.undefined)
+
+**节点功能**
+
+查询实体当前小地图标识的配置及生效情况
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 目标实体 | 实体 | 运行时的实体 |
+| 出参 | 全量小地图标识序号列表 | 整数列表 | 该实体的所有小地图标识枚举列表 |
+| 出参 | 生效的小地图标识序号列表 | 整数列表 | 该实体的所有生效小地图标识枚举列表 |
+| 出参 | 未生效的小地图标识序号列表 | 整数列表 | 该实体的所有未生效小地图标识枚举列表 |
+
+# **二十八、造物巡逻**
+
+## **1\. 获取当前造物的巡逻模板**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/69389d65-05ef-49c1-936a-b1c4b0fe6120.undefined)
+
+**节点功能**
+
+获取指定造物实体的巡逻模板信息
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 造物实体 | 实体 | 运行时的造物实体 |
+| 出参 | 巡逻模板序号 | 整数 | 造物当前生效的巡逻模板序号 |
+| 出参 | 路径索引 | 整数 | 造物当前生效的巡逻模板引用的路径索引 |
+| 出参 | 目标路点序号 | 整数 | 造物即将前往的路点序号 |
+
+# **二十九、成就**
+
+## **1\. 查询成就是否完成**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/4f646b1b-d5d3-4553-9b58-e183c0b18e48.undefined)
+
+**节点功能**
+
+查询目标实体上特定序号对应的成就是否完成
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 目标实体 | 实体 |  |
+| 入参 | 成就序号 | 整数 |  |
+| 出参 | 是否完成 | 布尔值 |  |
+
+# **三十、扫描标签**
+
+## **1\. 获取当前生效的扫描标签配置ID**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/52d4795d-623e-489f-bf07-96baefcb23c4.undefined)
+
+**节点功能**
+
+获取目标实体上当前生效的扫描标签的配置ID
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 目标实体 | 实体 |  |
+| 出参 | 扫描标签配置ID | 配置ID |  |
+
+# **三十一、段位**
+
+## **1\. 获取玩家段位变化分数**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/8a17d09d-7679-47f8-b968-cfdddd5e1bf7.undefined)
+
+**节点功能**
+
+获取玩家实体在不同结算状态下段位的变化分数
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 玩家实体 | 实体 |  |
+| 入参 | 结算状态 | 枚举 |  |
+| 出参 | 分数 | 整数 |  |
+
+## **2\. 获取玩家段位信息**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/b42fde7e-e38d-48ed-b445-0b188a8df5d3.undefined)
+
+**节点功能**
+
+获取玩家段位相关信息
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 玩家实体 | 实体 |  |
+| 出参 | 玩家段位总分 | 整数 |  |
+| 出参 | 玩家连胜次数 | 整数 |  |
+| 出参 | 玩家连败次数 | 整数 |  |
+| 出参 | 玩家连续逃跑次数 | 整数 |  |
+
+## **3\. 获取玩家逃跑合法性**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/7b4cbf65-c4a2-4bec-ac47-07392ec37e3c.undefined)
+
+**节点功能**
+
+获取玩家逃跑合法性
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 玩家实体 | 实体 |  |
+| 出参 | 是否合法 | 布尔值 |  |
+
+# **三十二、实体布设组**
+
+## **1\. 查询当前激活的实体布设组列表**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/d1f5dcd8-6ce8-4b8d-a210-9bc9233171f0.undefined)
+
+**节点功能**
+
+查询当前关卡激活的实体布设组组成的列表
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 出参 | 实体布设组索引列表 | 整数列表 |  |
+
+# **三十三、奇域礼盒相关**
+
+## **1\. 查询对应礼盒数量**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/4d235032-f11e-4765-b5ba-bf0c2a6236fa.undefined)
+
+**节点功能**
+
+查询玩家实体上指定礼盒的数量
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 玩家实体 | 实体 |  |
+| 入参 | 礼盒索引 | 整数 |  |
+| 出参 | 数量 | 整数 |  |
+
+## **2\. 查询对应华丽演绎礼盒消耗数量**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/5de1ba53-0af1-4e15-811d-89d79806cfd6.undefined)
+
+**节点功能**
+
+查询玩家实体上华丽演绎礼盒的消耗数量(无法对其他类型的礼盒使用)
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 玩家实体 | 实体 |  |
+| 入参 | 礼盒索引 | 整数 |  |
+| 出参 | 数量 | 整数 |  |
+
+# **三十四、造物预设状态**
+
+## **1\. 获取复杂造物的预设状态值**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/74c6cfff-5acb-4328-b669-a2fc59c87f4c.undefined)
+
+**节点功能**
+
+**节点功能**
+
+获取复杂造物指定预设状态索引的预设状态值
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 目标实体 | 实体 | 复杂造物实体 |
+| 入参 | 预设状态索引 | 整数 |  |
+| 出参 | 预设状态值 | 整数 |  |
+
+# **三十五、关卡任务**
+
+## **1\. 查询指定任务计数**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/6a848610-d696-44af-b3fe-e2db020e4ae0.undefined)
+
+**节点功能**
+
+仅超限模式可用
+
+可以查询对应玩家的指定任务的当前计数
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 玩家实体 | 实体 |  |
+| 入参 | 任务索引 | 整数 |  |
+| 出参 | 任务计数 | 整数 |  |
+
+## **2\. 查询指定任务是否完成**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/f595d490-c67d-4cea-9e19-33c1b79e86a1.undefined)
+
+**节点功能**
+
+仅超限模式可用
+
+可以查询对应玩家的指定任务是否完成
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 玩家实体 | 实体 | 所查询的玩家实体 |
+| 入参 | 任务索引 | 整数 | 所要查询的任务对应的索引 |
+| 出参 | 是否完成 | 布尔值 |  |
+
+# **三十六、操控运动器**
+
+## **1\. 查询玩家当前激活操控运动器列表**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/82834c75-e3de-41b2-bd74-98dc422c1c91.undefined)
+
+**节点功能**
+
+查询玩家当前激活操控运动器列表
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 玩家实体 | 实体 |  |
+| 出参 | 操控运动器实体列表 | 实体列表 |  |
+
+## **2\. 查询玩家当前跟随操控运动器**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/87c614d8-cb0c-474b-bcc6-5e7898ce6071.undefined)
+
+**节点功能**
+
+查询玩家当前跟随操控运动器
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 玩家实体 | 实体 |  |
+| 出参 | 操控运动器实体 | 实体 |  |
+
+## **3\. 查询操控运动器当前运动参数**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/d0d9b9b2-8474-42d1-ac92-11ea3d9d8e98.undefined)
+
+**节点功能**
+
+查询操控运动器当前运动参数。不包含操控技能节点添加的临时运动参数。
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 操控运动器 | 实体 |  |
+| 出参 | 前进加速度 | 浮点数 |  |
+| 出参 | 后退加速度 | 浮点数 |  |
+| 出参 | 转向速率 | 浮点数 |  |
+| 出参 | 基础阻力 | 浮点数 |  |
+| 出参 | 阻力系数 | 浮点数 |  |
+| 出参 | 最大前进速度 | 浮点数 |  |
+| 出参 | 最大后退速度 | 浮点数 |  |
+
+# **三十七、作者订阅**
+
+## **1\. 查询玩家是否订阅**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/84c4f758-9a29-42b0-93a9-2bdf3ccaa757.undefined)
+
+**节点功能**
+
+可以查询对应玩家是否订阅该奇匠
+
+奇匠无法订阅自己，但该节点由奇匠自身触发时，出参结果为true
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 玩家实体 | 实体 | 所查询的玩家实体 |
+| 出参 | 是否订阅 | 布尔值 |  |
+
+# **三十八、光标**
+
+## **1\. 查询玩家光标是否激活**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/e814d710-6642-4e77-ab94-547687691796.undefined)
+
+**节点功能**
+
+查询指定玩家当前的光标是否处于激活（常驻显示）状态
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 玩家实体 | 实体 | 要查询的玩家 |
 | 出参 | 是否激活 | 布尔值 | 光标常驻显示则为“是” |
+
+# **三十九、镜像存档**
+
+## **1\. 查询玩家奇域游玩存档使用权限**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhwbqlrw655q/df2ca0c7-a6e0-4633-8fa4-2121e560097e.undefined)
+
+**节点功能**
+
+查询指定玩家是否允许镜像存档上传；输出表示该玩家的上传开关。
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 入参 | 玩家实体 | 实体 |  |
+| 出参 | 是否允许使用 | 布尔值 | 是：允许镜像存档上传；否：不允许上传。 |

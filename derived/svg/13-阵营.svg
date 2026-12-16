@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 2144">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 2252">
 <defs>
   <linearGradient id="topGrad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
     <stop offset="0%" stop-color="#2D6BE4"/>
@@ -215,9 +215,10 @@
   <text x="48" y="2104" fill="#2D6BE4" font-size="12" text-decoration="underline" font-family="'Noto Sans CJK SC','HYWenHei 85W','Noto Sans SC','PingFang SC','Roboto',sans-serif">奇匠学院文档：阵营</text>
 </a>
 <!-- Footer -->
-<text x="600" y="2114" fill="#8B8DA0" font-size="11" text-anchor="middle">由 AI 基于官方奇匠学院文档生成。版本：7.2</text>
+<text x="600" y="2114" fill="#8B8DA0" font-size="11" text-anchor="middle">由 AI 基于官方奇匠学院文档生成。版本：7.3</text>
 
 <!-- Bottom color band -->
 
 <g font-family="Noto Sans CJK SC, sans-serif"><rect x="48" y="1940" width="1104" height="114" rx="14" fill="#fff"/><text x="72" y="1974" font-size="18" fill="#2D6BE4">7.2 更新</text><text x="72" y="2008" font-size="14" fill="#4A4B65">运行时调整阵营使用“设置实体阵营”节点。</text></g>
+<rect y="2144" width="1200" height="108" fill="#F9F7F2"/><text x="60" y="2181" font-size="18" fill="#1B4FC0">7.3 更新</text><text x="60" y="2216" font-size="17" fill="#4A4B65">超限模式进关人数上限为 16，阵营、出生点、复苏点各可添加至 30 个。</text>
 </svg>

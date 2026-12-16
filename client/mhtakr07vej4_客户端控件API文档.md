@@ -6,7 +6,7 @@ sourceURL: https://act.mihoyo.com/ys/ugc/tutorial/detail/mhtakr07vej4
 description: undefined
 language: zh
 scope: client
-crawledAt: 2026-09-25T17:54:09.605Z
+crawledAt: 2026-12-16T07:11:21.318Z
 ---
 
 本文档介绍客户端 Lua UI 脚本公共 API，包括接口签名、类型、字段、函数、方法和枚举。
@@ -15,8 +15,9 @@ crawledAt: 2026-09-25T17:54:09.605Z
 
 本部分为API专有名词的中英文对照约定，不代表实际接口和字段名称。
 
-| **名词中文** | **名词英文** |
+|  |  |
 | --- | --- |
+| **名词中文** | **名词英文** |
 | 脚本 | `Script` |
 | 信号 | `ServerSignal` |
 | 自定义变量 | `CustomVariable` |
@@ -55,7 +56,7 @@ crawledAt: 2026-09-25T17:54:09.605Z
 
 # 二、API 范围
 
-本页覆盖：脚本生命周期、全局函数、颜色、 `Script` 、 `game` 、服务器信号、补间动画、输入事件、手柄导航、全部客户端控件类型及枚举。
+本页覆盖：脚本生命周期、全局函数、颜色、Script、game、服务器信号、补间动画、输入事件、手柄导航、全部客户端控件类型及枚举。
 
 # 三、运行环境
 
@@ -83,52 +84,58 @@ Lua 版本：运行时使用 **Lua 5.3**
 
 运行时按固定名称查找并调用下列生命周期回调函数。
 
-| **函数** | **参数** | **功能** |
+|  |  |  |
 | --- | --- | --- |
-| `OnInit()` | 无 | 脚本初始化时调用 |
-| `OnStart()` | 无 | 脚本启动时调用 |
-| `OnEnable()` | 无 | 脚本启用时调用 |
-| `OnDisable()` | 无 | 脚本停用时调用 |
-| `OnUpdate(dt)` | `dt: number` | 脚本逐帧更新时调用，不受关卡时停影响 |
-| `OnLevelUpdate(dt)` | `dt: number` | 关卡逐帧更新时调用，受关卡时停影响 |
-| `OnDestroy()` | 无 | 脚本销毁时调用 |
+| **函数** | **参数** | **功能** |
+| OnInit() | 无 | 脚本初始化时调用 |
+| OnStart() | 无 | 脚本启动时调用 |
+| OnEnable() | 无 | 脚本启用时调用 |
+| OnDisable() | 无 | 脚本停用时调用 |
+| OnUpdate(dt) | dt: number | 脚本逐帧更新时调用，不受关卡时停影响 |
+| OnLevelUpdate(dt) | dt: number | 关卡逐帧更新时调用，受关卡时停影响 |
+| OnDestroy() | 无 | 脚本销毁时调用 |
 
 ## 2.逐帧控制
 
-| **方法** | **返回值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **方法** | **返回值** | **说明** |
 | `script:EnableUpdate(enabled: boolean)` | — | 控制当前脚本的逐帧更新；`false` 关闭，`true` 重新启用 |
 
 ## 3.全局API
 
 ### (1)类型查询
 
-| **函数** | **返回值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **函数** | **返回值** | **说明** |
 | `typeof(value)` | `string` | 返回运行时类型名称；用于识别宿主对象 |
 
 ### (2)日志和调试
 
-| **函数** | **返回值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
-| `print(...)` | — | 将传入值写入普通级别日志；该函数不阻断运行 |
-| `printerr(...)` | — | 将传入值写入错误级别日志；该函数不抛出 Lua 错误，也不阻断运行 |
-| `debug.traceback(\[message\[, level\]\])` | `string` | 生成并返回调用栈文本； `message` 添加文本开头的说明， `level` 指定调用栈起始层级；该函数仅返回文本，不自动写入日志 |
-| `game.PrintClientUITree()` | — | 将当前客户端控件树按父子层级写入日志 |
+| **函数** | **返回值** | **说明** |
+| print(...) | — | 将传入值写入普通级别日志；该函数不阻断运行 |
+| printerr(...) | — | 将传入值写入错误级别日志；该函数不抛出 Lua 错误，也不阻断运行 |
+| debug.traceback(\[message\[, level\]\]) | string | 生成并返回调用栈文本；message 添加文本开头的说明，level 指定调用栈起始层级；该函数仅返回文本，不自动写入日志 |
+| game.PrintClientUITree() | — | 将当前客户端控件树按父子层级写入日志 |
 
 ### (3)数值检查
 
 处理摇杆、坐标或补间动画补间动画参数等外部数值时，可用这两个函数进行有限数校验。
 
-| **函数** | **返回值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **函数** | **返回值** | **说明** |
 | `math.isnan(n)` | `boolean` | 判断数值是否为 NaN |
 | `math.isinf(n)` | `boolean` | 判断数值是否为正负无穷 |
 
 ### (4)全局变量
 
-| **名称** | **类型** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **名称** | **类型** | **说明** |
 | `script` | `Script` | 当前脚本 |
 | `Enum` | `Enum` | 枚举 |
 
@@ -136,17 +143,19 @@ Lua 版本：运行时使用 **Lua 5.3**
 
 ### (1)构造函数
 
-| **构造函数** | **返回值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
-| `Color(r: number, g: number, b: number, a: number?)` | `ColorValue` | 由 0–255 RGBA 创建颜色； `a` 可省略，也可传 `nil` 。传nil时等同于255（不透明） |
+| **构造函数** | **返回值** | **说明** |
+| Color(r: number, g: number, b: number, a: number?) | ColorValue | 由 0–255 RGBA 创建颜色；a 可省略，也可传 nil。传nil时等同于255（不透明） |
 
 ### (2)函数
 
-| **函数** | **返回值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
-| `Color.FromRGB(r: number, g: number, b: number)` | `ColorValue` | 由 0–255 RGB 创建颜色 |
-| `Color.FromRGBA(r: number, g: number, b: number, a: number?)` | `ColorValue` | 由 0–255 RGBA 创建颜色； `a` 可省略或传 `nil` 。传nil时等同于255（不透明） |
-| `Color.ToRGBA(colorValue: ColorValue)` | `r, g, b, a: number` | 将颜色拆分为0-255的RGBA四个值 |
+| **函数** | **返回值** | **说明** |
+| Color.FromRGB(r: number, g: number, b: number) | ColorValue | 由 0–255 RGB 创建颜色 |
+| Color.FromRGBA(r: number, g: number, b: number, a: number?) | ColorValue | 由 0–255 RGBA 创建颜色；a 可省略或传 nil。传nil时等同于255（不透明） |
+| Color.ToRGBA(colorValue: ColorValue) | r, g, b, a: number | 将颜色拆分为0-255的RGBA四个值 |
 
 ## 5.Script
 
@@ -154,8 +163,9 @@ Lua 版本：运行时使用 **Lua 5.3**
 
 ### (1)字段
 
-| **字段** | **类型** | **访问** | **说明** |
+|  |  |  |  |
 | --- | --- | --- | --- |
+| **字段** | **类型** | **访问** | **说明** |
 | `alive` | `boolean` | 只读 | 脚本实例是否存活 |
 | `scriptMappingId` | `integer` | 只读 | 脚本映射ID |
 | `object` | `any` | 只读 | 脚本所挂载的宿主对象 |
@@ -164,15 +174,16 @@ Lua 版本：运行时使用 **Lua 5.3**
 
 ### (2)方法
 
-| **方法** | **返回值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
-| `script:GetParam(paramName: string)` | `any` | 按变量名称 `paramName` 读取当前脚本内对应变量的参数 |
-| `script:Invoke(funcName: string, ...: any)` | — | 在UI脚本内定义的全局方法（脚本内环境）；调用当前脚本中名称为 `funcName` 的函数；参数应使用运行时支持的可传递类型 |
-| `script:EnableUpdate(enabled: boolean)` | — | 控制当前脚本的 Tick 更新； `false` 关闭， `true` 重新启用 |
-| `script:RegisterServerSignalHandler(signalName: string, callback: fun(signalName: string, signalParams: any\[\]))` | — | 注册 `signalName` 对应的服务器信号监听；回调参数依次为信号名称和信号参数数组 |
-| `script:UnregisterServerSignalHandler(signalName: string)` | — | 移除 `signalName` 对应的服务器信号监听 |
-| `script:RegisterCustomVariableChangedHandler(entityType: CustomVariableEntityType, customVariableName: string, callback: fun(entityType: CustomVariableEntityType, customVariableName: string))` | — | 监听 `entityType` 和 `customVariableName` 对应的全局自定义变量变化；回调仅提供实体类型和变量名称，当前值需通过 `game.GetGlobalCustomVariableValue` 读取 |
-| `script:UnregisterCustomVariableChangedHandler(entityType: CustomVariableEntityType, customVariableName: string)` | — | 移除 `entityType` 和 `customVariableName` 对应的自定义变量监听 |
+| **方法** | **返回值** | **说明** |
+| script:GetParam(paramName: string) | any | 按变量名称 paramName 读取当前脚本内对应变量的参数 |
+| script:Invoke(funcName: string, ...: any) | — | 在UI脚本内定义的全局方法（脚本内环境）；调用当前脚本中名称为 funcName 的函数；参数应使用运行时支持的可传递类型 |
+| script:EnableUpdate(enabled: boolean) | — | 控制当前脚本的 Tick 更新；false 关闭，true 重新启用 |
+| script:RegisterServerSignalHandler(signalName: string, callback: fun(signalName: string, signalParams: any\[\])) | — | 注册 signalName 对应的服务器信号监听；回调参数依次为信号名称和信号参数数组 |
+| script:UnregisterServerSignalHandler(signalName: string) | — | 移除 signalName 对应的服务器信号监听 |
+| script:RegisterCustomVariableChangedHandler(entityType: CustomVariableEntityType, customVariableName: string, callback: fun(entityType: CustomVariableEntityType, customVariableName: string)) | — | 监听 entityType 和 customVariableName 对应的全局自定义变量变化；回调仅提供实体类型和变量名称，当前值需通过 game.GetGlobalCustomVariableValue 读取 |
+| script:UnregisterCustomVariableChangedHandler(entityType: CustomVariableEntityType, customVariableName: string) | — | 移除 entityType 和 customVariableName 对应的自定义变量监听 |
 
 ## 6.game
 
@@ -180,8 +191,9 @@ Lua 版本：运行时使用 **Lua 5.3**
 
 ### (1)UI 与层级
 
-| **函数** | **返回值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **函数** | **返回值** | **说明** |
 | `game.InstantiateClientUIControl(controlPrefabIndex: integer, parent: ClientUIBaseControl)` | `ClientUIBaseControl` | 根据已配置的控件模板索引，在 parent 下创建控件实例 |
 | `game.DestroyClientUIControl(control: ClientUIBaseControl)` | — | 销毁指定客户端控件实例 |
 | `game.GetClientUIControl(controlId: integer)` | `ClientUIBaseControl` | 按客户端控件运行时ID获取控件 |
@@ -194,8 +206,9 @@ Lua 版本：运行时使用 **Lua 5.3**
 
 读取摇杆轴值后，可按交互需求应用有限数检查、死区、范围钳制与坐标系转换。
 
-| **函数** | **返回值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **函数** | **返回值** | **说明** |
 | `game.GetDevice()` | `Device` | 获取当前输入设备类型 |
 | `game.SetControllerFocus(control: ClientUIBaseControl)` | — | 设置手柄当前聚焦控件 |
 | `game.GetControllerFocus()` | `ClientUIBaseControl` | 获取当前聚焦控件 |
@@ -204,8 +217,9 @@ Lua 版本：运行时使用 **Lua 5.3**
 
 ### (3)补间动画、服务器信号与自定义变量
 
-| **函数** | **返回值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **函数** | **返回值** | **说明** |
 | `game.Tween(object: any, tweenDataTable: table, duration: number)` | `Tween` | 按目标字段和持续时间为对象创建补间动画。传入参数分别为传入对象、传入对象的tweenable字段名为键，目标值为值组成的table，持续时间。 |
 | `game.TweenSequence()` | `TweenSequence` | 创建空的补间动画序列 |
 | `game.ServerSignal(signalName: string)` | `ServerSignal` | 使用服务器约定的信号名称 `signalName` 创建服务器信号 |
@@ -213,9 +227,10 @@ Lua 版本：运行时使用 **Lua 5.3**
 
 ### (4)关卡、音效与本地化
 
-| **函数** | **返回值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
-| `game.PauseLevelTime(pause: boolean)` | — | 单人模式下设置关卡时停状态； `true` 开启， `false` 关闭；不暂停脚本自身 |
+| **函数** | **返回值** | **说明** |
+| `game.PauseLevelTime(pause: boolean)` | — | 单人模式下设置关卡时停状态；true 开启，false 关闭；不暂停脚本自身 |
 | `game.IsLevelTimePaused()` | `boolean` | 查询是否处于关卡时停 |
 | `game.PlayAudio2D(audioId: integer)` | `integer` | 按已配置的音效 ID 播放 2D 音效，并返回音效实例 ID |
 | `game.StopAudio(audioInstanceId: integer)` | — | 停止指定音效实例 |
@@ -231,14 +246,16 @@ Lua 版本：运行时使用 **Lua 5.3**
 
 ### (1)创建
 
-| **函数** | **返回值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **函数** | **返回值** | **说明** |
 | `game.Tween(object: any, tweenDataTable: table, duration: number)` | `Tween` | 按目标字段和持续时间为对象创建补间动画。传入参数分别为传入对象、传入对象的tweenable字段名为键，目标值为值组成的table，持续时间。 |
 
 ### (2)方法
 
-| **方法** | **返回值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **方法** | **返回值** | **说明** |
 | `Tween:SetEase(easeType: EaseType)` | `Tween` | 设置缓动类型并返回当前实例 |
 | `Tween:SetRelative(relative: boolean)` | `Tween` | 设置 `tweenDataTable` 中目标值的解释方式；`false` 表示绝对目标值，`true` 表示相对当前值的增量 |
 | `Tween:Play()` | `Tween` | 开始播放并返回当前实例 |
@@ -257,14 +274,16 @@ Lua 版本：运行时使用 **Lua 5.3**
 
 ### (1)创建
 
-| **函数** | **返回值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **函数** | **返回值** | **说明** |
 | `game.TweenSequence()` | `TweenSequence` | 创建空的补间动画序列 |
 
 ### (2)方法
 
-| **方法** | **返回值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **方法** | **返回值** | **说明** |
 | `TweenSequence:Append(tween: Tween)` | `TweenSequence` | 在序列末尾接入补间动画补间动画 |
 | `TweenSequence:AppendInterval(interval: number)` | `TweenSequence` | 在序列末尾接入指定秒数的等待时间 |
 | `TweenSequence:AppendCallback(callback: fun())` | `TweenSequence` | 在序列末尾接入回调 |
@@ -287,14 +306,16 @@ Lua 版本：运行时使用 **Lua 5.3**
 
 ### (1)创建
 
-| **函数** | **返回值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **函数** | **返回值** | **说明** |
 | `game.ServerSignal(signalName: string)` | `ServerSignal` | 使用服务器约定的信号名称 `signalName` 创建服务器信号 |
 
 ### (2)方法
 
-| **方法** | **返回值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **方法** | **返回值** | **说明** |
 | `ServerSignal:AddParam(paramType: ParamType, paramValue: any)` | — | `paramType` 指定参数类型，`paramValue` 指定参数值 |
 | `ServerSignal:SendSignal()` | — | 发送已构建的服务器信号 |
 | `ServerSignal:AddInt(intValue: integer)` | — | 添加整数参数 |
@@ -320,8 +341,9 @@ Lua 版本：运行时使用 **Lua 5.3**
 
 ### (1)字段
 
-| **字段** | **类型** | **访问** | **说明** |
+|  |  |  |  |
 | --- | --- | --- | --- |
+| **字段** | **类型** | **访问** | **说明** |
 | `Name` | `string` | 只读 | 枚举值名称 |
 | `FullName` | `string` | 只读 | 枚举值完整名称 |
 | `EnumType` | `string` | 只读 | 枚举类型名称 |
@@ -330,8 +352,9 @@ Lua 版本：运行时使用 **Lua 5.3**
 
 ### (1)Enum.EaseType
 
-| **枚举名** | **枚举值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **枚举名** | **枚举值** | **说明** |
 | `Enum.EaseType` | `Linear` | 线性 |
 | `Enum.EaseType` | `InSine` | 正弦缓入 |
 | `Enum.EaseType` | `OutSine` | 正弦缓出 |
@@ -366,16 +389,18 @@ Lua 版本：运行时使用 **Lua 5.3**
 
 ### (2)Enum.CustomVariableEntityType
 
-| **枚举名** | **枚举值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **枚举名** | **枚举值** | **说明** |
 | `Enum.CustomVariableEntityType` | `Level` | 关卡 |
 | `Enum.CustomVariableEntityType` | `PlayerSelf` | 玩家自身 |
 | `Enum.CustomVariableEntityType` | `AvatarSelf` | 角色自身 |
 
 ### (3)Enum.Device
 
-| **枚举名** | **枚举值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **枚举名** | **枚举值** | **说明** |
 | `Enum.Device` | `KeyboardAndMouse` | 键鼠 |
 | `Enum.Device` | `Mobile` | 移动端触屏 |
 | `Enum.Device` | `Controller` | 主机手柄 |
@@ -383,15 +408,17 @@ Lua 版本：运行时使用 **Lua 5.3**
 
 ### (4)Enum.StageMode
 
-| **枚举名** | **枚举值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **枚举名** | **枚举值** | **说明** |
 | `Enum.StageMode` | `Beyond` | 超限模式 |
 | `Enum.StageMode` | `Classic` | 经典模式 |
 
 ### (5)Enum.LanguageType
 
-| **枚举名** | **枚举值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **枚举名** | **枚举值** | **说明** |
 | `Enum.LanguageType` | `LanguageNone` | 未指定 |
 | `Enum.LanguageType` | `LanguageEng` | 英语 |
 | `Enum.LanguageType` | `LanguageChs` | 简体中文 |
@@ -411,8 +438,9 @@ Lua 版本：运行时使用 **Lua 5.3**
 
 ### (6)Enum.ParamType
 
-| **枚举名** | **枚举值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **枚举名** | **枚举值** | **说明** |
 | `Enum.ParamType` | `Entity` | 实体 |
 | `Enum.ParamType` | `EntityList` | 实体列表 |
 | `Enum.ParamType` | `Int` | 整数 |
@@ -431,11 +459,14 @@ Lua 版本：运行时使用 **Lua 5.3**
 | `Enum.ParamType` | `PrefabId` | 元件 ID |
 | `Enum.ParamType` | `ConfigIdList` | 配置 ID 列表 |
 | `Enum.ParamType` | `PrefabIdList` | 元件 ID 列表 |
+| `Enum.ParamType` | `PlayerCredential` | 玩家凭证 |
+| `Enum.ParamType` | `PlayerCredentialList` | 玩家凭证列表 |
 
 ### (7)Enum.CursorEventType
 
-| **枚举名** | **枚举值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **枚举名** | **枚举值** | **说明** |
 | `Enum.CursorEventType` | `CursorDown` | 光标按下 |
 | `Enum.CursorEventType` | `CursorUp` | 光标抬起 |
 | `Enum.CursorEventType` | `CursorEnter` | 光标进入检测区域 |
@@ -447,30 +478,34 @@ Lua 版本：运行时使用 **Lua 5.3**
 
 ### (8)Enum.ScrollDirection
 
-| **枚举名** | **枚举值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **枚举名** | **枚举值** | **说明** |
 | `Enum.ScrollDirection` | `Horizontal` | 水平滚动 |
 | `Enum.ScrollDirection` | `Vertical` | 垂直滚动 |
 
 ### (9)Enum.ScrollLayoutConstraint
 
-| **枚举名** | **枚举值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **枚举名** | **枚举值** | **说明** |
 | `Enum.ScrollLayoutConstraint` | `AutoWrap` | 自动换行布局 |
 | `Enum.ScrollLayoutConstraint` | `Fixed` | 固定行数或列数布局 |
 
 ### (10)Enum.ScrollAlignType
 
-| **枚举名** | **枚举值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **枚举名** | **枚举值** | **说明** |
 | `Enum.ScrollAlignType` | `Bottom` | 底部对齐 |
 | `Enum.ScrollAlignType` | `Center` | 居中对齐 |
 | `Enum.ScrollAlignType` | `Top` | 顶部对齐 |
 
 ### (11)Enum.ControllerNavigationDir
 
-| **枚举名** | **枚举值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **枚举名** | **枚举值** | **说明** |
 | `Enum.ControllerNavigationDir` | `Up` | 向上 |
 | `Enum.ControllerNavigationDir` | `Down` | 向下 |
 | `Enum.ControllerNavigationDir` | `Left` | 向左 |
@@ -478,8 +513,9 @@ Lua 版本：运行时使用 **Lua 5.3**
 
 ### (12)Enum.ControllerNavigationEventType
 
-| **枚举名** | **枚举值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **枚举名** | **枚举值** | **说明** |
 | `Enum.ControllerNavigationEventType` | `Confirm` | 确认 |
 | `Enum.ControllerNavigationEventType` | `Cancel` | 取消 |
 | `Enum.ControllerNavigationEventType` | `Focus` | 进入聚焦 |
@@ -495,39 +531,44 @@ Lua 版本：运行时使用 **Lua 5.3**
 
 ### (13)Enum.ControllerNavigationMode
 
-| **枚举名** | **枚举值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **枚举名** | **枚举值** | **说明** |
 | `Enum.ControllerNavigationMode` | `None` | 无导航 |
 | `Enum.ControllerNavigationMode` | `NearestControl` | 导航至最近控件 |
 | `Enum.ControllerNavigationMode` | `Specified` | 导航至指定控件 |
 
 ### (14)Enum.TextHorizontalAlignment
 
-| **枚举名** | **枚举值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **枚举名** | **枚举值** | **说明** |
 | `Enum.TextHorizontalAlignment` | `Left` | 左对齐 |
 | `Enum.TextHorizontalAlignment` | `Middle` | 水平居中 |
 | `Enum.TextHorizontalAlignment` | `Right` | 右对齐 |
 
 ### (15)Enum.TextVerticalAlignment
 
-| **枚举名** | **枚举值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **枚举名** | **枚举值** | **说明** |
 | `Enum.TextVerticalAlignment` | `Top` | 顶部对齐 |
 | `Enum.TextVerticalAlignment` | `Middle` | 垂直居中 |
 | `Enum.TextVerticalAlignment` | `Bottom` | 底部对齐 |
 
 ### (16)Enum.ImageType
 
-| **枚举名** | **枚举值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **枚举名** | **枚举值** | **说明** |
 | `Enum.ImageType` | `Basic` | 基础 |
 | `Enum.ImageType` | `Stretch` | 拉伸 |
 
 ### (17)Enum.ImageSource
 
-| **枚举名** | **枚举值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **枚举名** | **枚举值** | **说明** |
 | `Enum.ImageSource` | `StaticReference` | 静态引用 |
 | `Enum.ImageSource` | `Item` | 道具 |
 | `Enum.ImageSource` | `Equipment` | 装备 |
@@ -539,8 +580,9 @@ Lua 版本：运行时使用 **Lua 5.3**
 
 ### (18)Enum.ImageFillType
 
-| **枚举名** | **枚举值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **枚举名** | **枚举值** | **说明** |
 | `Enum.ImageFillType` | `Unused` | 不使用填充 |
 | `Enum.ImageFillType` | `Horizontal` | 水平 |
 | `Enum.ImageFillType` | `Vertical` | 垂直 |
@@ -550,22 +592,25 @@ Lua 版本：运行时使用 **Lua 5.3**
 
 ### (19)Enum.ImageFillHorizontalType
 
-| **枚举名** | **枚举值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **枚举名** | **枚举值** | **说明** |
 | `Enum.ImageFillHorizontalType` | `Left` | 从左侧开始 |
 | `Enum.ImageFillHorizontalType` | `Right` | 从右侧开始 |
 
 ### (20)Enum.ImageFillVerticalType
 
-| **枚举名** | **枚举值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **枚举名** | **枚举值** | **说明** |
 | `Enum.ImageFillVerticalType` | `Bottom` | 从底部开始 |
 | `Enum.ImageFillVerticalType` | `Top` | 从顶部开始 |
 
 ### (21)Enum.ImageFillRadial90Type
 
-| **枚举名** | **枚举值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **枚举名** | **枚举值** | **说明** |
 | `Enum.ImageFillRadial90Type` | `BottomLeft` | 左下 |
 | `Enum.ImageFillRadial90Type` | `TopLeft` | 左上 |
 | `Enum.ImageFillRadial90Type` | `TopRight` | 右上 |
@@ -573,8 +618,9 @@ Lua 版本：运行时使用 **Lua 5.3**
 
 ### (22)Enum.ImageFillRadialType
 
-| **枚举名** | **枚举值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **枚举名** | **枚举值** | **说明** |
 | `Enum.ImageFillRadialType` | `Bottom` | 底部 |
 | `Enum.ImageFillRadialType` | `Left` | 左侧 |
 | `Enum.ImageFillRadialType` | `Top` | 顶部 |
@@ -582,15 +628,17 @@ Lua 版本：运行时使用 **Lua 5.3**
 
 ### (23)Enum.ImageMaskSoftEdgeMode
 
-| **枚举名** | **枚举值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **枚举名** | **枚举值** | **说明** |
 | `Enum.ImageMaskSoftEdgeMode` | `Percentage` | 按比例设置边缘羽化 |
 | `Enum.ImageMaskSoftEdgeMode` | `Pixel` | 按像素设置边缘羽化 |
 
 ### (24)Enum.UIAnimationLayer
 
-| **枚举名** | **枚举值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **枚举名** | **枚举值** | **说明** |
 | `Enum.UIAnimationLayer` | `AboveAllControls` | 所有控件之上 |
 | `Enum.UIAnimationLayer` | `BelowAllControls` | 所有控件之下 |
 
@@ -600,8 +648,9 @@ Lua 版本：运行时使用 **Lua 5.3**
 
 所有具体控件都继承 `ClientUIBaseControl`：
 
-| **类型** | **控件名** |
+|  |  |
 | --- | --- |
+| **类型** | **控件名** |
 | `ClientUIImageControl` | 图片 |
 | `ClientUITextBoxControl` | 文本框 |
 | `ClientUITextWindowControl` | 文本视窗 |
@@ -620,8 +669,9 @@ Lua 版本：运行时使用 **Lua 5.3**
 
 ### (1)字段
 
-| **字段** | **类型** | **访问** | **说明** |
+|  |  |  |  |
 | --- | --- | --- | --- |
+| **字段** | **类型** | **访问** | **说明** |
 | `alive` | `boolean` | 只读 | 控件是否存活 |
 | `id` | `integer` | 只读 | 运行时ID |
 | `prefabIndex` | `integer` | 只读 | 控件模板索引 |
@@ -643,8 +693,9 @@ Lua 版本：运行时使用 **Lua 5.3**
 
 复用列表生成的列表项不保证同级排序结果稳定。
 
-| **方法** | **返回值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **方法** | **返回值** | **说明** |
 | `GetChildren()` | `ClientUIBaseControl[]` | 获取直接子控件 |
 | `GetChild(name)` | `ClientUIBaseControl` | 获取当前控件中名称为 `name` 的直接子控件 |
 | `FindChild(path)` | `ClientUIBaseControl` | 按路径查找子控件 |
@@ -659,8 +710,9 @@ Lua 版本：运行时使用 **Lua 5.3**
 
 父子层级中的位移、缩放、可见性、Alpha、镜像与裁剪效果由运行时 UI 层级共同决定；使用组合布局时应验证实际显示结果。
 
-| **方法** | **返回值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **方法** | **返回值** | **说明** |
 | `GetAnchoredPosition()` | `x, y` | 无父层级时，以画布左下为原点获取位置；存在父层级时，获取与父层级中心的相对偏移。 |
 | `SetAnchoredPosition(x, y)` | — | 无父层级时，以画布左下为原点设置位置；存在父层级时，设置与父层级中心的相对偏移。 |
 | `GetSizeDelta()` | `x, y` | 获取大小 |
@@ -680,16 +732,18 @@ Lua 版本：运行时使用 **Lua 5.3**
 
 返回的脚本实例可能因销毁而不再存活，使用前检查 `script.alive`。
 
-| **方法** | **返回值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **方法** | **返回值** | **说明** |
 | `GetScriptByPath(scriptPath)` | `Script` | 按路径获取挂载脚本 |
 | `GetScript(scriptMappingId)` | `Script` | 按脚本映射ID获取脚本 |
 | `GetScripts()` | `Script[]` | 获取控件上全部脚本 |
 
 ### (5)键鼠/手柄按键事件
 
-| **方法** | **返回值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **方法** | **返回值** | **说明** |
 | `AddKeyEventListener(eventType, callback)` | — | 注册指定按键事件监听；回调返回 `boolean`；移除单个监听时需保留该回调引用。同一个容器中，如果交互按键事件被lua回调响应，并标记为已处理，容器内的其他按键不会也响应此次按键事件 |
 | `RemoveKeyEventListener(eventType, callback)` | — | 移除指定按键事件和回调的监听；回调必须与注册时的引用相同 |
 | `RemoveKeyEventListeners(eventType)` | — | 移除指定按键事件的全部监听 |
@@ -697,8 +751,9 @@ Lua 版本：运行时使用 **Lua 5.3**
 
 ### (6)手柄导航事件
 
-| **方法** | **返回值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **方法** | **返回值** | **说明** |
 | `AddNavigationEventListener(eventType, callback)` | — | 注册指定手柄导航事件监听 |
 | `RemoveNavigationEventListener(eventType, callback)` | — | 移除指定手柄导航事件和回调的监听 |
 | `RemoveNavigationEventListeners(eventType)` | — | 移除指定手柄导航事件的全部监听 |
@@ -706,8 +761,9 @@ Lua 版本：运行时使用 **Lua 5.3**
 
 ### (7)手柄导航配置
 
-| **方法** | **返回值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **方法** | **返回值** | **说明** |
 | `SetControllerNavigation(navigationDir, navigationMode, navigationTarget)` | — | 设置指定方向的导航模式和目标控件；目标可以为 `nil` |
 | `GetControllerNavigation(navigationDir)` | `navigationMode, navigationTarget` | 获取指定方向的导航模式和目标控件 |
 
@@ -717,8 +773,9 @@ Lua 版本：运行时使用 **Lua 5.3**
 
 ### (1)字段
 
-| **字段** | **类型** | **访问** | **说明** |
+|  |  |  |  |
 | --- | --- | --- | --- |
+| **字段** | **类型** | **访问** | **说明** |
 | `imageSource` | `ImageSource` | 只读 | 图片来源 |
 | `imageId` | `integer` | 只读 | 图片 ID |
 | `imageColor` | `ColorValue` | 读写 | 图片颜色、Tweenable |
@@ -736,12 +793,13 @@ Lua 版本：运行时使用 **Lua 5.3**
 | `fillVerticalType` | `ImageFillVerticalType` | 读写 | 垂直填充方向 |
 | `fillRadial90Type` | `ImageFillRadial90Type` | 读写 | 90度环绕起点 |
 | `fillRadialType` | `ImageFillRadialType` | 读写 | 180度环绕和 360度环绕的起点 |
-| `fillAmount` | `number` | 读写、Tweenable | 进度 |
+| `fillAmount` | `number` | 读写 | 进度、Tweenable |
 
 ### (2)方法
 
-| **方法** | **返回值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **方法** | **返回值** | **说明** |
 | `SetImage(imageSource, imageId)` | — | 设置图片来源与图片 ID |
 | `SetSoftEdgeWidth(widthX, widthY)` | — | 设置水平与垂直边缘羽化宽度 |
 | `SetFillUnused()` | — | 设置为不使用填充 |
@@ -757,8 +815,9 @@ Lua 版本：运行时使用 **Lua 5.3**
 
 ### (1)字段
 
-| **字段** | **类型** | **访问** | **说明** |
+|  |  |  |  |
 | --- | --- | --- | --- |
+| **字段** | **类型** | **访问** | **说明** |
 | `text` | `string` | 读写 | 显示文本 |
 | `fontSize` | `integer` | 读写 | 字号，Tweenable |
 | `fontColor` | `ColorValue` | 读写 | 字色，Tweenable |
@@ -776,8 +835,9 @@ Lua 版本：运行时使用 **Lua 5.3**
 
 ### (1)字段
 
-| **字段** | **类型** | **访问** | **说明** |
+|  |  |  |  |
 | --- | --- | --- | --- |
+| **字段** | **类型** | **访问** | **说明** |
 | `interactable` | `boolean` | 读写 | 是否可交互；与 `showScrollBar` 同时为 `false` 时，手柄无法滚动文本视窗 |
 | `showScrollBar` | `boolean` | 读写 | 是否显示滚动条 |
 | `text` | `string` | 读写 | 显示文本 |
@@ -797,16 +857,18 @@ Lua 版本：运行时使用 **Lua 5.3**
 
 ### (1)字段
 
-| **字段** | **类型** | **访问** | **说明** |
+|  |  |  |  |
 | --- | --- | --- | --- |
+| **字段** | **类型** | **访问** | **说明** |
 | `interactable` | `boolean` | 读写 | 是否可交互 |
 | `clickAudioId` | `integer` | 读写 | 点击音效 ID |
 | `raycastTarget` | `boolean` | 读写 | 可被光标射线检测 |
 
 ### (2)方法
 
-| **方法** | **返回值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **方法** | **返回值** | **说明** |
 | `AddCursorEventListener(eventType, callback)` | — | 注册指定光标事件监听；回调接收 `CursorEventData` |
 | `RemoveCursorEventListener(eventType, callback)` | — | 移除指定光标事件和回调的监听 |
 | `RemoveCursorEventListeners(eventType)` | — | 移除指定光标事件的全部监听 |
@@ -819,14 +881,16 @@ Lua 版本：运行时使用 **Lua 5.3**
 
 ### (1)字段
 
-| **字段** | **类型** | **访问** | **说明** |
+|  |  |  |  |
 | --- | --- | --- | --- |
+| **字段** | **类型** | **访问** | **说明** |
 | `raycastTarget` | `boolean` | 读写 | 可被光标射线检测 |
 
 ### (2)方法
 
-| **方法** | **返回值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **方法** | **返回值** | **说明** |
 | `AddCursorEventListener(eventType, callback)` | — | 注册指定光标事件监听；回调接收 `CursorEventData` |
 | `RemoveCursorEventListener(eventType, callback)` | — | 移除指定光标事件和回调的监听 |
 | `RemoveCursorEventListeners(eventType)` | — | 移除指定光标事件的全部监听 |
@@ -837,15 +901,17 @@ Lua 版本：运行时使用 **Lua 5.3**
 
 ### (1)字段
 
-| **字段** | **类型** | **访问** | **说明** |
+|  |  |  |  |
 | --- | --- | --- | --- |
+| **字段** | **类型** | **访问** | **说明** |
 | `dragging` | `boolean` | 只读 | 当前是否在拖拽 |
 | `touchId` | `integer` | 只读 | 触点 ID |
 
 ### (2)方法
 
-| **方法** | **返回值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **方法** | **返回值** | **说明** |
 | `CursorEventData:GetUIPos()` | `x, y: number` | 以画布左下角为原点，获取当前屏幕 UI 坐标。坐标比例和布局坐标一致。 |
 | `CursorEventData:GetPressUIPos()` | `x, y: number` | 获取按下时的屏幕 UI 坐标 |
 | `CursorEventData:GetUIPosDelta()` | `x, y: number` | 获取本次事件的屏幕 UI 位移 |
@@ -856,8 +922,9 @@ Lua 版本：运行时使用 **Lua 5.3**
 
 ### (1)字段
 
-| **字段** | **类型** | **访问** | **说明** |
+|  |  |  |  |
 | --- | --- | --- | --- |
+| **字段** | **类型** | **访问** | **说明** |
 | `itemCount` | `integer` | 只读 | 列表项数量 |
 | `itemPrefabIndex` | `integer` | 读写 | 列表项控件模板索引 |
 | `raycastTarget` | `boolean` | 读写 | 可被光标射线检测 |
@@ -872,8 +939,9 @@ Lua 版本：运行时使用 **Lua 5.3**
 
 列表项索引以运行时传入和返回的 `index` 为准。
 
-| **方法** | **返回值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **方法** | **返回值** | **说明** |
 | `RefreshItems(itemCount, refreshCallback)` | — | 刷新列表项并逐项调用回调；刷新回调形式为 `fun(control: ClientUIBaseControl, index: integer)`，参数依次为当前列表项控件和列表项索引 |
 | `GetItemIndex(control)` | `integer` | 获取列表项控件的索引 |
 | `GetItemSize()` | `x, y: number` | 获取列表项宽度与高度 |
@@ -888,8 +956,9 @@ Lua 版本：运行时使用 **Lua 5.3**
 
 ### (1)字段
 
-| **字段** | **类型** | **访问** | 说明 |
+|  |  |  |  |
 | --- | --- | --- | --- |
+| **字段** | **类型** | **访问** | 说明 |
 | `keyboardKeyCode` | `KeyboardKeyCode` | 读写 | 键鼠按键枚举值 |
 | `controllerKeyCode` | `ControllerKeyCode` | 读写 | 手柄按键枚举值 |
 
@@ -899,16 +968,18 @@ Lua 版本：运行时使用 **Lua 5.3**
 
 ### (1)字段
 
-| **字段** | **类型** | **访问** | **说明** |
+|  |  |  |  |
 | --- | --- | --- | --- |
+| **字段** | **类型** | **访问** | **说明** |
 | `animationId` | `integer` | 读写 | 动效 ID |
 | `playSoundEffect` | `boolean` | 读写 | 是否播放动效音效 |
 | `layer` | `UIAnimationLayer` | 读写 | 动效层级 |
 
 ### (2)方法
 
-| **方法** | **返回值** | **说明** |
+|  |  |  |
 | --- | --- | --- |
+| **方法** | **返回值** | **说明** |
 | `PlayAnimation()` | — | 播放界面动效 |
 | `StopAnimation()` | — | 停止界面动效 |
 
@@ -918,8 +989,9 @@ Lua 版本：运行时使用 **Lua 5.3**
 
 ### (1)字段
 
-| **字段** | **类型** | **访问** | 说明 |
+|  |  |  |  |
 | --- | --- | --- | --- |
+| **字段** | **类型** | **访问** | 说明 |
 | `animationId` | `integer` | 读写 | 动效 ID |
 | `playSoundEffect` | `boolean` | 读写 | 是否播放动效音效 |
 
@@ -929,8 +1001,9 @@ Lua 版本：运行时使用 **Lua 5.3**
 
 ### (1)字段
 
-| **字段** | **类型** | **访问** | **说明** |
+|  |  |  |  |
 | --- | --- | --- | --- |
+| **字段** | **类型** | **访问** | **说明** |
 | `isolateNavigation` | `boolean` | 读写 | 是否隔离手柄导航 |
 | `disableKeyEventPassthrough` | `boolean` | 读写 | 是否屏蔽按键事件穿透 |
 | `disableCursorEventPassthrough` | `boolean` | 读写 | 是否屏蔽区域内点击事件穿透 |
@@ -942,271 +1015,275 @@ Lua 版本：运行时使用 **Lua 5.3**
 
 ### (1)字段
 
-| **字段** | **类型** | **访问** | **说明** |
+|  |  |  |  |
 | --- | --- | --- | --- |
+| **字段** | **类型** | **访问** | **说明** |
 | `referencedPrefabIndex` | `integer` | 只读 | 引用控件模板索引 |
 
 ## 26.按键输入
 
 ### (1)Enum.KeyboardKeyCode
 
-| **枚举名** | **枚举值** | **说明** | **默认物理键** |
+|  |  |  |  |
 | --- | --- | --- | --- |
-| `Enum.KeyboardKeyCode` | `CraftspersonKey1` | 奇匠按键1 | `1` |
-| `Enum.KeyboardKeyCode` | `CraftspersonKey2` | 奇匠按键2 | `2` |
-| `Enum.KeyboardKeyCode` | `CraftspersonKey3` | 奇匠按键3 | `3` |
-| `Enum.KeyboardKeyCode` | `CraftspersonKey4` | 奇匠按键4 | `4` |
-| `Enum.KeyboardKeyCode` | `CraftspersonKey5` | 奇匠按键5 | `5` |
-| `Enum.KeyboardKeyCode` | `CraftspersonKey6` | 奇匠按键6 | `6` |
-| `Enum.KeyboardKeyCode` | `CraftspersonKey7` | 奇匠按键7 | `7` |
-| `Enum.KeyboardKeyCode` | `CraftspersonKey8` | 奇匠按键8 | `8` |
-| `Enum.KeyboardKeyCode` | `CraftspersonKey9` | 奇匠按键9 | `9` |
-| `Enum.KeyboardKeyCode` | `CraftspersonKey10` | 奇匠按键10 | `0` |
-| `Enum.KeyboardKeyCode` | `CraftspersonKey11` | 奇匠按键11 | `U` |
-| `Enum.KeyboardKeyCode` | `CraftspersonKey12` | 奇匠按键12 | `Z` |
-| `Enum.KeyboardKeyCode` | `CraftspersonKey13` | 奇匠按键13 | `Y` |
-| `Enum.KeyboardKeyCode` | `CraftspersonKey14` | 奇匠按键14 | `G` |
-| `Enum.KeyboardKeyCode` | `CraftspersonKey15` | 奇匠按键15 | `H` |
-| `Enum.KeyboardKeyCode` | `CraftspersonKey16` | 奇匠按键16 | `I` |
-| `Enum.KeyboardKeyCode` | `CraftspersonKey17` | 奇匠按键17 | `O` |
-| `Enum.KeyboardKeyCode` | `CraftspersonKey18` | 奇匠按键18 | `P` |
-| `Enum.KeyboardKeyCode` | `CraftspersonKey19` | 奇匠按键19 | `J` |
-| `Enum.KeyboardKeyCode` | `CraftspersonKey20` | 奇匠按键20 | `K` |
-| `Enum.KeyboardKeyCode` | `CraftspersonKey21` | 奇匠按键21 | `L` |
-| `Enum.KeyboardKeyCode` | `CraftspersonKey22` | 奇匠按键22 | `V` |
-| `Enum.KeyboardKeyCode` | `CraftspersonKey23` | 奇匠按键23 | `F5` |
-| `Enum.KeyboardKeyCode` | `CraftspersonKey24` | 奇匠按键24 | `F6` |
-| `Enum.KeyboardKeyCode` | `CraftspersonKey25` | 奇匠按键25 | `F7` |
-| `Enum.KeyboardKeyCode` | `CraftspersonKey26` | 奇匠按键26 | `F8` |
-| `Enum.KeyboardKeyCode` | `CraftspersonKey27` | 奇匠按键27 | `F9` |
-| `Enum.KeyboardKeyCode` | `CraftspersonKey28` | 奇匠按键28 | `F10` |
-| `Enum.KeyboardKeyCode` | `CraftspersonKey29` | 奇匠按键29 | `\`` |
-| `Enum.KeyboardKeyCode` | `CraftspersonKey30` | 奇匠按键30 | `\-` |
-| `Enum.KeyboardKeyCode` | `CraftspersonKey31` | 奇匠按键31 | `\=` |
-| `Enum.KeyboardKeyCode` | `CraftspersonKey32` | 奇匠按键32 | `\[` |
-| `Enum.KeyboardKeyCode` | `CraftspersonKey33` | 奇匠按键33 | `,` |
-| `Enum.KeyboardKeyCode` | `CraftspersonKey34` | 奇匠按键34 | `.` |
-| `Enum.KeyboardKeyCode` | `CraftspersonKey35` | 奇匠按键35 | `/` |
-| `Enum.KeyboardKeyCode` | `CraftspersonKey36` | 奇匠按键36 | `↑` |
-| `Enum.KeyboardKeyCode` | `CraftspersonKey37` | 奇匠按键37 | `↓` |
-| `Enum.KeyboardKeyCode` | `CraftspersonKey38` | 奇匠按键38 | `←` |
-| `Enum.KeyboardKeyCode` | `CraftspersonKey39` | 奇匠按键39 | `→` |
-| `Enum.KeyboardKeyCode` | `CraftspersonKey40` | 奇匠按键40 | `右Ctrl` |
-| `Enum.KeyboardKeyCode` | `CraftspersonKey41` | 奇匠按键41 | `右Shift` |
-| `Enum.KeyboardKeyCode` | `CraftspersonKey42` | 奇匠按键42 | `Backspace` |
-| `Enum.KeyboardKeyCode` | `CraftspersonKey43` | 奇匠按键43 | `CapsLock` |
-| `Enum.KeyboardKeyCode` | `MoveForwardKey` | 向前移动 | `W` |
-| `Enum.KeyboardKeyCode` | `MoveBackwardKey` | 向后移动 | `S` |
-| `Enum.KeyboardKeyCode` | `MoveLeftKey` | 向左移动 | `A` |
-| `Enum.KeyboardKeyCode` | `MoveRightKey` | 向右移动 | `D` |
-| `Enum.KeyboardKeyCode` | `SwitchToWalkOrRunKey` | 切换行走/奔跑状态 | `左Ctrl` |
-| `Enum.KeyboardKeyCode` | `SprintKey` | 冲刺 | `鼠标右键` |
-| `Enum.KeyboardKeyCode` | `JumpKey` | 跳跃 | `Space` |
-| `Enum.KeyboardKeyCode` | `DropKey` | 落下 | `X` |
-| `Enum.KeyboardKeyCode` | `OpenShortcutWheelKey` | 呼出快捷轮盘 | `Tab` |
-| `Enum.KeyboardKeyCode` | `InteractKey` | 拾取/交互 | `F` |
-| `Enum.KeyboardKeyCode` | `NormalAttackKey` | 普通攻击 | `鼠标左键` |
-| `Enum.KeyboardKeyCode` | `CharacterSkill1Key` | 角色技能1 | `E` |
-| `Enum.KeyboardKeyCode` | `CharacterSkill2Key` | 角色技能2 | `Q` |
-| `Enum.KeyboardKeyCode` | `CharacterSkill3Key` | 角色技能3 | `R` |
-| `Enum.KeyboardKeyCode` | `CharacterSkill4Key` | 角色技能4 | `T` |
-| `Enum.KeyboardKeyCode` | `None` | 无 | `无` |
+| **枚举名** | **枚举值** | **说明** | **默认物理键** |
+| `Enum.KeyboardKeyCode` | `CraftspersonKey1` | 奇匠按键1 | 1 |
+| `Enum.KeyboardKeyCode` | `CraftspersonKey2` | 奇匠按键2 | 2 |
+| `Enum.KeyboardKeyCode` | `CraftspersonKey3` | 奇匠按键3 | 3 |
+| `Enum.KeyboardKeyCode` | `CraftspersonKey4` | 奇匠按键4 | 4 |
+| `Enum.KeyboardKeyCode` | `CraftspersonKey5` | 奇匠按键5 | 5 |
+| `Enum.KeyboardKeyCode` | `CraftspersonKey6` | 奇匠按键6 | 6 |
+| `Enum.KeyboardKeyCode` | `CraftspersonKey7` | 奇匠按键7 | 7 |
+| `Enum.KeyboardKeyCode` | `CraftspersonKey8` | 奇匠按键8 | 8 |
+| `Enum.KeyboardKeyCode` | `CraftspersonKey9` | 奇匠按键9 | 9 |
+| `Enum.KeyboardKeyCode` | `CraftspersonKey10` | 奇匠按键10 | 0 |
+| `Enum.KeyboardKeyCode` | `CraftspersonKey11` | 奇匠按键11 | U |
+| `Enum.KeyboardKeyCode` | `CraftspersonKey12` | 奇匠按键12 | Z |
+| `Enum.KeyboardKeyCode` | `CraftspersonKey13` | 奇匠按键13 | Y |
+| `Enum.KeyboardKeyCode` | `CraftspersonKey14` | 奇匠按键14 | G |
+| `Enum.KeyboardKeyCode` | `CraftspersonKey15` | 奇匠按键15 | H |
+| `Enum.KeyboardKeyCode` | `CraftspersonKey16` | 奇匠按键16 | I |
+| `Enum.KeyboardKeyCode` | `CraftspersonKey17` | 奇匠按键17 | O |
+| `Enum.KeyboardKeyCode` | `CraftspersonKey18` | 奇匠按键18 | P |
+| `Enum.KeyboardKeyCode` | `CraftspersonKey19` | 奇匠按键19 | J |
+| `Enum.KeyboardKeyCode` | `CraftspersonKey20` | 奇匠按键20 | K |
+| `Enum.KeyboardKeyCode` | `CraftspersonKey21` | 奇匠按键21 | L |
+| `Enum.KeyboardKeyCode` | `CraftspersonKey22` | 奇匠按键22 | V |
+| `Enum.KeyboardKeyCode` | `CraftspersonKey23` | 奇匠按键23 | F5 |
+| `Enum.KeyboardKeyCode` | `CraftspersonKey24` | 奇匠按键24 | F6 |
+| `Enum.KeyboardKeyCode` | `CraftspersonKey25` | 奇匠按键25 | F7 |
+| `Enum.KeyboardKeyCode` | `CraftspersonKey26` | 奇匠按键26 | F8 |
+| `Enum.KeyboardKeyCode` | `CraftspersonKey27` | 奇匠按键27 | F9 |
+| `Enum.KeyboardKeyCode` | `CraftspersonKey28` | 奇匠按键28 | F10 |
+| `Enum.KeyboardKeyCode` | `CraftspersonKey29` | 奇匠按键29 | \` |
+| `Enum.KeyboardKeyCode` | `CraftspersonKey30` | 奇匠按键30 | \- |
+| `Enum.KeyboardKeyCode` | `CraftspersonKey31` | 奇匠按键31 | \= |
+| `Enum.KeyboardKeyCode` | `CraftspersonKey32` | 奇匠按键32 | \[ |
+| `Enum.KeyboardKeyCode` | `CraftspersonKey33` | 奇匠按键33 | , |
+| `Enum.KeyboardKeyCode` | `CraftspersonKey34` | 奇匠按键34 | . |
+| `Enum.KeyboardKeyCode` | `CraftspersonKey35` | 奇匠按键35 | / |
+| `Enum.KeyboardKeyCode` | `CraftspersonKey36` | 奇匠按键36 | ↑ |
+| `Enum.KeyboardKeyCode` | `CraftspersonKey37` | 奇匠按键37 | ↓ |
+| `Enum.KeyboardKeyCode` | `CraftspersonKey38` | 奇匠按键38 | ← |
+| `Enum.KeyboardKeyCode` | `CraftspersonKey39` | 奇匠按键39 | → |
+| `Enum.KeyboardKeyCode` | `CraftspersonKey40` | 奇匠按键40 | 右Ctrl |
+| `Enum.KeyboardKeyCode` | `CraftspersonKey41` | 奇匠按键41 | 右Shift |
+| `Enum.KeyboardKeyCode` | `CraftspersonKey42` | 奇匠按键42 | Backspace |
+| `Enum.KeyboardKeyCode` | `CraftspersonKey43` | 奇匠按键43 | CapsLock |
+| `Enum.KeyboardKeyCode` | `MoveForwardKey` | 向前移动 | W |
+| `Enum.KeyboardKeyCode` | `MoveBackwardKey` | 向后移动 | S |
+| `Enum.KeyboardKeyCode` | `MoveLeftKey` | 向左移动 | A |
+| `Enum.KeyboardKeyCode` | `MoveRightKey` | 向右移动 | D |
+| `Enum.KeyboardKeyCode` | `SwitchToWalkOrRunKey` | 切换行走/奔跑状态 | 左Ctrl |
+| `Enum.KeyboardKeyCode` | `SprintKey` | 冲刺 | 鼠标右键 |
+| `Enum.KeyboardKeyCode` | `JumpKey` | 跳跃 | Space |
+| `Enum.KeyboardKeyCode` | `DropKey` | 落下 | X |
+| `Enum.KeyboardKeyCode` | `OpenShortcutWheelKey` | 呼出快捷轮盘 | Tab |
+| `Enum.KeyboardKeyCode` | `InteractKey` | 拾取/交互 | F |
+| `Enum.KeyboardKeyCode` | `NormalAttackKey` | 普通攻击 | 鼠标左键 |
+| `Enum.KeyboardKeyCode` | `CharacterSkill1Key` | 角色技能1 | E |
+| `Enum.KeyboardKeyCode` | `CharacterSkill2Key` | 角色技能2 | Q |
+| `Enum.KeyboardKeyCode` | `CharacterSkill3Key` | 角色技能3 | R |
+| `Enum.KeyboardKeyCode` | `CharacterSkill4Key` | 角色技能4 | T |
+| `Enum.KeyboardKeyCode` | `None` | 无 | 无 |
 
 ### (2)Enum.ControllerKeyCode
 
-| **枚举名** | **枚举值** | **说明** | **默认物理键** |
+|  |  |  |  |
 | --- | --- | --- | --- |
-| `Enum.ControllerKeyCode` | `CraftspersonKey1` | 奇匠按键1 | `十字键左` |
-| `Enum.ControllerKeyCode` | `CraftspersonKey2` | 奇匠按键2 | `十字键下` |
-| `Enum.ControllerKeyCode` | `CraftspersonKey3` | 奇匠按键3 | `LT` |
-| `Enum.ControllerKeyCode` | `CraftspersonKey4` | 奇匠按键4 | `LB + Y` |
-| `Enum.ControllerKeyCode` | `CraftspersonKey5` | 奇匠按键5 | `LB + X` |
-| `Enum.ControllerKeyCode` | `CraftspersonKey6` | 奇匠按键6 | `LB + A` |
-| `Enum.ControllerKeyCode` | `CraftspersonKey7` | 奇匠按键7 | `LB + 十字键上` |
-| `Enum.ControllerKeyCode` | `CraftspersonKey8` | 奇匠按键8 | `LB + 十字键右` |
-| `Enum.ControllerKeyCode` | `CraftspersonKey9` | 奇匠按键9 | `LB + 十字键左` |
-| `Enum.ControllerKeyCode` | `CraftspersonKey10` | 奇匠按键10 | `LB + 十字键下` |
-| `Enum.ControllerKeyCode` | `CraftspersonKey11` | 奇匠按键11 | `LB + RB` |
-| `Enum.ControllerKeyCode` | `CraftspersonKey12` | 奇匠按键12 | `LB + LT` |
-| `Enum.ControllerKeyCode` | `CraftspersonKey13` | 奇匠按键13 | `LB + RT` |
-| `Enum.ControllerKeyCode` | `CraftspersonKey14` | 奇匠按键14 | `LB + LS(按下)` |
-| `Enum.ControllerKeyCode` | `SprintKey` | 冲刺 | `RB` |
-| `Enum.ControllerKeyCode` | `JumpKey` | 跳跃 | `A` |
-| `Enum.ControllerKeyCode` | `InteractKey` | 拾取/交互 | `X` |
-| `Enum.ControllerKeyCode` | `NormalAttackKey` | 普通攻击 | `B` |
-| `Enum.ControllerKeyCode` | `CharacterSkill1Key` | 角色技能1 | `RT` |
-| `Enum.ControllerKeyCode` | `CharacterSkill2Key` | 角色技能2 | `Y` |
-| `Enum.ControllerKeyCode` | `CharacterSkill3Key` | 角色技能3 | `十字键上` |
-| `Enum.ControllerKeyCode` | `CharacterSkill4Key` | 角色技能4 | `十字键右` |
-| `Enum.ControllerKeyCode` | `MenuConfirmKey` | 菜单确认 | `—（由手柄导航配置决定）` |
-| `Enum.ControllerKeyCode` | `MenuBackKey` | 菜单返回 | `—（由手柄导航配置决定）` |
-| `Enum.ControllerKeyCode` | `None` | 无 | `无` |
+| **枚举名** | **枚举值** | **说明** | **默认物理键** |
+| `Enum.ControllerKeyCode` | `CraftspersonKey1` | 奇匠按键1 | 十字键左 |
+| `Enum.ControllerKeyCode` | `CraftspersonKey2` | 奇匠按键2 | 十字键下 |
+| `Enum.ControllerKeyCode` | `CraftspersonKey3` | 奇匠按键3 | LT |
+| `Enum.ControllerKeyCode` | `CraftspersonKey4` | 奇匠按键4 | LB + Y |
+| `Enum.ControllerKeyCode` | `CraftspersonKey5` | 奇匠按键5 | LB + X |
+| `Enum.ControllerKeyCode` | `CraftspersonKey6` | 奇匠按键6 | LB + A |
+| `Enum.ControllerKeyCode` | `CraftspersonKey7` | 奇匠按键7 | LB + 十字键上 |
+| `Enum.ControllerKeyCode` | `CraftspersonKey8` | 奇匠按键8 | LB + 十字键右 |
+| `Enum.ControllerKeyCode` | `CraftspersonKey9` | 奇匠按键9 | LB + 十字键左 |
+| `Enum.ControllerKeyCode` | `CraftspersonKey10` | 奇匠按键10 | LB + 十字键下 |
+| `Enum.ControllerKeyCode` | `CraftspersonKey11` | 奇匠按键11 | LB + RB |
+| `Enum.ControllerKeyCode` | `CraftspersonKey12` | 奇匠按键12 | LB + LT |
+| `Enum.ControllerKeyCode` | `CraftspersonKey13` | 奇匠按键13 | LB + RT |
+| `Enum.ControllerKeyCode` | `CraftspersonKey14` | 奇匠按键14 | LB + LS(按下) |
+| `Enum.ControllerKeyCode` | `SprintKey` | 冲刺 | RB |
+| `Enum.ControllerKeyCode` | `JumpKey` | 跳跃 | A |
+| `Enum.ControllerKeyCode` | `InteractKey` | 拾取/交互 | X |
+| `Enum.ControllerKeyCode` | `NormalAttackKey` | 普通攻击 | B |
+| `Enum.ControllerKeyCode` | `CharacterSkill1Key` | 角色技能1 | RT |
+| `Enum.ControllerKeyCode` | `CharacterSkill2Key` | 角色技能2 | Y |
+| `Enum.ControllerKeyCode` | `CharacterSkill3Key` | 角色技能3 | 十字键上 |
+| `Enum.ControllerKeyCode` | `CharacterSkill4Key` | 角色技能4 | 十字键右 |
+| `Enum.ControllerKeyCode` | `MenuConfirmKey` | 菜单确认 | —（由手柄导航配置决定） |
+| `Enum.ControllerKeyCode` | `MenuBackKey` | 菜单返回 | —（由手柄导航配置决定） |
+| `Enum.ControllerKeyCode` | `None` | 无 | 无 |
 
 ### (3)Enum.KeyEventType
 
-| **枚举名** | **枚举值** | **说明** | **默认物理键** |
+|  |  |  |  |
 | --- | --- | --- | --- |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey1Down` | 键鼠：奇匠按键1（按下） | `1` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey2Down` | 键鼠：奇匠按键2（按下） | `2` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey3Down` | 键鼠：奇匠按键3（按下） | `3` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey4Down` | 键鼠：奇匠按键4（按下） | `4` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey5Down` | 键鼠：奇匠按键5（按下） | `5` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey6Down` | 键鼠：奇匠按键6（按下） | `6` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey7Down` | 键鼠：奇匠按键7（按下） | `7` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey8Down` | 键鼠：奇匠按键8（按下） | `8` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey9Down` | 键鼠：奇匠按键9（按下） | `9` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey10Down` | 键鼠：奇匠按键10（按下） | `0` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey11Down` | 键鼠：奇匠按键11（按下） | `U` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey12Down` | 键鼠：奇匠按键12（按下） | `Z` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey13Down` | 键鼠：奇匠按键13（按下） | `Y` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey14Down` | 键鼠：奇匠按键14（按下） | `G` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey15Down` | 键鼠：奇匠按键15（按下） | `H` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey16Down` | 键鼠：奇匠按键16（按下） | `I` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey17Down` | 键鼠：奇匠按键17（按下） | `O` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey18Down` | 键鼠：奇匠按键18（按下） | `P` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey19Down` | 键鼠：奇匠按键19（按下） | `J` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey20Down` | 键鼠：奇匠按键20（按下） | `K` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey21Down` | 键鼠：奇匠按键21（按下） | `L` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey22Down` | 键鼠：奇匠按键22（按下） | `V` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey23Down` | 键鼠：奇匠按键23（按下） | `F5` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey24Down` | 键鼠：奇匠按键24（按下） | `F6` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey25Down` | 键鼠：奇匠按键25（按下） | `F7` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey26Down` | 键鼠：奇匠按键26（按下） | `F8` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey27Down` | 键鼠：奇匠按键27（按下） | `F9` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey28Down` | 键鼠：奇匠按键28（按下） | `F10` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey29Down` | 键鼠：奇匠按键29（按下） | `\`` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey30Down` | 键鼠：奇匠按键30（按下） | `\-` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey31Down` | 键鼠：奇匠按键31（按下） | `\=` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey32Down` | 键鼠：奇匠按键32（按下） | `\[` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey33Down` | 键鼠：奇匠按键33（按下） | `,` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey34Down` | 键鼠：奇匠按键34（按下） | `.` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey35Down` | 键鼠：奇匠按键35（按下） | `/` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey36Down` | 键鼠：奇匠按键36（按下） | `↑` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey37Down` | 键鼠：奇匠按键37（按下） | `↓` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey38Down` | 键鼠：奇匠按键38（按下） | `←` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey39Down` | 键鼠：奇匠按键39（按下） | `→` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey40Down` | 键鼠：奇匠按键40（按下） | `右Ctrl` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey41Down` | 键鼠：奇匠按键41（按下） | `右Shift` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey42Down` | 键鼠：奇匠按键42（按下） | `Backspace` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey43Down` | 键鼠：奇匠按键43（按下） | `CapsLock` |
-| `Enum.KeyEventType` | `KeyboardMoveForwardKeyDown` | 键鼠：向前移动（按下） | `W` |
-| `Enum.KeyEventType` | `KeyboardMoveBackwardKeyDown` | 键鼠：向后移动（按下） | `S` |
-| `Enum.KeyEventType` | `KeyboardMoveLeftKeyDown` | 键鼠：向左移动（按下） | `A` |
-| `Enum.KeyEventType` | `KeyboardMoveRightKeyDown` | 键鼠：向右移动（按下） | `D` |
-| `Enum.KeyEventType` | `KeyboardSwitchToWalkOrRunKeyDown` | 键鼠：切换行走/奔跑状态（按下） | `左Ctrl` |
-| `Enum.KeyEventType` | `KeyboardSprintKeyDown` | 键鼠：冲刺（按下） | `鼠标右键` |
-| `Enum.KeyEventType` | `KeyboardJumpKeyDown` | 键鼠：跳跃（按下） | `Space` |
-| `Enum.KeyEventType` | `KeyboardDropKeyDown` | 键鼠：落下（按下） | `X` |
-| `Enum.KeyEventType` | `KeyboardOpenShortcutWheelKeyDown` | 键鼠：呼出快捷轮盘（按下） | `Tab` |
-| `Enum.KeyEventType` | `KeyboardInteractKeyDown` | 键鼠：拾取/交互（按下） | `F` |
-| `Enum.KeyEventType` | `KeyboardNormalAttackKeyDown` | 键鼠：普通攻击（按下） | `鼠标左键` |
-| `Enum.KeyEventType` | `KeyboardCharacterSkill1KeyDown` | 键鼠：角色技能1（按下） | `E` |
-| `Enum.KeyEventType` | `KeyboardCharacterSkill2KeyDown` | 键鼠：角色技能2（按下） | `Q` |
-| `Enum.KeyEventType` | `KeyboardCharacterSkill3KeyDown` | 键鼠：角色技能3（按下） | `R` |
-| `Enum.KeyEventType` | `KeyboardCharacterSkill4KeyDown` | 键鼠：角色技能4（按下） | `T` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey1Up` | 键鼠：奇匠按键1（抬起） | `1` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey2Up` | 键鼠：奇匠按键2（抬起） | `2` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey3Up` | 键鼠：奇匠按键3（抬起） | `3` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey4Up` | 键鼠：奇匠按键4（抬起） | `4` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey5Up` | 键鼠：奇匠按键5（抬起） | `5` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey6Up` | 键鼠：奇匠按键6（抬起） | `6` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey7Up` | 键鼠：奇匠按键7（抬起） | `7` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey8Up` | 键鼠：奇匠按键8（抬起） | `8` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey9Up` | 键鼠：奇匠按键9（抬起） | `9` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey10Up` | 键鼠：奇匠按键10（抬起） | `0` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey11Up` | 键鼠：奇匠按键11（抬起） | `U` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey12Up` | 键鼠：奇匠按键12（抬起） | `Z` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey13Up` | 键鼠：奇匠按键13（抬起） | `Y` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey14Up` | 键鼠：奇匠按键14（抬起） | `G` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey15Up` | 键鼠：奇匠按键15（抬起） | `H` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey16Up` | 键鼠：奇匠按键16（抬起） | `I` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey17Up` | 键鼠：奇匠按键17（抬起） | `O` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey18Up` | 键鼠：奇匠按键18（抬起） | `P` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey19Up` | 键鼠：奇匠按键19（抬起） | `J` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey20Up` | 键鼠：奇匠按键20（抬起） | `K` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey21Up` | 键鼠：奇匠按键21（抬起） | `L` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey22Up` | 键鼠：奇匠按键22（抬起） | `V` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey23Up` | 键鼠：奇匠按键23（抬起） | `F5` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey24Up` | 键鼠：奇匠按键24（抬起） | `F6` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey25Up` | 键鼠：奇匠按键25（抬起） | `F7` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey26Up` | 键鼠：奇匠按键26（抬起） | `F8` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey27Up` | 键鼠：奇匠按键27（抬起） | `F9` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey28Up` | 键鼠：奇匠按键28（抬起） | `F10` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey29Up` | 键鼠：奇匠按键29（抬起） | `\`` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey30Up` | 键鼠：奇匠按键30（抬起） | `\-` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey31Up` | 键鼠：奇匠按键31（抬起） | `\=` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey32Up` | 键鼠：奇匠按键32（抬起） | `\[` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey33Up` | 键鼠：奇匠按键33（抬起） | `,` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey34Up` | 键鼠：奇匠按键34（抬起） | `.` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey35Up` | 键鼠：奇匠按键35（抬起） | `/` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey36Up` | 键鼠：奇匠按键36（抬起） | `↑` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey37Up` | 键鼠：奇匠按键37（抬起） | `↓` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey38Up` | 键鼠：奇匠按键38（抬起） | `←` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey39Up` | 键鼠：奇匠按键39（抬起） | `→` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey40Up` | 键鼠：奇匠按键40（抬起） | `右Ctrl` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey41Up` | 键鼠：奇匠按键41（抬起） | `右Shift` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey42Up` | 键鼠：奇匠按键42（抬起） | `Backspace` |
-| `Enum.KeyEventType` | `KeyboardCraftspersonKey43Up` | 键鼠：奇匠按键43（抬起） | `CapsLock` |
-| `Enum.KeyEventType` | `KeyboardMoveForwardKeyUp` | 键鼠：向前移动（抬起） | `W` |
-| `Enum.KeyEventType` | `KeyboardMoveBackwardKeyUp` | 键鼠：向后移动（抬起） | `S` |
-| `Enum.KeyEventType` | `KeyboardMoveLeftKeyUp` | 键鼠：向左移动（抬起） | `A` |
-| `Enum.KeyEventType` | `KeyboardMoveRightKeyUp` | 键鼠：向右移动（抬起） | `D` |
-| `Enum.KeyEventType` | `KeyboardSwitchToWalkOrRunKeyUp` | 键鼠：切换行走/奔跑状态（抬起） | `左Ctrl` |
-| `Enum.KeyEventType` | `KeyboardSprintKeyUp` | 键鼠：冲刺（抬起） | `鼠标右键` |
-| `Enum.KeyEventType` | `KeyboardJumpKeyUp` | 键鼠：跳跃（抬起） | `Space` |
-| `Enum.KeyEventType` | `KeyboardDropKeyUp` | 键鼠：落下（抬起） | `X` |
-| `Enum.KeyEventType` | `KeyboardOpenShortcutWheelKeyUp` | 键鼠：呼出快捷轮盘（抬起） | `Tab` |
-| `Enum.KeyEventType` | `KeyboardInteractKeyUp` | 键鼠：拾取/交互（抬起） | `F` |
-| `Enum.KeyEventType` | `KeyboardNormalAttackKeyUp` | 键鼠：普通攻击（抬起） | `鼠标左键` |
-| `Enum.KeyEventType` | `KeyboardCharacterSkill1KeyUp` | 键鼠：角色技能1（抬起） | `E` |
-| `Enum.KeyEventType` | `KeyboardCharacterSkill2KeyUp` | 键鼠：角色技能2（抬起） | `Q` |
-| `Enum.KeyEventType` | `KeyboardCharacterSkill3KeyUp` | 键鼠：角色技能3（抬起） | `R` |
-| `Enum.KeyEventType` | `KeyboardCharacterSkill4KeyUp` | 键鼠：角色技能4（抬起） | `T` |
-| `Enum.KeyEventType` | `ControllerCraftspersonKey1Down` | 手柄：奇匠按键1（按下） | `十字键左` |
-| `Enum.KeyEventType` | `ControllerCraftspersonKey2Down` | 手柄：奇匠按键2（按下） | `十字键下` |
-| `Enum.KeyEventType` | `ControllerCraftspersonKey3Down` | 手柄：奇匠按键3（按下） | `LT` |
-| `Enum.KeyEventType` | `ControllerCraftspersonKey4Down` | 手柄：奇匠按键4（按下） | `LB + Y` |
-| `Enum.KeyEventType` | `ControllerCraftspersonKey5Down` | 手柄：奇匠按键5（按下） | `LB + X` |
-| `Enum.KeyEventType` | `ControllerCraftspersonKey6Down` | 手柄：奇匠按键6（按下） | `LB + A` |
-| `Enum.KeyEventType` | `ControllerCraftspersonKey7Down` | 手柄：奇匠按键7（按下） | `LB + 十字键上` |
-| `Enum.KeyEventType` | `ControllerCraftspersonKey8Down` | 手柄：奇匠按键8（按下） | `LB + 十字键右` |
-| `Enum.KeyEventType` | `ControllerCraftspersonKey9Down` | 手柄：奇匠按键9（按下） | `LB + 十字键左` |
-| `Enum.KeyEventType` | `ControllerCraftspersonKey10Down` | 手柄：奇匠按键10（按下） | `LB + 十字键下` |
-| `Enum.KeyEventType` | `ControllerCraftspersonKey11Down` | 手柄：奇匠按键11（按下） | `LB + RB` |
-| `Enum.KeyEventType` | `ControllerCraftspersonKey12Down` | 手柄：奇匠按键12（按下） | `LB + LT` |
-| `Enum.KeyEventType` | `ControllerCraftspersonKey13Down` | 手柄：奇匠按键13（按下） | `LB + RT` |
-| `Enum.KeyEventType` | `ControllerCraftspersonKey14Down` | 手柄：奇匠按键14（按下） | `LB + LS(按下)` |
-| `Enum.KeyEventType` | `ControllerSprintKeyDown` | 手柄：冲刺（按下） | `RB` |
-| `Enum.KeyEventType` | `ControllerJumpKeyDown` | 手柄：跳跃（按下） | `A` |
-| `Enum.KeyEventType` | `ControllerInteractKeyDown` | 手柄：拾取/交互（按下） | `X` |
-| `Enum.KeyEventType` | `ControllerNormalAttackKeyDown` | 手柄：普通攻击（按下） | `B` |
-| `Enum.KeyEventType` | `ControllerCharacterSkill1KeyDown` | 手柄：角色技能1（按下） | `RT` |
-| `Enum.KeyEventType` | `ControllerCharacterSkill2KeyDown` | 手柄：角色技能2（按下） | `Y` |
-| `Enum.KeyEventType` | `ControllerCharacterSkill3KeyDown` | 手柄：角色技能3（按下） | `十字键上` |
-| `Enum.KeyEventType` | `ControllerCharacterSkill4KeyDown` | 手柄：角色技能4（按下） | `十字键右` |
-| `Enum.KeyEventType` | `ControllerMenuConfirmKeyDown` | 手柄：菜单确认（按下） | `—（由手柄导航配置决定）` |
-| `Enum.KeyEventType` | `ControllerMenuBackKeyDown` | 手柄：菜单返回（按下） | `—（由手柄导航配置决定）` |
-| `Enum.KeyEventType` | `ControllerCraftspersonKey1Up` | 手柄：奇匠按键1（抬起） | `十字键左` |
-| `Enum.KeyEventType` | `ControllerCraftspersonKey2Up` | 手柄：奇匠按键2（抬起） | `十字键下` |
-| `Enum.KeyEventType` | `ControllerCraftspersonKey3Up` | 手柄：奇匠按键3（抬起） | `LT` |
-| `Enum.KeyEventType` | `ControllerCraftspersonKey4Up` | 手柄：奇匠按键4（抬起） | `LB + Y` |
-| `Enum.KeyEventType` | `ControllerCraftspersonKey5Up` | 手柄：奇匠按键5（抬起） | `LB + X` |
-| `Enum.KeyEventType` | `ControllerCraftspersonKey6Up` | 手柄：奇匠按键6（抬起） | `LB + A` |
-| `Enum.KeyEventType` | `ControllerCraftspersonKey7Up` | 手柄：奇匠按键7（抬起） | `LB + 十字键上` |
-| `Enum.KeyEventType` | `ControllerCraftspersonKey8Up` | 手柄：奇匠按键8（抬起） | `LB + 十字键右` |
-| `Enum.KeyEventType` | `ControllerCraftspersonKey9Up` | 手柄：奇匠按键9（抬起） | `LB + 十字键左` |
-| `Enum.KeyEventType` | `ControllerCraftspersonKey10Up` | 手柄：奇匠按键10（抬起） | `LB + 十字键下` |
-| `Enum.KeyEventType` | `ControllerCraftspersonKey11Up` | 手柄：奇匠按键11（抬起） | `LB + RB` |
-| `Enum.KeyEventType` | `ControllerCraftspersonKey12Up` | 手柄：奇匠按键12（抬起） | `LB + LT` |
-| `Enum.KeyEventType` | `ControllerCraftspersonKey13Up` | 手柄：奇匠按键13（抬起） | `LB + RT` |
-| `Enum.KeyEventType` | `ControllerCraftspersonKey14Up` | 手柄：奇匠按键14（抬起） | `LB + LS(按下)` |
-| `Enum.KeyEventType` | `ControllerSprintKeyUp` | 手柄：冲刺（抬起） | `RB` |
-| `Enum.KeyEventType` | `ControllerJumpKeyUp` | 手柄：跳跃（抬起） | `A` |
-| `Enum.KeyEventType` | `ControllerInteractKeyUp` | 手柄：拾取/交互（抬起） | `X` |
-| `Enum.KeyEventType` | `ControllerNormalAttackKeyUp` | 手柄：普通攻击（抬起） | `B` |
-| `Enum.KeyEventType` | `ControllerCharacterSkill1KeyUp` | 手柄：角色技能1（抬起） | `RT` |
-| `Enum.KeyEventType` | `ControllerCharacterSkill2KeyUp` | 手柄：角色技能2（抬起） | `Y` |
-| `Enum.KeyEventType` | `ControllerCharacterSkill3KeyUp` | 手柄：角色技能3（抬起） | `十字键上` |
-| `Enum.KeyEventType` | `ControllerCharacterSkill4KeyUp` | 手柄：角色技能4（抬起） | `十字键右` |
-| `Enum.KeyEventType` | `ControllerMenuConfirmKeyUp` | 手柄：菜单确认（抬起） | `—（由手柄导航配置决定）` |
-| `Enum.KeyEventType` | `ControllerMenuBackKeyUp` | 手柄：菜单返回（抬起） | `—（由手柄导航配置决定）` |
+| **枚举名** | **枚举值** | **说明** | **默认物理键** |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey1Down` | 键鼠：奇匠按键1（按下） | 1 |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey2Down` | 键鼠：奇匠按键2（按下） | 2 |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey3Down` | 键鼠：奇匠按键3（按下） | 3 |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey4Down` | 键鼠：奇匠按键4（按下） | 4 |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey5Down` | 键鼠：奇匠按键5（按下） | 5 |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey6Down` | 键鼠：奇匠按键6（按下） | 6 |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey7Down` | 键鼠：奇匠按键7（按下） | 7 |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey8Down` | 键鼠：奇匠按键8（按下） | 8 |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey9Down` | 键鼠：奇匠按键9（按下） | 9 |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey10Down` | 键鼠：奇匠按键10（按下） | 0 |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey11Down` | 键鼠：奇匠按键11（按下） | U |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey12Down` | 键鼠：奇匠按键12（按下） | Z |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey13Down` | 键鼠：奇匠按键13（按下） | Y |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey14Down` | 键鼠：奇匠按键14（按下） | G |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey15Down` | 键鼠：奇匠按键15（按下） | H |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey16Down` | 键鼠：奇匠按键16（按下） | I |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey17Down` | 键鼠：奇匠按键17（按下） | O |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey18Down` | 键鼠：奇匠按键18（按下） | P |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey19Down` | 键鼠：奇匠按键19（按下） | J |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey20Down` | 键鼠：奇匠按键20（按下） | K |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey21Down` | 键鼠：奇匠按键21（按下） | L |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey22Down` | 键鼠：奇匠按键22（按下） | V |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey23Down` | 键鼠：奇匠按键23（按下） | F5 |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey24Down` | 键鼠：奇匠按键24（按下） | F6 |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey25Down` | 键鼠：奇匠按键25（按下） | F7 |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey26Down` | 键鼠：奇匠按键26（按下） | F8 |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey27Down` | 键鼠：奇匠按键27（按下） | F9 |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey28Down` | 键鼠：奇匠按键28（按下） | F10 |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey29Down` | 键鼠：奇匠按键29（按下） | \` |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey30Down` | 键鼠：奇匠按键30（按下） | \- |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey31Down` | 键鼠：奇匠按键31（按下） | \= |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey32Down` | 键鼠：奇匠按键32（按下） | \[ |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey33Down` | 键鼠：奇匠按键33（按下） | , |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey34Down` | 键鼠：奇匠按键34（按下） | . |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey35Down` | 键鼠：奇匠按键35（按下） | / |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey36Down` | 键鼠：奇匠按键36（按下） | ↑ |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey37Down` | 键鼠：奇匠按键37（按下） | ↓ |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey38Down` | 键鼠：奇匠按键38（按下） | ← |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey39Down` | 键鼠：奇匠按键39（按下） | → |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey40Down` | 键鼠：奇匠按键40（按下） | 右Ctrl |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey41Down` | 键鼠：奇匠按键41（按下） | 右Shift |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey42Down` | 键鼠：奇匠按键42（按下） | Backspace |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey43Down` | 键鼠：奇匠按键43（按下） | CapsLock |
+| `Enum.KeyEventType` | `KeyboardMoveForwardKeyDown` | 键鼠：向前移动（按下） | W |
+| `Enum.KeyEventType` | `KeyboardMoveBackwardKeyDown` | 键鼠：向后移动（按下） | S |
+| `Enum.KeyEventType` | `KeyboardMoveLeftKeyDown` | 键鼠：向左移动（按下） | A |
+| `Enum.KeyEventType` | `KeyboardMoveRightKeyDown` | 键鼠：向右移动（按下） | D |
+| `Enum.KeyEventType` | `KeyboardSwitchToWalkOrRunKeyDown` | 键鼠：切换行走/奔跑状态（按下） | 左Ctrl |
+| `Enum.KeyEventType` | `KeyboardSprintKeyDown` | 键鼠：冲刺（按下） | 鼠标右键 |
+| `Enum.KeyEventType` | `KeyboardJumpKeyDown` | 键鼠：跳跃（按下） | Space |
+| `Enum.KeyEventType` | `KeyboardDropKeyDown` | 键鼠：落下（按下） | X |
+| `Enum.KeyEventType` | `KeyboardOpenShortcutWheelKeyDown` | 键鼠：呼出快捷轮盘（按下） | Tab |
+| `Enum.KeyEventType` | `KeyboardInteractKeyDown` | 键鼠：拾取/交互（按下） | F |
+| `Enum.KeyEventType` | `KeyboardNormalAttackKeyDown` | 键鼠：普通攻击（按下） | 鼠标左键 |
+| `Enum.KeyEventType` | `KeyboardCharacterSkill1KeyDown` | 键鼠：角色技能1（按下） | E |
+| `Enum.KeyEventType` | `KeyboardCharacterSkill2KeyDown` | 键鼠：角色技能2（按下） | Q |
+| `Enum.KeyEventType` | `KeyboardCharacterSkill3KeyDown` | 键鼠：角色技能3（按下） | R |
+| `Enum.KeyEventType` | `KeyboardCharacterSkill4KeyDown` | 键鼠：角色技能4（按下） | T |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey1Up` | 键鼠：奇匠按键1（抬起） | 1 |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey2Up` | 键鼠：奇匠按键2（抬起） | 2 |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey3Up` | 键鼠：奇匠按键3（抬起） | 3 |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey4Up` | 键鼠：奇匠按键4（抬起） | 4 |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey5Up` | 键鼠：奇匠按键5（抬起） | 5 |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey6Up` | 键鼠：奇匠按键6（抬起） | 6 |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey7Up` | 键鼠：奇匠按键7（抬起） | 7 |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey8Up` | 键鼠：奇匠按键8（抬起） | 8 |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey9Up` | 键鼠：奇匠按键9（抬起） | 9 |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey10Up` | 键鼠：奇匠按键10（抬起） | 0 |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey11Up` | 键鼠：奇匠按键11（抬起） | U |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey12Up` | 键鼠：奇匠按键12（抬起） | Z |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey13Up` | 键鼠：奇匠按键13（抬起） | Y |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey14Up` | 键鼠：奇匠按键14（抬起） | G |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey15Up` | 键鼠：奇匠按键15（抬起） | H |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey16Up` | 键鼠：奇匠按键16（抬起） | I |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey17Up` | 键鼠：奇匠按键17（抬起） | O |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey18Up` | 键鼠：奇匠按键18（抬起） | P |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey19Up` | 键鼠：奇匠按键19（抬起） | J |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey20Up` | 键鼠：奇匠按键20（抬起） | K |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey21Up` | 键鼠：奇匠按键21（抬起） | L |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey22Up` | 键鼠：奇匠按键22（抬起） | V |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey23Up` | 键鼠：奇匠按键23（抬起） | F5 |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey24Up` | 键鼠：奇匠按键24（抬起） | F6 |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey25Up` | 键鼠：奇匠按键25（抬起） | F7 |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey26Up` | 键鼠：奇匠按键26（抬起） | F8 |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey27Up` | 键鼠：奇匠按键27（抬起） | F9 |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey28Up` | 键鼠：奇匠按键28（抬起） | F10 |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey29Up` | 键鼠：奇匠按键29（抬起） | \` |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey30Up` | 键鼠：奇匠按键30（抬起） | \- |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey31Up` | 键鼠：奇匠按键31（抬起） | \= |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey32Up` | 键鼠：奇匠按键32（抬起） | \[ |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey33Up` | 键鼠：奇匠按键33（抬起） | , |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey34Up` | 键鼠：奇匠按键34（抬起） | . |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey35Up` | 键鼠：奇匠按键35（抬起） | / |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey36Up` | 键鼠：奇匠按键36（抬起） | ↑ |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey37Up` | 键鼠：奇匠按键37（抬起） | ↓ |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey38Up` | 键鼠：奇匠按键38（抬起） | ← |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey39Up` | 键鼠：奇匠按键39（抬起） | → |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey40Up` | 键鼠：奇匠按键40（抬起） | 右Ctrl |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey41Up` | 键鼠：奇匠按键41（抬起） | 右Shift |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey42Up` | 键鼠：奇匠按键42（抬起） | Backspace |
+| `Enum.KeyEventType` | `KeyboardCraftspersonKey43Up` | 键鼠：奇匠按键43（抬起） | CapsLock |
+| `Enum.KeyEventType` | `KeyboardMoveForwardKeyUp` | 键鼠：向前移动（抬起） | W |
+| `Enum.KeyEventType` | `KeyboardMoveBackwardKeyUp` | 键鼠：向后移动（抬起） | S |
+| `Enum.KeyEventType` | `KeyboardMoveLeftKeyUp` | 键鼠：向左移动（抬起） | A |
+| `Enum.KeyEventType` | `KeyboardMoveRightKeyUp` | 键鼠：向右移动（抬起） | D |
+| `Enum.KeyEventType` | `KeyboardSwitchToWalkOrRunKeyUp` | 键鼠：切换行走/奔跑状态（抬起） | 左Ctrl |
+| `Enum.KeyEventType` | `KeyboardSprintKeyUp` | 键鼠：冲刺（抬起） | 鼠标右键 |
+| `Enum.KeyEventType` | `KeyboardJumpKeyUp` | 键鼠：跳跃（抬起） | Space |
+| `Enum.KeyEventType` | `KeyboardDropKeyUp` | 键鼠：落下（抬起） | X |
+| `Enum.KeyEventType` | `KeyboardOpenShortcutWheelKeyUp` | 键鼠：呼出快捷轮盘（抬起） | Tab |
+| `Enum.KeyEventType` | `KeyboardInteractKeyUp` | 键鼠：拾取/交互（抬起） | F |
+| `Enum.KeyEventType` | `KeyboardNormalAttackKeyUp` | 键鼠：普通攻击（抬起） | 鼠标左键 |
+| `Enum.KeyEventType` | `KeyboardCharacterSkill1KeyUp` | 键鼠：角色技能1（抬起） | E |
+| `Enum.KeyEventType` | `KeyboardCharacterSkill2KeyUp` | 键鼠：角色技能2（抬起） | Q |
+| `Enum.KeyEventType` | `KeyboardCharacterSkill3KeyUp` | 键鼠：角色技能3（抬起） | R |
+| `Enum.KeyEventType` | `KeyboardCharacterSkill4KeyUp` | 键鼠：角色技能4（抬起） | T |
+| `Enum.KeyEventType` | `ControllerCraftspersonKey1Down` | 手柄：奇匠按键1（按下） | 十字键左 |
+| `Enum.KeyEventType` | `ControllerCraftspersonKey2Down` | 手柄：奇匠按键2（按下） | 十字键下 |
+| `Enum.KeyEventType` | `ControllerCraftspersonKey3Down` | 手柄：奇匠按键3（按下） | LT |
+| `Enum.KeyEventType` | `ControllerCraftspersonKey4Down` | 手柄：奇匠按键4（按下） | LB + Y |
+| `Enum.KeyEventType` | `ControllerCraftspersonKey5Down` | 手柄：奇匠按键5（按下） | LB + X |
+| `Enum.KeyEventType` | `ControllerCraftspersonKey6Down` | 手柄：奇匠按键6（按下） | LB + A |
+| `Enum.KeyEventType` | `ControllerCraftspersonKey7Down` | 手柄：奇匠按键7（按下） | LB + 十字键上 |
+| `Enum.KeyEventType` | `ControllerCraftspersonKey8Down` | 手柄：奇匠按键8（按下） | LB + 十字键右 |
+| `Enum.KeyEventType` | `ControllerCraftspersonKey9Down` | 手柄：奇匠按键9（按下） | LB + 十字键左 |
+| `Enum.KeyEventType` | `ControllerCraftspersonKey10Down` | 手柄：奇匠按键10（按下） | LB + 十字键下 |
+| `Enum.KeyEventType` | `ControllerCraftspersonKey11Down` | 手柄：奇匠按键11（按下） | LB + RB |
+| `Enum.KeyEventType` | `ControllerCraftspersonKey12Down` | 手柄：奇匠按键12（按下） | LB + LT |
+| `Enum.KeyEventType` | `ControllerCraftspersonKey13Down` | 手柄：奇匠按键13（按下） | LB + RT |
+| `Enum.KeyEventType` | `ControllerCraftspersonKey14Down` | 手柄：奇匠按键14（按下） | LB + LS(按下) |
+| `Enum.KeyEventType` | `ControllerSprintKeyDown` | 手柄：冲刺（按下） | RB |
+| `Enum.KeyEventType` | `ControllerJumpKeyDown` | 手柄：跳跃（按下） | A |
+| `Enum.KeyEventType` | `ControllerInteractKeyDown` | 手柄：拾取/交互（按下） | X |
+| `Enum.KeyEventType` | `ControllerNormalAttackKeyDown` | 手柄：普通攻击（按下） | B |
+| `Enum.KeyEventType` | `ControllerCharacterSkill1KeyDown` | 手柄：角色技能1（按下） | RT |
+| `Enum.KeyEventType` | `ControllerCharacterSkill2KeyDown` | 手柄：角色技能2（按下） | Y |
+| `Enum.KeyEventType` | `ControllerCharacterSkill3KeyDown` | 手柄：角色技能3（按下） | 十字键上 |
+| `Enum.KeyEventType` | `ControllerCharacterSkill4KeyDown` | 手柄：角色技能4（按下） | 十字键右 |
+| `Enum.KeyEventType` | `ControllerMenuConfirmKeyDown` | 手柄：菜单确认（按下） | —（由手柄导航配置决定） |
+| `Enum.KeyEventType` | `ControllerMenuBackKeyDown` | 手柄：菜单返回（按下） | —（由手柄导航配置决定） |
+| `Enum.KeyEventType` | `ControllerCraftspersonKey1Up` | 手柄：奇匠按键1（抬起） | 十字键左 |
+| `Enum.KeyEventType` | `ControllerCraftspersonKey2Up` | 手柄：奇匠按键2（抬起） | 十字键下 |
+| `Enum.KeyEventType` | `ControllerCraftspersonKey3Up` | 手柄：奇匠按键3（抬起） | LT |
+| `Enum.KeyEventType` | `ControllerCraftspersonKey4Up` | 手柄：奇匠按键4（抬起） | LB + Y |
+| `Enum.KeyEventType` | `ControllerCraftspersonKey5Up` | 手柄：奇匠按键5（抬起） | LB + X |
+| `Enum.KeyEventType` | `ControllerCraftspersonKey6Up` | 手柄：奇匠按键6（抬起） | LB + A |
+| `Enum.KeyEventType` | `ControllerCraftspersonKey7Up` | 手柄：奇匠按键7（抬起） | LB + 十字键上 |
+| `Enum.KeyEventType` | `ControllerCraftspersonKey8Up` | 手柄：奇匠按键8（抬起） | LB + 十字键右 |
+| `Enum.KeyEventType` | `ControllerCraftspersonKey9Up` | 手柄：奇匠按键9（抬起） | LB + 十字键左 |
+| `Enum.KeyEventType` | `ControllerCraftspersonKey10Up` | 手柄：奇匠按键10（抬起） | LB + 十字键下 |
+| `Enum.KeyEventType` | `ControllerCraftspersonKey11Up` | 手柄：奇匠按键11（抬起） | LB + RB |
+| `Enum.KeyEventType` | `ControllerCraftspersonKey12Up` | 手柄：奇匠按键12（抬起） | LB + LT |
+| `Enum.KeyEventType` | `ControllerCraftspersonKey13Up` | 手柄：奇匠按键13（抬起） | LB + RT |
+| `Enum.KeyEventType` | `ControllerCraftspersonKey14Up` | 手柄：奇匠按键14（抬起） | LB + LS(按下) |
+| `Enum.KeyEventType` | `ControllerSprintKeyUp` | 手柄：冲刺（抬起） | RB |
+| `Enum.KeyEventType` | `ControllerJumpKeyUp` | 手柄：跳跃（抬起） | A |
+| `Enum.KeyEventType` | `ControllerInteractKeyUp` | 手柄：拾取/交互（抬起） | X |
+| `Enum.KeyEventType` | `ControllerNormalAttackKeyUp` | 手柄：普通攻击（抬起） | B |
+| `Enum.KeyEventType` | `ControllerCharacterSkill1KeyUp` | 手柄：角色技能1（抬起） | RT |
+| `Enum.KeyEventType` | `ControllerCharacterSkill2KeyUp` | 手柄：角色技能2（抬起） | Y |
+| `Enum.KeyEventType` | `ControllerCharacterSkill3KeyUp` | 手柄：角色技能3（抬起） | 十字键上 |
+| `Enum.KeyEventType` | `ControllerCharacterSkill4KeyUp` | 手柄：角色技能4（抬起） | 十字键右 |
+| `Enum.KeyEventType` | `ControllerMenuConfirmKeyUp` | 手柄：菜单确认（抬起） | —（由手柄导航配置决定） |
+| `Enum.KeyEventType` | `ControllerMenuBackKeyUp` | 手柄：菜单返回（抬起） | —（由手柄导航配置决定） |

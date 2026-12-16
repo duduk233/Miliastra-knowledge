@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 926">
+<defs><linearGradient id="topGrad"><stop offset="0%" stop-color="#2D6BE4"/><stop offset="100%" stop-color="#4A3F6B"/></linearGradient><filter id="card"><feDropShadow dx="0" dy="1" stdDeviation="4" flood-color="#2D6BE4" flood-opacity="0.06"/></filter></defs>
+<style>text {font-family:'Noto Sans CJK SC','HYWenHei 85W','Noto Sans SC','PingFang SC','Roboto',sans-serif}</style>
+<rect width="1200" height="926" fill="#F9F7F2"/><rect width="1200" height="6" fill="url(#topGrad)"/>
+<rect x="48" y="32" width="1104" height="90" rx="14" fill="#fff" filter="url(#card)"/><rect x="48" y="32" width="4" height="90" rx="2" fill="#2D6BE4"/>
+<text x="78" y="90" font-size="32" fill="#1B4FC0">人物模型 · 7.3</text>
+<rect x="48" y="158" width="1104" height="172" rx="14" fill="white" filter="url(#card)"/>
+<text x="82" y="205" font-size="22" fill="#1B4FC0">1　选择体型</text>
+<text x="82" y="247" font-size="18" fill="#4A4B65">元件库 → 物件元件 → 基础模块 → 动态单位 → 人物模型。可选 9 种体型。</text>
+<text x="82" y="289" font-size="18" fill="#4A4B65">人物模型使用物件逻辑，能挂载物件组件，可用于搭建顾客、店员等 NPC。</text>
+<rect x="48" y="356" width="1104" height="172" rx="14" fill="white" filter="url(#card)"/>
+<text x="82" y="403" font-size="22" fill="#1B4FC0">2　调整外观</text>
+<text x="82" y="445" font-size="18" fill="#4A4B65">在元件库中切换同体型外观，修改发色和肤色。</text>
+<text x="82" y="487" font-size="18" fill="#4A4B65">实体摆放层仅支持染色。需要切换外观时返回元件库。</text>
+<rect x="48" y="554" width="1104" height="172" rx="14" fill="white" filter="url(#card)"/>
+<text x="82" y="601" font-size="22" fill="#1B4FC0">3　播放动作</text>
+<text x="82" y="643" font-size="18" fill="#4A4B65">通过节点图设置预设状态值，按体型和动作编号查询单次循环时长。</text>
+<text x="82" y="685" font-size="18" fill="#4A4B65">例如成年男子、富态男子行走的状态值为 1，单次循环为 1.17 秒。</text>
+<a xlink:href="https://act.mihoyo.com/ys/ugc/tutorial/detail/mhbfkcr7jrp2"><text x="80" y="802" font-size="17" fill="#1B4FC0">奇匠学院 · 人物模型 ↗</text></a>
+<a xlink:href="https://act.mihoyo.com/ys/ugc/tutorial/detail/mhtz0294z98y"><text x="80" y="837" font-size="17" fill="#1B4FC0">奇匠学院 · 人物模型动作单次循环时长表 ↗</text></a>
+</svg>

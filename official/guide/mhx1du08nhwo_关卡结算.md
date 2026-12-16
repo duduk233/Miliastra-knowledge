@@ -6,12 +6,14 @@ sourceURL: https://act.mihoyo.com/ys/ugc/tutorial/detail/mhx1du08nhwo
 description: undefined
 language: zh
 scope: guide
-crawledAt: 2026-11-15T15:15:12.741Z
+crawledAt: 2026-12-16T07:11:19.589Z
 ---
 
 # 一、关卡结算的定义
 
 _关卡结算_是由节点图触发的行为，触发结算后整个关卡将会结束，关卡结算结果将会被传递到_外围系统_来更新_排行榜_、_竞技段位_相关的数据
+
+若奇匠未主动通过节点图触发关卡结算行为（未使用该节点或使用该节点的节点图图未运行），则关卡会在最后一名玩家离开奇域时**自动结算**，此时若已设置排行榜、竞技段位等相关数据，同样会更新至外围系统
 
 # 二、关卡结算状态
 
@@ -67,31 +69,31 @@ _由大到小_：排名数值大的显示在上方
 
 # 四、以节点图管理关卡结算
 
-
+-
 
 结算关卡
 
 ![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhx1du08nhwo/c301a82f-7da4-445e-8ae6-3637a1329ef3.png)
 
-
+-
 
 设置玩家结算排名数值
 
 ![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhx1du08nhwo/be0f5696-60b3-44c4-a638-eb5a686bdf52.png)
 
-
+-
 
 设置阵营结算排名数值
 
 ![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhx1du08nhwo/25e143fb-abd6-43c0-9e53-63f83331f203.png)
 
-
+-
 
 设置玩家结算成功状态
 
 ![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhx1du08nhwo/868638cd-c02d-42fe-8ed1-aa58b4864eb8.png)
 
-
+-
 
 设置阵营结算成功状态
 

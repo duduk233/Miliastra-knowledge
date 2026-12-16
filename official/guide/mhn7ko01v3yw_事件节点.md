@@ -6,14 +6,14 @@ sourceURL: https://act.mihoyo.com/ys/ugc/tutorial/detail/mhn7ko01v3yw
 description: undefined
 language: zh
 scope: guide
-crawledAt: 2026-11-04T15:41:20.353Z
+crawledAt: 2026-12-16T07:11:19.452Z
 ---
 
 # **一、自定义变量**
 
 ## **1\. 自定义变量变化时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/5517d7bb-de4a-4238-87b7-ee541978e553.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/0534c303-4d8a-4755-b279-bf7ea5633152.undefined)
 
 **节点功能**
 
@@ -25,7 +25,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 事件源实体 | 实体 | 与节点图关联的实体 |
@@ -36,7 +36,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **2\. 节点图变量变化时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/e058ca7d-5969-4c5f-ab30-ebefc41b5e54.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/04f301d0-69cf-43e3-b38e-08576ee29c3a.undefined)
 
 **节点功能**
 
@@ -48,7 +48,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 事件源实体 | 实体 | 与节点图关联的实体 |
@@ -61,7 +61,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **1\. 预设状态变化时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/34922be2-c318-44aa-8b60-ceba098aac33.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/490789a0-9939-4019-82fc-df04bd53e88a.undefined)
 
 **节点功能**
 
@@ -69,7 +69,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 事件源实体 | 实体 |  |
@@ -82,7 +82,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **1\. 实体创建时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/72939b67-1756-448e-8e8d-1294f43facd6.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/af9cb47c-c680-45c2-809f-d1616df58f5e.undefined)
 
 **节点功能**
 
@@ -92,7 +92,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 事件源实体 | 实体 |  |
@@ -100,7 +100,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **2\. 实体移除/销毁时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/496f8076-4fd6-4c57-ac15-ce4e25458fd6.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/b81734a4-9990-4c0e-8625-5edc776235d1.undefined)
 
 **节点功能**
 
@@ -110,14 +110,14 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 事件源GUID | GUID |  |
 
 ## **3\. 实体销毁时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/f0b4f7c4-8b4d-4f40-9789-5041ab165ab8.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/39c1910d-832a-49a7-a0aa-36362d382c07.undefined)
 
 **节点功能**
 
@@ -125,7 +125,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 事件源实体 | 实体 | 被销毁的实体 |
@@ -140,7 +140,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **4\. 角色移动速度达到条件时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/57eb00ad-8f99-4949-9e7d-b61e4b84c0dd.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/4f55aa49-c2cc-495c-9509-c790031357c1.undefined)
 
 **节点功能**
 
@@ -148,7 +148,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 事件源实体 | 实体 |  |
@@ -162,7 +162,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **1\. 实体阵营变化时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/a544aee1-b248-4a30-89b9-2a389fc70759.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/37fb71e8-3649-4d16-a982-4ddf344988d2.undefined)
 
 **节点功能**
 
@@ -170,7 +170,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 事件源实体 | 实体 |  |
@@ -182,7 +182,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **1\. 角色倒下时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/2059b0cd-af7d-44e8-9c34-b859c27dd0ba.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/7eaf6fc0-1512-4ac7-aa3b-6c0ab76e1d3a.undefined)
 
 **节点功能**
 
@@ -190,16 +190,16 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 角色实体 | 实体 |  |
-| 出参 | 原因 | 枚举 | 节点图导致：因节点图的【销毁实体】节点导致的角色倒下<br>正常倒下：因生命值变为0导致的角色倒下<br>非正常倒下：因溺水、坠入深渊等导致的角色倒下 |
+| 出参 | 原因 | 枚举 | 节点图导致：因节点图的【销毁实体】节点导致的角色倒下正常倒下：因生命值变为0导致的角色倒下非正常倒下：因溺水、坠入深渊等导致的角色倒下 |
 | 出参 | 击倒者实体 | 实体 |  |
 
 ## **2\. 角色复苏时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/fb5e9285-d74b-4bfb-a23a-69fa03443551.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/a4b61672-2a58-41b3-96cd-bf33db6f6d32.undefined)
 
 **节点功能**
 
@@ -207,14 +207,14 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 角色实体 | 实体 |  |
 
 ## **3\. 玩家所有角色倒下时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/2e42b17a-5f3f-4fd7-b35b-62eaedc7c3cb.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/8108047d-5f23-4d0b-b04a-7f352f347c6e.undefined)
 
 **节点功能**
 
@@ -222,15 +222,15 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 玩家实体 | 实体 |  |
-| 出参 | 原因 | 枚举 | 节点图导致：因节点图的【销毁实体】节点导致的角色倒下<br>正常倒下：因生命值变为0导致的角色倒下<br>非正常倒下：因溺水、坠入深渊等导致的角色倒下 |
+| 出参 | 原因 | 枚举 | 节点图导致：因节点图的【销毁实体】节点导致的角色倒下正常倒下：因生命值变为0导致的角色倒下非正常倒下：因溺水、坠入深渊等导致的角色倒下 |
 
 ## **4\. 玩家异常倒下并复苏时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/7995e84c-7ef7-4e59-b7da-9611420a107a.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/b3aca1c4-6fa6-4f1c-ab1f-af82a49de5d9.undefined)
 
 **节点功能**
 
@@ -238,14 +238,14 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 玩家实体 | 实体 |  |
 
 ## **5\. 玩家所有角色复苏时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/1c9beb58-9b0a-4a13-9bd5-07887a557714.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/df45afbd-d754-40f1-a3b4-645d3fd5a31b.undefined)
 
 **节点功能**
 
@@ -253,14 +253,14 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 玩家实体 | 实体 |  |
 
 ## **6\. 玩家传送完成时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/97ba73d7-49b7-4ffc-9690-a75cc37cd6a3.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/24b8dd52-47f0-4064-8ef1-1b8de7815e40.undefined)
 
 **节点功能**
 
@@ -268,15 +268,53 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 玩家实体 | 实体 |  |
 | 出参 | 玩家GUID | GUID |  |
 
-## **7\. 前台角色变化时**
+## **7\. 玩家昵称获取时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/3e069c8c-f68e-4942-b5fd-90c50fe29d21.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/036e8f61-38a8-4e82-bd4d-945da9d5c16b.undefined)
+
+**节点功能**
+
+接收玩家昵称请求结果；超过10秒未收到结果时触发昵称请求超时，迟到结果弃用。查询不到昵称时，对应玩家凭证的值为空。
+
+必须和请求节点在同一实体下才可收到对应的请求结果
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 出参 | 昵称请求事件名称 | 字符串 | 返回在【请求玩家昵称】节点中填写的”请求事件名称“，用于帮助关联异步的请求和回调节点 |
+| 出参 | 请求结果 | 枚举 | 当请求频率超出限制时，返回“请求频率限制”；当因网络原因10秒内未收到回调结果时，返回“请求超时”；其他原因导致失败返回“请求失败” |
+| 出参 | 玩家昵称字典 | 字典 | 键：玩家凭证；值：字符串，查询不到昵称时值为空。 |
+
+## **8\. 拥有存档数据的好友的玩家凭证获取时**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/29a0b0cc-e7fe-4fde-a35c-00efc52a20f9.undefined)
+
+**节点功能**
+
+【请求拥有存档数据的好友的玩家凭证】节点对应的事件节点，必须和请求节点在同一实体下才可收到对应的请求结果
+
+接收拥有局内、局外或镜像存档数据的好友玩家凭证请求结果。
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 出参 | 玩家凭证请求事件名称 | 字符串 | 返回在【请求拥有存档数据的好友的玩家凭证】节点中填写的“请求事件名称”，用于帮助关联异步的请求和回调节点 |
+| 出参 | 玩家凭证请求结果 | 枚举 | 当请求频率超出限制时，返回“请求频率限制”；当因网络原因10秒内未收到回调结果时，返回“玩家凭证请求超时”；其他原因导致失败返回“请求失败” |
+| 出参 | 玩家凭证列表 | 玩家凭证列表 |  |
+
+## **9\. 前台角色变化时**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/85b81f21-9c7d-4e3d-836f-55e653635ed4.undefined)
 
 **节点功能**
 
@@ -284,7 +322,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 玩家实体 | 实体 |  |
@@ -296,7 +334,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **1\. 离开碰撞触发器时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/abd3876d-5c6f-4045-ab4c-515cf6850e35.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/4a0d64d4-9976-4c67-8db6-8b732a25aa33.undefined)
 
 **节点功能**
 
@@ -306,7 +344,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 离开者实体 | 实体 | 上述中的实体A |
@@ -317,7 +355,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **2\. 进入碰撞触发器时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/f4c0164a-0738-49ba-805b-69c7fbc5eb87.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/3ac48acb-3c5a-4a9f-8b8a-2e346df94589.undefined)
 
 **节点功能**
 
@@ -327,7 +365,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 进入者实体 | 实体 | 上述中的实体A |
@@ -340,7 +378,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **1\. 受到攻击时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/bf2604d9-b7a2-49dd-b747-39d32b4872b3.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/7d840b5a-d2cb-4f14-acf5-d8e345f3fe1d.undefined)
 
 **节点功能**
 
@@ -350,7 +388,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 事件源实体 | 实体 |  |
@@ -365,7 +403,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **2\. 攻击命中时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/89e8152a-425a-473f-a8d0-654097cd9e30.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/5ae0c53b-21fe-4e30-8cec-ff0e230e3502.undefined)
 
 **节点功能**
 
@@ -375,7 +413,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 事件源实体 | 实体 |  |
@@ -389,7 +427,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **3\. 被恢复生命值时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/9159a1d2-c799-420f-bb33-106381c2fdaf.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/099bbdfc-8ce6-4df4-82f1-8bc2d7001d20.undefined)
 
 **节点功能**
 
@@ -397,7 +435,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 事件源实体 | 实体 |  |
@@ -408,7 +446,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **4\. 发起恢复生命值时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/c2b3cb69-b8c7-48ea-bfea-4f375afd42ea.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/68431de3-c99e-4b6f-b00a-da5616ec82f9.undefined)
 
 **节点功能**
 
@@ -416,7 +454,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 事件源实体 | 实体 |  |
@@ -427,7 +465,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **5\. 进入易受打断状态时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/d1de4154-e835-42e7-921a-7da572bfc912.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/7ad01309-2a23-46b5-b4c7-8c51c5e388a2.undefined)
 
 **节点功能**
 
@@ -435,7 +473,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 事件源实体 | 实体 |  |
@@ -446,7 +484,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **1\. 基础运动器停止时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/365c6810-62f4-4e2d-9568-c449186c4b7a.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/4a174dd6-7651-4ead-912d-d9e2199ab0fa.undefined)
 
 **节点功能**
 
@@ -454,7 +492,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 事件源实体 | 实体 | 组件持有者 |
@@ -463,7 +501,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **2\. 路径到达路点时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/35093496-41f0-4698-90cf-bf44806c4c17.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/b7a11c67-3ef6-4764-804a-22b539f660ee.undefined)
 
 **节点功能**
 
@@ -471,7 +509,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 事件源实体 | 实体 | 组件持有者 |
@@ -483,7 +521,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **1\. 命中检测触发时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/36216989-c18d-421f-a540-c26b7d408059.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/7603a399-89bc-43a7-80dd-64b4e051e674.undefined)
 
 **节点功能**
 
@@ -491,12 +529,12 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 事件源实体 | 实体 |  |
 | 出参 | 事件源GUID | GUID |  |
-| 出参 | 是否命中受击盒 | 布尔值 | 为否时，命中的是场景<br>为是时，命中实体，此时可以从【命中实体】出参中取出值 |
+| 出参 | 是否命中受击盒 | 布尔值 | 为否时，命中的是场景为是时，命中实体，此时可以从【命中实体】出参中取出值 |
 | 出参 | 命中实体 | 实体 | 仅当命中受击盒时，命中实体才有意义 |
 | 出参 | 命中位置 | 三维向量 |  |
 
@@ -504,7 +542,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **1\. 定时器触发时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/58286cab-6bb7-48ff-83c0-39f057183ee4.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/ee7924ee-f653-4ee7-aafd-8fc8abef1a7c.undefined)
 
 **节点功能**
 
@@ -512,7 +550,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 事件源实体 | 实体 |  |
@@ -525,7 +563,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **1\. 全局计时器触发时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/47cd8681-16fb-41d1-bc4f-f3d17f97549e.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/08284de6-95be-4029-8233-a0ffed244aca.undefined)
 
 **节点功能**
 
@@ -535,7 +573,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 事件源实体 | 实体 |  |
@@ -546,7 +584,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **1\. 界面控件组触发时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/e9f186f1-c05c-46b8-be16-f3e6c2ed8aa1.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/df99f22f-df78-499f-bc6b-318e57b7a0d9.undefined)
 
 **节点功能**
 
@@ -556,19 +594,19 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 事件源实体 | 实体 |  |
 | 出参 | 事件源GUID | GUID |  |
 | 出参 | 界面控件组组合索引 | 整数 | 如果触发该事件的界面控件和其他界面控件组成了多控件界面控件组(即界面控件组组合)，此出参会有对应的值 |
-| 出参 | 界面控件组索引 | 整数 | 触发该事件的界面控件为单控件界面控件组，则此处为该界面控件组的索引。<br>触发该事件的界面控件为多控件界面控件组，则此处为组合内对应该界面控件的索引 |
+| 出参 | 界面控件组索引 | 整数 | 触发该事件的界面控件为单控件界面控件组，则此处为该界面控件组的索引。触发该事件的界面控件为多控件界面控件组，则此处为组合内对应该界面控件的索引 |
 
 # **十三、单位状态**
 
 ## **1\. 单位状态结束时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/8e1a65c5-938f-47fc-9665-fc695a68e4b5.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/9c041c31-9eed-4358-974e-a0077b678250.undefined)
 
 **节点功能**
 
@@ -576,7 +614,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 事件源实体 | 实体 |  |
@@ -587,12 +625,12 @@ crawledAt: 2026-11-04T15:41:20.353Z
 | 出参 | 状态剩余时长 | 浮点数 |  |
 | 出参 | 状态剩余层数 | 整数 |  |
 | 出参 | 移除者实体 | 实体 |  |
-| 出参 | 移除原因 | 枚举 | 其他单位状态顶替：因被施加了顶替状态导致单位状态被移除<br>超出持续时间：超出单位状态持续时间<br>被驱散：单位状态被直接移除<br>状态失效：因其他原因导致的状态失效<br>职业变更：因职业变更导致的状态被移除 |
+| 出参 | 移除原因 | 枚举 | 其他单位状态顶替：因被施加了顶替状态导致单位状态被移除超出持续时间：超出单位状态持续时间被驱散：单位状态被直接移除状态失效：因其他原因导致的状态失效职业变更：因职业变更导致的状态被移除 |
 | 出参 | 槽位序号 | 整数 | 发生变化的单位状态槽位的序号 |
 
 ## **2\. 单位状态变更时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/cdb0e9e9-3c31-4826-a34d-ffccd7af3613.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/ed465c11-62c2-4c2a-ac6b-8556731f0de9.undefined)
 
 **节点功能**
 
@@ -602,7 +640,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 事件源实体 | 实体 |  |
@@ -617,7 +655,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **3\. 发生元素反应事件时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/cbbe439e-3e90-4b5d-b9b9-f80dcb5fe81a.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/be8ec573-7b3a-42b0-91f9-2972438f0649.undefined)
 
 **节点功能**
 
@@ -625,7 +663,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 事件源实体 | 实体 |  |
@@ -636,7 +674,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **4\. 护盾受到攻击时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/d3544789-bbe5-4556-bcfe-70fdd7f2b539.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/2facef68-a022-4ab9-8948-ba4b4bdd133d.undefined)
 
 **节点功能**
 
@@ -644,7 +682,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 事件源实体 | 实体 |  |
@@ -661,7 +699,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **1\. 选项卡选中时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/e52ff075-05fd-469c-bb38-79577eeff670.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/4a14214c-8fd6-4ee6-bcaa-bc5ba09c1f5d.undefined)
 
 **节点功能**
 
@@ -671,7 +709,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 事件源实体 | 实体 | 挂载选项卡组件的实体 |
@@ -683,7 +721,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **1\. 造物入战时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/8f21c53e-3666-436b-a4d5-f951073c1604.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/62a573fa-40ef-4a1b-9f34-41233c0aa593.undefined)
 
 **节点功能**
 
@@ -693,7 +731,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 事件源实体 | 实体 |  |
@@ -701,7 +739,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **2\. 造物脱战时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/efa214b6-bdd7-4f9a-877e-5a99ca5e7eb2.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/84262c31-8f7b-4a85-8a20-19f33ee4618f.undefined)
 
 **节点功能**
 
@@ -711,7 +749,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 事件源实体 | 实体 |  |
@@ -721,7 +759,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **1\. 玩家职业更改时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/f91d3d18-0141-423c-965c-0c4bce0314bc.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/0fa63dc6-4359-425c-b644-b5ed09d9d99e.undefined)
 
 **节点功能**
 
@@ -729,7 +767,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 事件源实体 | 实体 |  |
@@ -739,7 +777,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **2\. 玩家职业等级变化时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/4352157d-e9d3-4043-ad07-c723ea799f0b.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/99390cca-13c1-4daf-b37e-e2d257a068b0.undefined)
 
 **节点功能**
 
@@ -747,7 +785,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 事件源实体 | 实体 | 生效的玩家实体 |
@@ -757,7 +795,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **3\. 玩家职业解除时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/fad991af-49b2-4b50-bd24-6684dac40c43.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/12f49052-8408-4224-b035-104993631514.undefined)
 
 **节点功能**
 
@@ -765,7 +803,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 事件源实体 | 实体 |  |
@@ -777,7 +815,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **1\. 技能节点调用时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/5ff4cadb-8c74-43ce-aba3-72e865cf66fc.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/b78bf059-9a9e-4ee3-842c-796d4befc8c6.undefined)
 
 **节点功能**
 
@@ -785,7 +823,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 调用者实体 | 实体 |  |
@@ -798,7 +836,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **1\. 仇恨目标变化时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/fea7bdba-957e-4ed3-ac83-ecc97f39a1aa.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/16997896-2547-46fd-9608-dce6680bfe00.undefined)
 
 **节点功能**
 
@@ -810,7 +848,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 事件源实体 | 实体 |  |
@@ -820,7 +858,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **2\. 自身入战时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/97e77793-64ff-43b7-b672-67201b2ac0b4.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/8282f5b4-3a0c-4fde-9e45-11b9d7c61c3d.undefined)
 
 **节点功能**
 
@@ -830,7 +868,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 事件源实体 | 实体 |  |
@@ -838,7 +876,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **3\. 自身脱战时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/b604898d-5eb6-40b8-9e3d-af1b0a02fa6f.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/6508bbfd-46a8-407b-866e-c8bf30f63aac.undefined)
 
 **节点功能**
 
@@ -848,7 +886,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 事件源实体 | 实体 |  |
@@ -858,7 +896,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **1\. 监听信号**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/0b0da3b9-98d5-412c-8d9b-a779d594ac72.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/87ff77f5-fbca-4c76-b046-64f6a06bb00e.undefined)
 
 **节点功能**
 
@@ -868,7 +906,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 事件源实体 | 实体 |  |
@@ -879,7 +917,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **1\. 卡牌选择器完成时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/27450eb7-2832-4b43-8026-a91ddded57a4.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/53cb0b20-bd96-4d22-a9ff-0ee6428e26e7.undefined)
 
 **节点功能**
 
@@ -889,19 +927,19 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 目标玩家 | 实体 | 生效的玩家实体 |
-| 出参 | 选择结果列表 | 整数列表 | 触发选择交互时，合法的 **选择结果** 会作为该出参提供，并且完成原因为 **玩家完成**<br>唤起弹窗选择 **全量刷新，** 触发刷新交互时，全量的 **选择结果对应列表** 会作为该出参提供，并且完成原因为 **全量刷新**<br>唤起弹窗选择 **部分刷新，** 触发刷新交互时，合法的 **选择结果** 会作为该出参提供，并且完成原因为 **定量刷新**<br>卡牌选择器超时未交互时， **默认返回选择** 会作为该出参提供，并且完成原因为 **超时关闭**<br>卡牌选择器的 **可放弃选择勾选** 时，触发关闭交互时， **默认返回选择** 会作为该出参提供，并且完成原因为 **主动关闭**<br>通过节点图关闭卡牌选择器节点造成的卡牌选择器关闭，该出参会为空，并且完成原因为 **节点图关闭** |
-| 出参 | 完成原因 | 枚举 | 六种原因枚举<br>玩家完成、全量刷新、定量刷新、超时关闭、主动关闭、节点图关闭 |
+| 出参 | 选择结果列表 | 整数列表 | 触发选择交互时，合法的**选择结果**会作为该出参提供，并且完成原因为**玩家完成**唤起弹窗选择**全量刷新，**触发刷新交互时，全量的**选择结果对应列表**会作为该出参提供，并且完成原因为**全量刷新**唤起弹窗选择**部分刷新，**触发刷新交互时，合法的**选择结果**会作为该出参提供，并且完成原因为**定量刷新**卡牌选择器超时未交互时，**默认返回选择**会作为该出参提供，并且完成原因为**超时关闭**卡牌选择器的**可放弃选择勾选**时，触发关闭交互时，**默认返回选择**会作为该出参提供，并且完成原因为**主动关闭**通过节点图关闭卡牌选择器节点造成的卡牌选择器关闭，该出参会为空，并且完成原因为**节点图关闭** |
+| 出参 | 完成原因 | 枚举 | 六种原因枚举玩家完成、全量刷新、定量刷新、超时关闭、主动关闭、节点图关闭 |
 | 出参 | 卡牌选择器索引 | 整数 | 引用的卡牌选择器索引 |
 
 # **二十一、文本气泡**
 
 ## **1\. 文本气泡完成时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/72467a3c-0dc4-466b-8ca7-33cf14fb3363.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/31673903-027e-4ecd-91ea-c32033537627.undefined)
 
 **节点功能**
 
@@ -911,7 +949,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 气泡归属者实体 | 实体 | 挂载文本气泡组件的运行时实体 |
@@ -923,7 +961,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **1\. 商店出售自定义商品时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/50831938-fbe5-4478-918b-d89cbe7c27b3.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/0c0fe93a-e0f7-4ba5-9337-39eef5795d2c.undefined)
 
 **节点功能**
 
@@ -931,7 +969,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 商店持有者 | 实体 |  |
@@ -943,7 +981,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **2\. 商店出售背包物品时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/e842ff9a-51a1-4363-8063-5a8c403b6d63.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/c496202a-5929-473f-97d0-20678b0e920a.undefined)
 
 **节点功能**
 
@@ -951,7 +989,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 商店持有者 | 实体 |  |
@@ -963,7 +1001,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **3\. 商店收购道具时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/5504dfec-1f7a-4385-985e-f151b999e16d.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/a38db1e1-ccd6-4d9b-a25f-24d59b399e48.undefined)
 
 **节点功能**
 
@@ -971,7 +1009,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 商店持有者 | 实体 |  |
@@ -984,7 +1022,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **1\. 装备的词条数值改变时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/4c283300-84c8-4e40-8b06-0eb63711b1f9.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/426e062b-ebd8-45bf-a236-50cafa29128b.undefined)
 
 **节点功能**
 
@@ -992,7 +1030,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 装备持有者 | 实体 |  |
@@ -1004,7 +1042,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **2\. 装备初始化时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/f6af9f3d-19c8-45c9-a6cd-adcd1e10c584.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/abfd41b3-4e12-40fc-bf05-88bd4bdada82.undefined)
 
 **节点功能**
 
@@ -1012,7 +1050,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 装备持有者 | 实体 |  |
@@ -1021,7 +1059,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **3\. 装备被穿戴时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/a73e9f49-e858-4df4-beb1-56335d33b38e.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/612a3389-7c0c-4159-8f21-fcb50011ca8a.undefined)
 
 **节点功能**
 
@@ -1029,7 +1067,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 装备持有者实体 | 实体 |  |
@@ -1038,7 +1076,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **4\. 装备被卸下时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/327d13cc-ca04-4ae8-ac2c-0ef39b09b48b.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/701d7336-a3ad-4cd8-86fd-60cd09b30c44.undefined)
 
 **节点功能**
 
@@ -1046,7 +1084,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 装备持有者实体 | 实体 |  |
@@ -1055,7 +1093,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **5\. 装备买入时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/aa8513de-0af7-43af-9ee8-adb2eefe9af4.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/45e6fcc4-d0ed-426c-a3a6-87b35735e665.undefined)
 
 **节点功能**
 
@@ -1065,7 +1103,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 买入的背包持有者实体 | 实体 |  |
@@ -1074,7 +1112,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **6\. 装备卖出时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/02a9299b-51e3-48b4-b84a-1d7b5bbd4223.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/91b2f6b5-b61b-4dfb-ab57-98fd82b56939.undefined)
 
 **节点功能**
 
@@ -1084,7 +1122,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 卖出的背包持有者实体 | 实体 |  |
@@ -1095,7 +1133,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **1\. 背包道具新增时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/091c3889-799d-470c-b61a-d664dca3fb1a.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/e6f80684-da94-4fb3-85af-31e751cc7eb2.undefined)
 
 **节点功能**
 
@@ -1103,7 +1141,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 道具持有者实体 | 实体 |  |
@@ -1113,7 +1151,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **2\. 背包道具失去时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/68fe29f3-88f7-4874-91eb-d648ea4753da.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/b9533dcd-7514-4a2e-97e0-1f28862d2b0f.undefined)
 
 **节点功能**
 
@@ -1121,7 +1159,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 道具持有者实体 | 实体 |  |
@@ -1131,7 +1169,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **3\. 背包道具数量变化时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/57c58d8a-15c3-4edd-9fc7-3778a9cc1602.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/a2f42593-d88b-4908-9b83-cea99e83962c.undefined)
 
 **节点功能**
 
@@ -1139,7 +1177,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 道具持有者实体 | 实体 |  |
@@ -1151,7 +1189,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **4\. 背包货币数量变化时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/16f3b2eb-7257-4c6c-af11-bfb315f8e73f.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/7eb9cc77-9d96-460e-bc87-23ad8d4166af.undefined)
 
 **节点功能**
 
@@ -1159,7 +1197,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 货币持有者实体 | 实体 |  |
@@ -1169,7 +1207,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **5\. 背包内道具被使用时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/f78bcc42-65cb-434d-8023-ee2c9443ff3a.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/693e1435-cb45-445a-9ec7-5b4393f973cd.undefined)
 
 **节点功能**
 
@@ -1177,7 +1215,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 道具持有者实体 | 实体 |  |
@@ -1189,17 +1227,17 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **1\. 造物抵达巡逻路点时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/fb1d042f-fdd5-4956-b4ef-1076c602d29d.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/28c4f234-c6f2-463b-929e-4e8bacd5075a.undefined)
 
 **节点功能**
 
-若在巡逻模板编辑中，勾选了指定路点的 **到达发送节点图事件** 选项，则会在满足条件时，收到该节点图事件
+若在巡逻模板编辑中，勾选了指定路点的**到达发送节点图事件**选项，则会在满足条件时，收到该节点图事件
 
 该节点图事件只能造物的节点图收到
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 造物实体 | 实体 | 运行时的造物实体 |
@@ -1213,19 +1251,19 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **1\. 复杂造物预设状态变化时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/675494e0-ff61-4dd6-9ec0-e09b95d0b2c0.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/c272d928-8039-43e0-a239-1ba7763e8ee1.undefined)
 
 **节点功能**
 
 **节点功能**
 
-使用【 **设置复杂造物的预设状态值】** 节点改变了复杂造物的预设状态时，会触发该事件(修改后和修改前必须为不同的值才会触发)
+使用【**设置复杂造物的预设状态值】**节点改变了复杂造物的预设状态时，会触发该事件(修改后和修改前必须为不同的值才会触发)
 
 该节点图事件只有复杂造物的节点图能收到
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 事件源实体 | 实体 | 复杂造物实体 |
@@ -1238,7 +1276,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **1\. 悬浮交互页操作触发时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/a3805211-a076-48db-a10c-5227ba4d1caf.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/b84bfcc6-f76d-4348-a150-2f95da7461f3.undefined)
 
 **节点功能**
 
@@ -1264,7 +1302,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 玩家实体 | 实体 | 生效的玩家实体 |
@@ -1278,7 +1316,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **1\. 玩家离开操控运动器时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/30f2a069-2aff-4a3d-83f5-1188ac19afd0.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/88f43d85-4721-4f2e-9c34-39a159b1c244.undefined)
 
 **节点功能**
 
@@ -1286,7 +1324,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 事件源实体 | 实体 |  |
@@ -1295,7 +1333,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **2\. 玩家跟随操控运动器时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/ae746dc8-7c28-40cf-86d9-dce3ab0c1c1a.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/accd113f-09aa-4676-bb22-77d37749c696.undefined)
 
 **节点功能**
 
@@ -1303,7 +1341,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 事件源实体 | 实体 |  |
@@ -1312,7 +1350,7 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 ## **3\. 玩家激活操控运动器列表变化时**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/a5dbc6a3-71da-4a1c-971f-1be15f111c87.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/421a86df-62ea-454f-8c96-8212a0998eb7.undefined)
 
 **节点功能**
 
@@ -1320,10 +1358,79 @@ crawledAt: 2026-11-04T15:41:20.353Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 事件源实体 | 实体 |  |
 | 出参 | 事件源GUID | GUID |  |
 | 出参 | 原操控运动器实体列表 | 实体列表 |  |
 | 出参 | 当前激活操控运动器实体列表 | 实体列表 |  |
+
+# **二十九、通知**
+
+## **1\. 通知发送结果**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/a84c2275-7015-4bc0-8e6d-ec5d83159cc1.undefined)
+
+**节点功能**
+
+接收通知发送的最终结果；超过10秒未收到结果回调时触发发送结果获取超时，迟到结果弃用。
+
+【请求向玩家发送通知】节点对应的事件节点，必须和请求节点在同一实体下才可收到对应的结果。
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 出参 | 发送通知请求事件名称 | 字符串 | 返回在对应请求节点中填写的请求事件名称 |
+| 出参 | 通知发送结果 | 枚举 | 枚举存在以下几种值：1. 发送成功2. 发送频率限制3. 通知因接收方队列已满被丢弃4. 发送结果获取超时（当因网络原因10秒内未收到回调结果时）5.发送失败（当通知大小超出上限或其他原因时） |
+
+## **2\. 玩家通知获取时**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/2cc98e8b-bcd5-4848-87ba-cb1cdbaf753f.undefined)
+
+**节点功能**
+
+接收玩家通知获取结果。通知内容列表须选择对应通知普通结构体，内容与发送者玩家凭证列表逐项对应
+
+玩家实体为通知归属的收件人本人。事件触发时消费通知；触发前玩家退出或实体消失时，玩家实体及通知为空，本次通知不消费
+
+若单一实体下存在选择了相同结构体类型的该节点，则仅创建的第一个节点能收到请求对应的通知数据结果
+
+成功收到结果后，本次收到的玩家通知将从对应玩家的通知存储队列中移除，下次请求时无法再被获取到
+
+【请求玩家通知】节点对应的事件节点，必须和请求节点在同一实体下才可收到对应的结果事件。
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 出参 | 请求通知事件名称 | 字符串 | 返回在对应请求节点中填写的请求事件名称 |
+| 出参 | 通知获取结果 | 枚举 | 当请求频率超出限制时，返回“请求频率限制”；当因网络原因10秒内未收到回调结果时，返回“请求超时”；其他原因导致失败返回“请求失败” |
+| 出参 | 玩家通知配置ID | 配置ID | 通知所属模板的配置ID |
+| 出参 | 获取通知的玩家实体 | 实体 | 通知归属的收件人本人 |
+| 出参 | 通知内容列表 | 泛型 | 即当前该玩家对应通知类型下拥有的所有通知数据。需和对应配置ID的玩家通知保持同一结构体类型。 |
+| 出参 | 发送者玩家凭证列表 | 玩家凭证列表 | 即【通知内容列表】中每一条通知对应的发送者 |
+
+# **三十、镜像存档**
+
+## **1\. 镜像存档获取时**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhn7ko01v3yw/d3e84a0d-8fb1-4550-9861-a67c8c9d59a7.undefined)
+
+**节点功能**
+
+接收随机、主键范围及指定玩家镜像存档请求的结果。镜像存档字典以玩家凭证为键，值须手选当前启用镜像存档模板的结构体；实体只接收自身发出的请求回调。超过10秒未收到结果时触发超时，迟到结果弃用。
+
+【请求随机镜像存档】、【请求对应主键镜像存档】、【请求指定玩家镜像存档】对应的回调事件节点，必须和请求节点在同一实体下才可收到对应的结果。
+
+**节点参数**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **参数类型** | **参数名** | **类型** | **说明** |
+| 出参 | 镜像存档请求事件名称 | 字符串 | 返回在对应请求节点中填写的请求事件名称 |
+| 出参 | 镜像存档请求结果 | 枚举 | 当请求频率超出限制时，返回“请求频率限制”；当因网络原因10秒内未收到回调结果时，返回“请求超时”；其他原因导致的失败，返回“请求失败” |
+| 出参 | 镜像存档字典 | 泛型 | 返回对应玩家凭证的玩家的镜像存档数据。键类型需选择为玩家凭证，值类型需选择为启用的镜像存档的对应结构体 |

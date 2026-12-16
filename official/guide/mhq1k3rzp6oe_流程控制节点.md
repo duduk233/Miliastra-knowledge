@@ -6,14 +6,14 @@ sourceURL: https://act.mihoyo.com/ys/ugc/tutorial/detail/mhq1k3rzp6oe
 description: undefined
 language: zh
 scope: guide
-crawledAt: 2026-11-04T15:50:43.633Z
+crawledAt: 2026-12-16T07:11:20.795Z
 ---
 
 # **一、通用**
 
 ## **1\. 双分支**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhq1k3rzp6oe/a9545d80-07cc-458b-9868-a532466e542b.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhq1k3rzp6oe/e189917a-7ea6-42f3-a52d-8ded37fb3438.undefined)
 
 **节点功能**
 
@@ -23,7 +23,7 @@ crawledAt: 2026-11-04T15:50:43.633Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 条件 | 布尔值 |  |

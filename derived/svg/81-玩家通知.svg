@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 926">
+<defs><linearGradient id="topGrad"><stop offset="0%" stop-color="#2D6BE4"/><stop offset="100%" stop-color="#4A3F6B"/></linearGradient><filter id="card"><feDropShadow dx="0" dy="1" stdDeviation="4" flood-color="#2D6BE4" flood-opacity="0.06"/></filter></defs>
+<style>text {font-family:'Noto Sans CJK SC','HYWenHei 85W','Noto Sans SC','PingFang SC','Roboto',sans-serif}</style>
+<rect width="1200" height="926" fill="#F9F7F2"/><rect width="1200" height="6" fill="url(#topGrad)"/>
+<rect x="48" y="32" width="1104" height="90" rx="14" fill="#fff" filter="url(#card)"/><rect x="48" y="32" width="4" height="90" rx="2" fill="#2D6BE4"/>
+<text x="78" y="90" font-size="32" fill="#1B4FC0">玩家通知 · 7.3</text>
+<rect x="48" y="158" width="1104" height="172" rx="14" fill="white" filter="url(#card)"/>
+<text x="82" y="205" font-size="22" fill="#1B4FC0">1　设置通知模板</text>
+<text x="82" y="247" font-size="18" fill="#4A4B65">系统菜单 → 玩家通知数据管理。为每个模板选择基础结构体并设置队列长度。</text>
+<text x="82" y="289" font-size="18" fill="#4A4B65">单条通知数据量上限为 1000。实体、玩家凭证、嵌套结构体及字典不能作为通知内容。</text>
+<rect x="48" y="356" width="1104" height="172" rx="14" fill="white" filter="url(#card)"/>
+<text x="82" y="403" font-size="22" fill="#1B4FC0">2　向指定玩家发送</text>
+<text x="82" y="445" font-size="18" fill="#4A4B65">用「获取目标玩家凭证」确定接收人，再调用「请求向玩家发送通知」。</text>
+<text x="82" y="487" font-size="18" fill="#4A4B65">在同一实体监听「通知发送结果」。数据量超过上限会发送失败。</text>
+<rect x="48" y="554" width="1104" height="172" rx="14" fill="white" filter="url(#card)"/>
+<text x="82" y="601" font-size="22" fill="#1B4FC0">3　接收与移除</text>
+<text x="82" y="643" font-size="18" fill="#4A4B65">调用「请求玩家通知」，在同一实体监听「玩家通知获取时」。</text>
+<text x="82" y="685" font-size="18" fill="#4A4B65">已返回的通知从队列移除。该类型队列已满时，新收到的超额通知会被丢弃。</text>
+<a xlink:href="https://act.mihoyo.com/ys/ugc/tutorial/detail/mhb4giryqciu"><text x="80" y="802" font-size="17" fill="#1B4FC0">奇匠学院 · 玩家通知 ↗</text></a>
+</svg>

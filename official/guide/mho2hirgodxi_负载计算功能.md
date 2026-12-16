@@ -6,7 +6,7 @@ sourceURL: https://act.mihoyo.com/ys/ugc/tutorial/detail/mho2hirgodxi
 description: undefined
 language: zh
 scope: guide
-crawledAt: 2026-02-25T05:27:27.588Z
+crawledAt: 2026-12-16T07:11:20.889Z
 ---
 
 # 一、负载计算功能是什么
@@ -19,7 +19,11 @@ crawledAt: 2026-02-25T05:27:27.588Z
 
 关卡负载设置功能，可以提供给创作者(奇匠)关卡的负载辅助检测功能。
 
-打开系统菜单中的_关卡设置_， **基础配置-负载设置** 中可调整创作者(奇匠)希望该关卡正常运行所需的最低负载需求
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mho2hirgodxi/f839553d-a80a-426e-bd26-1f23eb725ae7.png)
+
+打开系统菜单中的_关卡设置_，**基础配置-负载设置**中可调整创作者(奇匠)希望该关卡正常运行所需的最低负载需求
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mho2hirgodxi/0fd0603b-27e6-438d-b339-2325d77519a9.png)
 
 负载需求档位配置越高，提供的负载指标上限越高，关卡编辑时，检测的负载告警上限也越高。
 
@@ -47,15 +51,17 @@ _客户端相关负载指标_
 
 和玩家运行关卡时使用的设备相关，目前给定的客户端上限是以普通电脑的硬件条件作为上限投放的
 
-请关注 **关卡设置-人数配置**
+请关注**关卡设置-人数配置**
 
-客户端内存中的-其他，主要包含人数 **上限** 所需要占用的内存消耗
+客户端内存中的-其他，主要包含人数**上限**所需要占用的内存消耗
 
 _服务端相关指标负载_
 
-请关注 **关卡设置-人数配置**
+请关注**关卡设置-人数配置**
 
 服务端将根据配置的最小人数，投放负载。例如1人游玩投放服务端负载为N，那么该关卡投放的负载为最小人数\*N
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mho2hirgodxi/cb46c7a4-67c1-4523-8c85-ead4eb1032dc.png)
 
 # 四、静态负载计算
 
@@ -67,18 +73,20 @@ _服务端相关指标负载_
 
 对编辑中关卡所有区域的负载计算进行汇总，将静态计算的所有负载指标统一在此展示
 
-|     |     |
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mho2hirgodxi/2b045943-55e2-49b0-b3a7-54ce74ffcfa0.png)
+
+|  |  |
 | --- | --- |
 | 参数 | 说明 |
-| _\*图标_ | 任意指标超出推荐值，都会予以提示 |
-| _\*全局资源占比_ | 当前关卡所有区域中，负载计算最高的结果，和提供负载总量的对照关系。<br>可以提示已用资源所占总量百分比 |
+| _\*图标_ | ![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mho2hirgodxi/6e143156-a0c2-4c7e-9734-0c113b3bf14e.png)任意指标超出推荐值，都会予以提示 |
+| _\*全局资源占比_ | 当前关卡所有区域中，负载计算最高的结果，和提供负载总量的对照关系。可以提示已用资源所占总量百分比 |
 | _\*计算静态负载_ | 当前关卡任意区域的负载计算超标，则会提示 |
 | _\*内存静态负载_ | 当前关卡任意区域的负载计算超标，则会提示 |
-| _\*存档大小_ | 预估当前关卡的存档后，上传时需要占用的存储空间。<br>若超出上限，会 **禁止创作者(奇匠)上传** |
+| _\*存档大小_ | 预估当前关卡的存档后，上传时需要占用的存储空间。若超出上限，会**禁止创作者(奇匠)上传** |
 
 ## 2.静态负载计算-区域
 
-点击 **查看负载情况** 可展开详情界面
+点击**查看负载情况**可展开详情界面
 
 ### (1)区域负载占用总览
 
@@ -88,13 +96,15 @@ _\*仅显示负载超标区域_：默认勾选，勾选则只筛选展示负载�
 
 展示区域会按照区域的序号按升序枚举展示。
 
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mho2hirgodxi/0794d1b5-b45b-455b-a58c-e74f35cf0cc3.png)
+
 _\*区域右侧的标识_： 代表当前区域负载使用情况
 
-|     |     |
+|  |  |
 | --- | --- |
 | 参数 | 说明 |
-|  | 当前区域的静态负载已超标，推荐调整 |
-|  | 当前区域的静态负载已接近上限 |
+| ![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mho2hirgodxi/806c8d49-0265-4961-9d1a-8265e3154fad.png) | 当前区域的静态负载已超标，推荐调整 |
+| ![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mho2hirgodxi/edc28eec-492d-44dd-9824-82a1137215f8.png) | 当前区域的静态负载已接近上限 |
 
 ### (2)区域负载占用详情
 
@@ -102,19 +112,23 @@ _\*区域右侧的标识_： 代表当前区域负载使用情况
 
 每个区域的总负载计算都由_内存静态负载_和_计算静态负载_两部分构成。
 
-
+-
 
-**指定区域的** _内存静态负载_
+**指定区域的**_内存静态负载_
 
 点击具体区域，可以展开区域负载计算详情，编辑场景中，会出现计算区域和场景的重叠面
 
 位于区域内的场景、实体会占用区域的内存负载
 
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mho2hirgodxi/972d63b5-41d1-4ae2-9884-3a764ba664c1.png)
+
 关卡的负载计算区域，均匀的分布于整个场景中，因此对于不同高度的情况，都会有对应的区域进行计算。
 
-
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mho2hirgodxi/cdabccec-4407-4a20-af1b-51c676a0e4be.png)
 
-**指定朝向的** _计算静态负载_
+-
+
+**指定朝向的**_计算静态负载_
 
 若玩家在不同的区域进行游玩，当朝向同样的位置时，可以看到/交互同样的关卡内容，可以理解不同的区域，在负载计算时，可能会包含同样的关卡内容。提供上述的朝向信息做更细化的负载计算范围，便于创作者(奇匠)调整
 
@@ -124,20 +138,26 @@ _\*区域右侧的标识_： 代表当前区域负载使用情况
 
 因此下图显示较高负载计算，是Z轴负向布设敌人过多造成的
 
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mho2hirgodxi/bb8d46b6-e898-4f49-acf8-352b13306d21.png)
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mho2hirgodxi/92527a76-f8f8-4374-96fa-043a2eaf0362.png)
+
 下图可以看出，两个区域的不同朝向，对同样的关卡内容都做了负载的统计，更加说明区域的负载计算是独立的
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mho2hirgodxi/e425df4c-8d0b-49dd-9f5e-8dd4151307df.png)
 
 通过选择具体朝向，可以查看负载计算朝向信息，并且会列出包含在该计算中的所有实体枚举及其占用的负载数值
 
-|     |     |
+|  |  |
 | --- | --- |
 | 参数 | 说明 |
 | _\*位置_ | 分区域计算负载的中心位置 |
-| _\*朝向_ | 以中心坐标起始，向指定朝向检测的80m范围内，负载计算数值展示<br>编辑场景中，会同步展示对应的朝向范围。 |
-| 视锥-红色<br>代表计算静态负载，超出推荐值 |  |
-| 视锥-黄色<br>代表计算静态负载，接近推荐值 |  |
-| 视锥-白色<br>代表计算静态负载，小于推荐值 |  |
-| _\*计算静态负载_ | 当前朝向的 **计算静态负载**/推荐上限值<br>首先区域会计算以点位为中心，在指定朝向，且处于可见视距范围内的实体的负载<br>其次，根据实体和中心点的距离，会对实体以距离系数进行二次计算，最终实体的负载之和为计算静态负载<br>如下图，同样的八个史莱姆，根据距离中心点距离的不同，负载值也有不同计算结果，距离越远，负载越小。<br>而下图中，红色区域包含16个史莱姆，蓝色区域仅包含8个史莱姆，即便距离远距离系数小，红色区域依然会因为包含更多的实体而承担更多的计算负载。 |
-| _\*内存静态负载_ | 当前区域的 **内存静态负载** |
+| _\*朝向_ | 以中心坐标起始，向指定朝向检测的80m范围内，负载计算数值展示编辑场景中，会同步展示对应的朝向范围。 |
+| 视锥-红色代表计算静态负载，超出推荐值 | ![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mho2hirgodxi/72c35c14-875e-4c4a-bc88-3b331cfa4cd6.png) |
+| 视锥-黄色代表计算静态负载，接近推荐值 | ![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mho2hirgodxi/b5a8a2f4-9ee7-4235-b0a3-5342139559e2.png) |
+| 视锥-白色代表计算静态负载，小于推荐值 | ![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mho2hirgodxi/678e2b76-8776-455b-bb5d-8dc6abd557af.png) |
+| _\*计算静态负载_ | 当前朝向的**计算静态负载**/推荐上限值首先区域会计算以点位为中心，在指定朝向，且处于可见视距范围内的实体的负载其次，根据实体和中心点的距离，会对实体以距离系数进行二次计算，最终实体的负载之和为计算静态负载如下图，同样的八个史莱姆，根据距离中心点距离的不同，负载值也有不同计算结果，距离越远，负载越小。![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mho2hirgodxi/f084e31c-0dc9-4ffc-b23b-458e2bc3f683.png)而下图中，红色区域包含16个史莱姆，蓝色区域仅包含8个史莱姆，即便距离远距离系数小，红色区域依然会因为包含更多的实体而承担更多的计算负载。![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mho2hirgodxi/6890f3cc-4a44-4a0d-bed1-b368bb6e1bdb.png) |
+| _\*内存静态负载_ | 当前区域的**内存静态负载** |
 
 # 五、动态负载计算
 
@@ -145,47 +165,79 @@ _\*区域右侧的标识_： 代表当前区域负载使用情况
 
 ## 1.动态负载计算窗口
 
-打开千星沙箱，通过菜单栏的 **窗口** 打开 **负载检测** 窗口
+打开千星沙箱，通过菜单栏的**窗口**打开**负载检测**窗口
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mho2hirgodxi/93d795be-1104-4bab-b7fc-57c3969abacb.png)
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mho2hirgodxi/5c53df26-7f48-4119-9ba8-3f94a6947e9a.png)
 
 ## 2.开启动态负载计算
 
-
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mho2hirgodxi/e1646435-a53c-4072-b9bb-d1ec1a0da431.png)
 
-打开左上角的 **开启负载测试** 开关
+-
 
-
+**打开右下角开关【服务器（处理器）专项测试】、【整体测试】**
 
-进行关卡的 **试玩**
+服务器（处理器）专项测试：用于详细检测并分析服务器处理器的负载
 
-在关卡运行开始，即会进行动态负载的检测，并对运行期间超出推荐值的时刻进行截图
+整体测试：用于进行详细的客户端负载，和较为概括的服务器负载
 
-**_注意事项：_** 开启动态负载测试，也会带来负载的影响
+-
 
-结束试玩之后，关卡的动态负载日志将会自动导入
+**进行关卡的试玩**
 
-**_注意事项：_** 试玩和查看报告期间请不要关闭负载测试开关
+在关卡运行开始，即会进行动态负载的检测，整体测试仅对运行期间超出推荐值的时刻进行截图，服务器（处理器）专项测试会以5秒为间隔，对所有时刻进行截图
 
-## 3.查看动态负载计算报告
+**_注意事项：_**开启【整体测试】或【服务器（处理器）专项测试】均会增加额外负载，负载检测内容越多，增加的负载越大
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mho2hirgodxi/573f9e61-68eb-43b1-a0a7-4ab888e5fa33.png)
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mho2hirgodxi/0617f558-6ecc-41d0-bef3-6a6238327c90.png)
+
+-
+
+**结束试玩之后，关卡的动态负载日志将会自动导入**
+
+可以通过右上角日志的【打开文件路径】功能查看日志所在的位置
+
+可以通过右上角日志的【导入日志】，导入并查看负载日志数据
+
+**注意事项：**多人试玩时，非房主玩家的负载日志生成路径和房主一致，替换同路径下代表玩家UID的文件夹名称即可查询
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mho2hirgodxi/232937c3-f43d-49d3-aac3-22db4c4b1419.png)
+
+注意：试玩和查看报告期间请不要关闭负载测试开关
+
+## 3.查看整体测试计算报告
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mho2hirgodxi/bac0e538-dd5a-418f-979b-fc100b2e7401.png)
 
 **子菜单**
 
-|     |     |
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mho2hirgodxi/e461a6b2-e944-4c73-970b-a85af25de53b.png)
+
+|  |  |
 | --- | --- |
 | 参数 | 说明 |
 | _\*计算负载异常(客户端)_ | 计算动态负载已接近上限或超标时，提供详情数据，推荐调整 |
 | _\*内存负载异常(客户端)_ | 内存动态负载计算已接近上限或超标时，提供详情数据，推荐调整 |
-| _\*处理器异常(服务器)_ | 服务端处理器已接近上限或超标时，提供详情数据，推荐调整 |
-| _\*内存负载异常(服务器)_ | 服务端内存已接近上限或超标时，提供详情数据，推荐调整 |
+| _\*处理器异常(服务器)_ | 服务端处理器已接近上限或超标时，提供简要数据，推荐调整 |
+| _\*内存负载异常(服务器)_ | 服务端内存已接近上限或超标时，提供简要数据，推荐调整 |
 
 ### **(1)客户端计算负载异常**
 
-
+-
 
 **负载检测工具提示**
 
-
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mho2hirgodxi/5a600ca2-7a1f-42d5-bb54-8bc118bf0c69.png)
+
+-
 
 **负载检测工具详情**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mho2hirgodxi/be9b21af-6bef-4ff5-a2ef-2563e9608382.png)
 
 _\*异常时刻列表_
 
@@ -201,6 +253,8 @@ _\*异常时刻对比图_
 
 选定图表/筛选栏中的异常时刻，负载详情会展示选定时刻和异常时刻的负载数据对比
 
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mho2hirgodxi/ab301316-004d-4053-9f78-f0632c4b8289.png)
+
 _\*负载详情_
 
 选定的异常时刻，数据截图在此处列出，包括运行时的实体，以及环境信息。
@@ -211,22 +265,32 @@ _\*负载详情_
 
 内存动态负载的界面数据展示区块，意义和客户端计算负载异常相同。
 
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mho2hirgodxi/058b246f-cd3c-46b2-98b7-efd71178f7b8.png)
+
 ### **(3)服务端处理器异常**
 
-
+-
 
 **关卡运行中提示**
 
-
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mho2hirgodxi/8cb48f65-9334-4245-becf-cf753ae679a3.png)
+
+-
 
 **负载检测工具提示**
 
-
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mho2hirgodxi/cf65b15b-e507-47f9-bb9c-b65d84120f9c.png)
+
+-
 
 **负载检测工具详情**
 
-|     |     |     |
-| --- | --- | --- |
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mho2hirgodxi/bcf0d33b-af95-4f4b-a042-1b490ce82658.png)
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mho2hirgodxi/03cb8a21-ff93-49cd-a93a-45e0978814a1.png)
+
+|  |  |
+| --- | --- |
 | 参数 | 说明 |
 | _异常记录_ | 异常原因会进行标注 |
 | _系统内容_ | 系统必要功能占据处理器负载说明 |
@@ -237,12 +301,109 @@ _\*负载详情_
 |  | _所属实体_ | 若目标为节点图，会提供所属实体 |
 |  | _操作_ | 可定位节点图，直接打开编辑 |
 
+**注意事项：**若需进行详细的服务器处理器检测，查看具体的负载分布，可以开启【服务器（处理器）专项测试】
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mho2hirgodxi/ea390c52-5bfb-4cc7-80d1-659fecdf0c16.png)
+
 ### **(4)服务端内存负载异常**
 
-
+-
 
 **负载检测工具详情**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mho2hirgodxi/3257a5f8-7d4f-4c32-878d-bbd525a075e4.png)
 
 会提示服务端内存占用异常，以及占用总量
 
 根据内存异常的不同原因，会提供相应的建议
+
+## 4.查看服务器(处理器)专项测试计算报告
+
+本测试用于详细检测服务器负载较高的情况下，服务器节点图和服务器相关的系统的具体负载占用情况
+
+测试开启时，会以5秒为一个记录时段，记录开始试玩后的所有负载变化
+
+**注意事项：**对于服务器(处理器)的负载检测，本身也会产生一定的负载，此项负载无法进行具体统计
+
+-
+
+服务器(处理器)专项负载测试和检测节点图运行负载功能差异
+
+_节点图负载统计：_服务器专项负载检测的节点图负载包含每个节点的运行负载与节点图本身运行的固有消耗；检测节点图运行负载功能仅统计了其中所有节点的总消耗，不包含节点图运行消耗
+
+_统计展示的时间差异：_在服务器专项测试中，若节点图的执行时间超过了开始调用节点图的窗口，对节点图的负载消耗展示将统计在节点图执行完毕的最后窗口内
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mho2hirgodxi/2112b996-8aab-42ff-be1c-1544f0602507.png)
+
+-
+
+**子菜单**
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mho2hirgodxi/ada27ecf-2421-445b-8ab9-c7396836c785.png)
+
+|  |  |
+| --- | --- |
+| 参数 | 说明 |
+| _\*节点图占用_ | 展示当前记录时段中节点图运行产生的负载可以通过开启节点图详情检测，查看节点图中每个节点的具体负载 |
+| _\*系统占用_ | 展示当前记录时段中节点图外的系统功能，运行产生的负载 |
+
+-
+
+**窗口时刻列表和截图**
+
+展示每个记录时段的负载情况，以及时段对应的游玩场景截图
+
+**注意事项：**每个记录时段的负载上限和当前场景中正在游玩的玩家数量有关，每个正在游玩的玩家都会提供100ms的负载上限
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mho2hirgodxi/2d459f52-d0a4-4525-b674-36b5c52b85f9.png)
+
+### (1)节点图占用负载
+
+展示记录时段内，所有被调用的节点图的负载
+
+可以通过在【节点图详情检测列表】中勾选节点图，查看节点图在被调用的对应记录时段内，具体每个节点的负载情况
+
+**注意事项：**进行节点图负载检测会大幅增加关卡运行负载
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mho2hirgodxi/088fec47-6487-49ef-bd83-b15f6f69b373.png)
+
+-
+
+**节点图详情检测列表**
+
+处于检测中的节点图，可以在自身被调用的对应记录时段，点击【查看详情】进入查看节点图内的具体负载
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mho2hirgodxi/23c15e43-8de0-4fdd-9e53-02b2faddf125.png)
+
+-
+
+**节点列表**
+
+可以查看当前节点图中所有节点的负载消耗，其中【固有消耗】代表节点图执行自身节点的负载消耗
+
+**注意事项：**固有消耗中统计了节点图中所有节点（包含复合节点内节点）的运行消耗，复合节点内无法单独统计节点运行的固有消耗
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mho2hirgodxi/e5899f23-b658-49b8-b49b-a9b5a999f68a.png)
+
+-
+
+**节点负载**
+
+记录了单个节点在记录时段中被调用的总次数，以及所产生的总负载
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mho2hirgodxi/da678c6b-0967-44e6-9c01-68667b3ae51e.png)
+
+### (2)系统占用负载
+
+展示记录时段内，所有节点图外系统功能运行产生的负载
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mho2hirgodxi/ede7e715-b5db-424e-bb11-fa8a399b0a47.png)
+
+|  |  |
+| --- | --- |
+| 参数 | 说明 |
+| _\*运动器_ | 运动器组件产生的负载 |
+| _\*战斗_ | 角色和怪物的战斗行为、角色移动、元素反应等产生的负载 |
+| _\*初始化_ | 关卡初次加载，实体及节点图的初次创建等产生的负载 |
+| _\*系统定时器_ | 系统固定的定时器消耗，节点图中定时器相关逻辑产生的负载 |
+| \*其他 | 其他系统运行、负载检测功能运行产生的负载 |

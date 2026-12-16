@@ -6,14 +6,14 @@ sourceURL: https://act.mihoyo.com/ys/ugc/tutorial/detail/mhpw06rvah3a
 description: undefined
 language: zh
 scope: guide
-crawledAt: 2026-11-04T15:48:33.289Z
+crawledAt: 2026-12-16T07:11:20.491Z
 ---
 
 # **一、技能**
 
 ## **1\. 获取复杂造物当前施放的技能**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/ed7d2923-67ec-47a1-972e-a6dd84453e2f.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/98869d5b-00d1-49cb-9d1e-d8183ac6d388.undefined)
 
 **节点功能**
 
@@ -21,14 +21,14 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 技能序号 | 整数 |  |
 
 ## **2\. 查询技能变量对应值**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/1170e6b1-9d09-4546-9e15-c4f736af1afd.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/4ee28379-4cb1-4474-9210-9d5517b292c2.undefined)
 
 **节点功能**
 
@@ -36,7 +36,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 技能变量配置ID | 配置ID |  |
@@ -46,7 +46,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **1\. 获取列表对应值**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/2c21daa4-8add-402d-8f1c-429bddb55dea.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/0760b80d-b882-4543-ad25-a4fa713aba10.undefined)
 
 **节点功能**
 
@@ -54,7 +54,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 序号 | 整数 |  |
@@ -63,7 +63,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **2\. 获取列表长度**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/4a4da6e0-935a-4db9-b6f1-a57cedd7560f.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/cc40b2ba-c16b-4ea9-8146-e301b0581d81.undefined)
 
 **节点功能**
 
@@ -71,7 +71,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 输入列表 | 泛型 |  |
@@ -79,7 +79,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **3\. 获取列表最大值**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/6f5c75dd-a07a-46f3-8190-b6fd512938d8.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/9457c1a3-2c8c-4003-9e8e-75705b17f4df.undefined)
 
 **节点功能**
 
@@ -87,7 +87,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 列表 | 泛型 |  |
@@ -95,7 +95,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **4\. 获取列表最小值**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/26190108-99e7-4dfd-9877-ec88bbea97d3.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/a0cff8d4-ff24-43d6-80f9-a3f9ab1a91b6.undefined)
 
 **节点功能**
 
@@ -103,7 +103,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 列表 | 泛型 |  |
@@ -111,7 +111,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **5\. 获取实体类型列表**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/a4610d1c-b332-4a80-82cb-1a59a47382e2.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/47df74a6-4611-483b-871f-459ad3c20cd0.undefined)
 
 **节点功能**
 
@@ -119,14 +119,14 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 列表 | 枚举列表 |  |
 
 ## **6\. 列表是否包含该值**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/a4675d1b-fdcb-4a8a-8298-f6c998829e41.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/c9a6a0ef-b5f5-4d36-9b51-ff57b8099970.undefined)
 
 **节点功能**
 
@@ -134,7 +134,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 值 | 泛型 |  |
@@ -143,7 +143,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **7\. 获取射线筛选类型列表**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/6be0f1f0-0a4c-44a8-9940-e8f650118561.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/394e924f-d8a7-4e9a-badc-629b7d87a82e.undefined)
 
 **节点功能**
 
@@ -151,7 +151,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 列表 | 枚举列表 |  |
@@ -160,7 +160,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **1\. 获取自定义变量**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/7afdbe12-e84c-4420-8073-e12d383b5e20.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/e1930d25-231f-498e-b36f-beb7d3336c22.undefined)
 
 **节点功能**
 
@@ -170,7 +170,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体 | 实体 |  |
@@ -181,7 +181,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **1\. 获取预设状态**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/b52afacd-7332-469b-b133-4efed727aa3b.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/98df8f68-f33e-4ca7-b89d-264522f3f979.undefined)
 
 **节点功能**
 
@@ -189,7 +189,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 实体 | 实体 |  |
@@ -200,7 +200,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **1\. 以GUID查询实体**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/ef8a3f46-fabd-4ec6-85a4-7fb205288367.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/27f333c0-2a01-43d5-9781-28ec63465fa9.undefined)
 
 **节点功能**
 
@@ -208,7 +208,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | GUID | GUID |  |
@@ -216,7 +216,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **2\. 获取实体位置**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/16bfe192-0c25-49cd-bb89-b254c34820d7.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/cee2f150-e2be-4bf9-aa34-07d1aa13a4a1.undefined)
 
 **节点功能**
 
@@ -224,7 +224,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 实体 | 实体 |  |
@@ -232,7 +232,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **3\. 获取实体旋转**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/e983a107-ace2-42eb-a309-4f874364ec3b.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/3fd0fb3e-d234-4033-a161-debe3265b459.undefined)
 
 **节点功能**
 
@@ -240,7 +240,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 实体 | 实体 |  |
@@ -248,7 +248,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **4\. 获取自身实体**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/3c34d32b-4240-48e0-b850-5c60d6f38ebf.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/d5278790-c609-4e35-a686-2d76e57cdd9c.undefined)
 
 **节点功能**
 
@@ -256,14 +256,14 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 自身实体 | 实体 |  |
 
 ## **5\. 获取单位攻击目标**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/ca556744-1010-4847-bfcc-a010c69d0076.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/75035f11-ad34-4176-8d2c-ed06b9b497a5.undefined)
 
 **节点功能**
 
@@ -271,7 +271,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 单位实体 | 实体 |  |
@@ -279,7 +279,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **6\. 获取目标挂接点位置**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/b958998e-4b74-441d-a6da-8790c3c20d58.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/8d69912f-36dd-4997-82d2-27763c34a5fb.undefined)
 
 **节点功能**
 
@@ -287,7 +287,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体 | 实体 |  |
@@ -296,7 +296,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **7\. 获取目标挂接点旋转**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/152bea13-060a-411e-a48a-df9e6eb854e3.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/cf3a5b67-eb66-4617-925a-69b32506ab11.undefined)
 
 **节点功能**
 
@@ -304,7 +304,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体 | 实体 |  |
@@ -313,7 +313,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **8\. 获取实体的类型**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/94307ff5-e88b-42ad-8dab-8a14c72a2652.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/0a2194a0-53fb-453d-b188-6f23095838d8.undefined)
 
 **节点功能**
 
@@ -321,7 +321,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体 | 实体 |  |
@@ -329,7 +329,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **9\. 筛选球体范围内的实体列表**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/323bd625-5a83-4cee-b94d-3e1ef6f2eb46.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/f00b9e79-1c29-4220-bf67-26af15a6f685.undefined)
 
 **节点功能**
 
@@ -337,7 +337,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 半径 | 浮点数 |  |
@@ -348,7 +348,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **10\. 筛选方形范围内的实体列表**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/849ac8ba-406d-4e7e-b270-ea64dda05129.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/53e6e106-0ab7-487a-b891-1f48e8d55bcd.undefined)
 
 **节点功能**
 
@@ -356,7 +356,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 宽度 | 浮点数 |  |
@@ -369,7 +369,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **11\. 查询实体是否在场**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/7b6735ba-e535-4c3e-b2f9-251ffe9a9926.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/559c0a68-cf5c-4096-b5b3-4de8064d225c.undefined)
 
 **节点功能**
 
@@ -379,7 +379,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体 | 实体 |  |
@@ -387,7 +387,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **12\. 获取子实体列表**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/98941078-56de-4c62-9018-a8e9705f311f.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/09689a4e-90aa-4558-9ce6-3c482b91d204.undefined)
 
 **节点功能**
 
@@ -395,7 +395,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体 | 实体 |  |
@@ -403,7 +403,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **13\. 获取造物当前目标**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/d65246f0-50df-4f44-856f-f5b33cf0c08e.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/9c89752d-f710-4a08-b8b5-428555de7006.undefined)
 
 **节点功能**
 
@@ -411,7 +411,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 造物 | 实体 |  |
@@ -419,7 +419,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **14\. 查询复杂造物的预设状态值**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/cf7c93ab-178c-432f-a9e5-1558990ca9fb.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/37117668-6962-46fd-8aa6-4e81ffa89e97.undefined)
 
 **节点功能**
 
@@ -427,7 +427,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标造物 | 实体 |  |
@@ -436,7 +436,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **15\. 获取角色归属的玩家实体**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/8280c889-5dfc-405d-a8b2-1f7155b7cc2c.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/54505b23-baa6-40c2-959d-622aa7bbaf4f.undefined)
 
 **节点功能**
 
@@ -444,7 +444,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 角色实体 | 实体 |  |
@@ -452,7 +452,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **16\. 获取在场玩家实体列表**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/0dcb03ad-7ecf-48ba-bda5-b3878603abad.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/011df3c0-d363-4d07-8a8d-86ca78cfeb25.undefined)
 
 **节点功能**
 
@@ -460,14 +460,14 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 玩家实体列表 | 实体列表 |  |
 
 ## **17\. 以实体查询GUID**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/15ec56a8-a5d2-4a05-99e8-13f8d70ec31c.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/6839e35a-d891-4ecd-ba95-38d40fd77a2c.undefined)
 
 **节点功能**
 
@@ -475,7 +475,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 实体 | 实体 |  |
@@ -483,7 +483,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **18\. 获取玩家的角色列表**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/26197362-6e5f-4cde-9197-bece365f920a.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/e9c05cb6-dbc5-4b4a-80f3-f82f5e6eff69.undefined)
 
 **节点功能**
 
@@ -491,7 +491,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 玩家实体 | 实体 |  |
@@ -499,7 +499,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **19\. 获取指定玩家的前台角色**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/4887d7e0-bba5-4015-8e7e-01f74f9fb39e.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/05b2ce19-1712-4bfb-bf6e-558973c1d94f.undefined)
 
 **节点功能**
 
@@ -507,7 +507,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 玩家实体 | 实体 |  |
@@ -515,15 +515,15 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **20\. 查询经典模式角色编号**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/d3665141-85a4-4049-991a-0b850792b463.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/2c2186c5-637c-403b-99b7-55421e5dc3e3.undefined)
 
 **节点功能**
 
-仅经典模式可用，查询目标角色的角色编号，可以查看附录对应具体是哪位角色 [经典模式角色编号一览](https://act.mihoyo.com/ys/ugc/tutorial//detail/mh4imrrhzdzi)
+仅经典模式可用，查询目标角色的角色编号，可以查看附录对应具体是哪位角色[经典模式角色编号一览](https://act.mihoyo.com/ys/ugc/tutorial//detail/mh4imrrhzdzi)
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标角色 | 实体 |  |
@@ -533,7 +533,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **1\. 查询实体阵营**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/90a3f329-d92c-4052-b737-8cf40071858a.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/fdd03c8e-08d3-4df0-b0db-39d036378857.undefined)
 
 **节点功能**
 
@@ -541,7 +541,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体 | 实体 |  |
@@ -549,7 +549,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **2\. 查询阵营是否敌对**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/113b49ba-db4b-4b0a-9bf6-3576a7ff77b1.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/0570463a-f33c-4339-a1b9-d6e37407ec5a.undefined)
 
 **节点功能**
 
@@ -557,7 +557,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 阵营1 | 阵营 |  |
@@ -568,7 +568,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **1\. 获取光标是否激活**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/188e47a9-834a-43a3-88c5-af3263a07196.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/5ff5e94c-a783-444f-8116-aea59aecb24b.undefined)
 
 **节点功能**
 
@@ -576,14 +576,14 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 是否激活 | 布尔值 |  |
 
 ## **2\. 获取光标命中结果**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/1fbe8eb2-fd05-4304-be27-265d29ba4978.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/99d5fe6c-d2e2-4d6c-a5a4-ac107e9d3ea1.undefined)
 
 **节点功能**
 
@@ -591,7 +591,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 命中实体列表 | 实体列表 |  |
@@ -600,7 +600,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **3\. 获取光标屏幕坐标**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/45ddb6e5-8e34-4cf0-8c92-633e6deab441.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/56a1d756-d8bd-4710-8877-8364d3c5acc9.undefined)
 
 **节点功能**
 
@@ -608,7 +608,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 屏幕X | 浮点数 |  |
@@ -616,7 +616,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **4\. 获取光标视口坐标**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/dbae47ef-d552-4a5d-bd4c-5709455c2135.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/e7212447-26d5-4cda-9941-8095c1a0b2a6.undefined)
 
 **节点功能**
 
@@ -624,7 +624,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 出参 | 视口X | 浮点数 |  |
@@ -634,7 +634,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **1\. 获取实体的单位标签列表**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/2949e2dc-27c4-4716-865a-cdd8709ec0e4.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/98fc52ee-5377-4c68-8821-b2b60061f766.undefined)
 
 **节点功能**
 
@@ -642,7 +642,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体 | 实体 |  |
@@ -650,7 +650,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **2\. 获取单位标签的实体列表**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/b6dba992-9eb1-4bd8-8054-eaecae17c635.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/737f590b-c923-4070-ab0a-bb9d22d20bd2.undefined)
 
 **节点功能**
 
@@ -658,7 +658,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 单位标签索引 | 整数 |  |
@@ -668,7 +668,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **1\. 获取局部变量**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/155bf018-860a-444d-bf9d-214598fa4b72.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/1abad427-0510-4005-8cba-f4fd67815f35.undefined)
 
 **节点功能**
 
@@ -676,7 +676,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 变量名 | 字符串 |  |
@@ -686,7 +686,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **1\. 获取指定实体的仇恨目标**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/f9439e9f-8b53-4bb9-8459-18f27f05b867.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/236e307c-56c5-43f2-9672-4e246fa4a3bc.undefined)
 
 **节点功能**
 
@@ -696,7 +696,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 指定实体 | 实体 |  |
@@ -704,7 +704,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **2\. 获取指定实体的仇恨列表**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/29df49a2-9445-4d8e-8557-06fad5033929.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/b7838e93-5f76-4b97-a9bb-973cd26716c7.undefined)
 
 **节点功能**
 
@@ -714,7 +714,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 指定实体 | 实体 |  |
@@ -722,7 +722,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **3\. 查询指定实体是否入战**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/6619c65e-54a6-4cc7-aeac-66983a210fad.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/bd6397c6-4570-4c7e-997a-51629f704b16.undefined)
 
 **节点功能**
 
@@ -732,7 +732,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体 | 实体 |  |
@@ -742,7 +742,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **1\. 获取碰撞触发器内所有实体**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/a7e12db4-65ea-419c-95bd-6def365f8a50.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/87350ea3-ba04-413e-a91d-65ae44088e52.undefined)
 
 **节点功能**
 
@@ -750,7 +750,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体 | 实体 |  |
@@ -761,7 +761,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **1\. 获取射线检测结果**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/e63fa2fc-5a5c-4797-ae36-9daa49f23da1.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/5018b8b7-3b61-4e61-97c5-57a15602d8fa.undefined)
 
 **节点功能**
 
@@ -769,7 +769,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 检测发起者实体 | 实体 |  |
@@ -786,7 +786,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **1\. 以键查询字典值**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/c6ae9fc8-ce64-41f6-a5e4-75a764876cff.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/36a4022d-2cf9-4c59-a297-0e228d177654.undefined)
 
 **节点功能**
 
@@ -794,7 +794,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 字典 | 泛型 |  |
@@ -803,7 +803,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **2\. 查询字典是否包含特定键**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/e37394af-c93e-4d30-bf10-e6b03db3bda1.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/cef3eaa9-d967-4f75-b7fa-0a329f684bf2.undefined)
 
 **节点功能**
 
@@ -811,7 +811,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 字典 | 泛型 |  |
@@ -820,7 +820,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **3\. 查询字典是否包含特定值**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/f19cabd0-b867-4624-810a-1c94da27165f.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/088e6563-9c41-48c7-9167-256294e8c763.undefined)
 
 **节点功能**
 
@@ -828,7 +828,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 字典 | 泛型 |  |
@@ -837,7 +837,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **4\. 查询字典长度**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/ac050342-9df8-4738-8fa3-c6c39b2196e7.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/2092b42d-ebca-4815-bf9c-a52acc289a9b.undefined)
 
 **节点功能**
 
@@ -845,7 +845,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 字典 | 泛型 |  |
@@ -853,7 +853,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **5\. 获取字典中值组成的列表**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/78aa4cc4-5e7f-4e6d-a027-633c34da6b1b.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/34483a84-c076-4f05-b9ff-b695d83cb6a3.undefined)
 
 **节点功能**
 
@@ -861,7 +861,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 字典 | 泛型 |  |
@@ -869,7 +869,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **6\. 获取字典中键组成的列表**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/31fb5014-326c-4299-a7ce-279b1aca5cec.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/3d081738-9810-43ce-913a-1b7a9436af34.undefined)
 
 **节点功能**
 
@@ -877,7 +877,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 字典 | 泛型 |  |
@@ -887,7 +887,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 ## **1\. 实体是否携带指定单位状态**
 
-![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/72e9b08e-bddf-4c85-a1b3-361d102eac2e.undefined)
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhpw06rvah3a/da566ce1-a624-4146-85cc-7d42a5bb30ba.undefined)
 
 **节点功能**
 
@@ -895,7 +895,7 @@ crawledAt: 2026-11-04T15:48:33.289Z
 
 **节点参数**
 
-|     |     |     |     |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | **参数类型** | **参数名** | **类型** | **说明** |
 | 入参 | 目标实体 | 实体 |  |

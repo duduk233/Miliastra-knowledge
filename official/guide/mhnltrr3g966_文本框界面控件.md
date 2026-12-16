@@ -6,18 +6,24 @@ sourceURL: https://act.mihoyo.com/ys/ugc/tutorial/detail/mhnltrr3g966
 description: undefined
 language: zh
 scope: guide
-crawledAt: 2025-10-30T19:38:40.288Z
+crawledAt: 2026-12-16T07:11:20.207Z
 ---
 
 # 一、文本框的功能
 
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhnltrr3g966/6eb7b309-a986-4803-b06d-0d9021e06db6.png)
+
 关卡运行中，显示预先编辑的_文本内容_
 
-若文本内容中，包含自定义变量，会实时更新显示。
+若文本内容中包含自定义变量，会实时更新显示。
 
 # **二、文本框的编辑**
 
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhnltrr3g966/8bc744ed-2c89-484e-a6de-8358948f5c86.png)
+
 _背景颜色_
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhnltrr3g966/62c30aac-d679-4a2d-8e45-afc7f27cd65e.png)
 
 支持配置透明、黑色半透明底色
 
@@ -27,7 +33,11 @@ _字号_
 
 _文本内容_
 
-编辑文本框内显示的内容，支持编辑基础字符、文字、数字，自定义变量。
+编辑文本框内显示的内容，支持编辑基础字符、文字、数字、自定义变量。
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhnltrr3g966/55c1853a-d32d-4621-9ee8-bb1c86a0d580.png)
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhnltrr3g966/e45ec2a2-018c-4d44-9324-f028b645b61f.png)
 
 通过插入变量，可以选择预定义在关卡实体、玩家实体上的_自定义变量_
 
@@ -45,7 +55,7 @@ _文本内容_
 
 见下表
 
-|     |     |
+|  |  |
 | --- | --- |
 | **自定义变量目标** | **前缀** |
 | 玩家1~8 | p1~8 |
@@ -58,18 +68,26 @@ _对齐_
 
 可根据文本位置与内容选择合适的对齐方式
 
-|     |     |     |
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhnltrr3g966/96ebbe9c-b116-49f2-a17a-42402b9f5e0b.png)
+
+|  |  |  |
 | --- | --- | --- |
 | 对齐方式 | 说明 | 示意图 |
-|  | 左侧对齐 |  |
-|  | 水平居中 |  |
-|  | 右侧对齐 |  |
-|  | 顶部对齐 |  |
-|  | 垂直居中 |  |
-|  | 底部对齐 |  |
+| ![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhnltrr3g966/b7445f40-62bd-4c55-b63c-a401ef13e1ef.png) | 左侧对齐 | ![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhnltrr3g966/c5f27949-b4c5-44f8-92cc-98139b592462.png) |
+| ![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhnltrr3g966/8c285ce9-08c5-4f46-9663-03d47410b041.png) | 水平居中 | ![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhnltrr3g966/735d1b89-d226-4546-9223-ff13d9a7c7a2.png) |
+| ![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhnltrr3g966/ae253126-b3b1-4261-8cf0-55be38763054.png) | 右侧对齐 | ![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhnltrr3g966/a5a2ef4a-2436-49dd-92c5-03af02b20826.png) |
+| ![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhnltrr3g966/39cd305c-2942-48eb-8fa9-7735129e2685.png) | 顶部对齐 | ![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhnltrr3g966/f8815813-7167-4ad8-84a7-f69f53a9e203.png) |
+| ![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhnltrr3g966/fbd7bd93-3e4d-4b66-9460-95fd43082df7.png) | 垂直居中 | ![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhnltrr3g966/dfce3745-8c5a-4fe6-9f28-78a333dacaa2.png) |
+| ![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhnltrr3g966/f47554dc-7e0a-4d92-a232-cc3ba1cb0f21.png) | 底部对齐 | ![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhnltrr3g966/8ef7b965-a246-4525-9d87-959cf68964c4.png) |
 
 # 三、文本框在界面布局的调整
 
 将鼠标放在编辑窗口内，正在编辑中的文本框边界，鼠标将会变成箭头符号，支持调整文本框的大小。
 
 调整后，其位置、大小参数会同步进行更新。
+
+![](https://act-webstatic.mihoyo.com/ugc-tutorial/knowledge/cn/zh-cn/mhnltrr3g966/e37791ea-1dce-4cc2-aabc-2eb99c961446.png)
+
+## 2.特殊情况说明
+
+文本框字数限制：开启描边后，当文本框中字数超过2166的时候，将无法正常显示文本
